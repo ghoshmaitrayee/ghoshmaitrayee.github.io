@@ -8,43 +8,9 @@ author_profile: true
 <style>
 .talks-intro {
   font-size: 15px;
-  color: #555;
+  color: var(--global-text-color);
   margin-bottom: 2rem;
   line-height: 1.7;
-}
-
-.talks-stats {
-  display: flex;
-  gap: 0;
-  border: 1px solid #e0e0e0;
-  border-radius: 10px;
-  overflow: hidden;
-  margin-bottom: 2.5rem;
-}
-
-.stat-box {
-  flex: 1;
-  padding: 1rem;
-  text-align: center;
-  border-right: 1px solid #e0e0e0;
-}
-
-.stat-box:last-child { border-right: none; }
-
-.stat-num {
-  font-size: 1.8rem;
-  font-weight: 700;
-  color: #1a1a1a;
-  display: block;
-  line-height: 1;
-  margin-bottom: 4px;
-}
-
-.stat-label {
-  font-size: 11px;
-  color: #999;
-  text-transform: uppercase;
-  letter-spacing: 0.07em;
 }
 
 .section-header {
@@ -52,8 +18,8 @@ author_profile: true
   font-weight: 700 !important;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: #999 !important;
-  border-bottom: 1px solid #efefef !important;
+  color: var(--global-text-color) !important;
+  border-bottom: 1px solid var(--global-border-color) !important;
   padding-bottom: 0.5rem !important;
   margin: 2rem 0 1rem !important;
 }
@@ -62,33 +28,33 @@ author_profile: true
   display: flex;
   gap: 1rem;
   padding: 0.85rem 0;
-  border-bottom: 1px solid #f5f5f5;
+  border-bottom: 1px solid var(--global-border-color);
   align-items: flex-start;
 }
 
 .talk-item:last-child { border-bottom: none; }
 
 .talk-year {
-  font-size: 12px;
+  font-size: 0.85rem;
   font-weight: 600;
   min-width: 36px;
   padding-top: 2px;
-  color: #aaa;
+  color: var(--global-text-color);
 }
 
 .talk-content { flex: 1; }
 
 .talk-title {
-  font-size: 14px;
+  font-size: 1rem;
   font-weight: 500;
-  color: #1a1a1a;
+  color: var(--global-text-color);
   line-height: 1.45;
   margin-bottom: 3px;
 }
 
 .talk-meta {
-  font-size: 12px;
-  color: #888;
+  font-size: 0.85rem;
+  color: var(--global-text-color);
   line-height: 1.5;
 }
 
@@ -107,64 +73,56 @@ author_profile: true
 
 .badge-oral { background: #E6F1FB; color: #0C447C; border-color: #B5D4F4; }
 .badge-poster { background: #EEEDFE; color: #3C3489; border-color: #CECBF6; }
-.badge-invited { background: #EAF3DE; color: #27500A; border-color: #C0DD97; }
 .badge-award { background: #FFF8E6; color: #7a4f00; border-color: #FADE8A; }
 
 .mentored-note {
-  font-size: 12px;
-  color: #aaa;
+  font-size: 0.85rem;
+  color: var(--global-text-color);
   font-style: italic;
   margin-top: 2px;
 }
 
-@media (max-width: 500px) {
-  .talks-stats { flex-wrap: wrap; }
-  .stat-box { flex: 0 0 50%; }
-}
 </style>
 
 <p class="talks-intro">A record of invited and contributed presentations at international conferences, workshops, and seminars.</p>
 
-<div class="talks-stats">
-  <div class="stat-box">
-    <span class="stat-num">2</span>
-    <span class="stat-label">Invited talks</span>
-  </div>
-  <div class="stat-box">
-    <span class="stat-num">17</span>
-    <span class="stat-label">Contributed</span>
-  </div>
-  <div class="stat-box">
-    <span class="stat-num">10</span>
-    <span class="stat-label">Oral</span>
-  </div>
-  <div class="stat-box">
-    <span class="stat-num">8</span>
-    <span class="stat-label">Poster</span>
-  </div>
-</div>
-
 <!-- INVITED -->
-<div class="section-header">Invited Talks</div>
+<h2 class="section-header">Invited Talks</h2>
 
 <div class="talk-item">
-  <span class="talk-year">2025</span>
+  <span class="talk-year">2026</span>
   <div class="talk-content">
-    <div class="talk-title">Extreme condition behavior of Al₂O₃: from its melting to metallization <span class="talk-badge badge-invited">Invited</span><span class="talk-badge badge-oral">Oral</span></div>
-    <div class="talk-meta">CMAP Seminar Series · 2024</div>
+    <div class="talk-title">Chemistry at Extreme Conditions: Novel Materials and their Emergent Properties <span class="talk-badge badge-oral">Oral</span></div>
+    <div class="talk-meta">Princeton University · Online</div>
   </div>
 </div>
 
 <div class="talk-item">
   <span class="talk-year">2025</span>
   <div class="talk-content">
-    <div class="talk-title">Chemistry of materials at extreme conditions <span class="talk-badge badge-invited">Invited</span><span class="talk-badge badge-oral">Oral</span></div>
-    <div class="talk-meta">Battery Center, SLAC National Accelerator Laboratory · 2025</div>
+    <div class="talk-title">Chemistry of materials at extreme conditions <span class="talk-badge badge-oral">Oral</span></div>
+    <div class="talk-meta">Battery Center, SLAC National Accelerator Laboratory</div>
+  </div>
+</div>
+
+<div class="talk-item">
+  <span class="talk-year">2024</span>
+  <div class="talk-content">
+    <div class="talk-title">Extreme condition behavior of Al₂O₃: from its melting to metallization <span class="talk-badge badge-oral">Oral</span></div>
+    <div class="talk-meta">CMAP Seminar Series</div>
   </div>
 </div>
 
 <!-- CONTRIBUTED 2026 -->
-<div class="section-header">Contributed Presentations</div>
+<h2 class="section-header">Contributed Presentations</h2>
+
+<div class="talk-item">
+  <span class="talk-year">2026</span>
+  <div class="talk-content">
+    <div class="talk-title">Enhanced electrical transport of oxygen-rich magnesium oxides under high oxygen fugacity conditions of Earth-like mantles <span class="talk-badge badge-poster">Poster</span></div>
+    <div class="talk-meta">ACS Fall Meeting · Chicago, IL · Selected for Sci-Mix</div>
+  </div>
+</div>
 
 <div class="talk-item">
   <span class="talk-year">2026</span>
@@ -179,14 +137,6 @@ author_profile: true
   <div class="talk-content">
     <div class="talk-title">From atomistic insights to planetary interiors: simulating materials under extreme conditions <span class="talk-badge badge-poster">Poster</span></div>
     <div class="talk-meta">American Physical Society (APS) Global Physics Summit 2026 · Denver, CO</div>
-  </div>
-</div>
-
-<div class="talk-item">
-  <span class="talk-year">2026</span>
-  <div class="talk-content">
-    <div class="talk-title">Distinguished Student Award <span class="talk-badge badge-award">Award</span></div>
-    <div class="talk-meta">APS Global Physics Summit 2026, Forum of International Physics · Denver, CO</div>
   </div>
 </div>
 
@@ -317,8 +267,34 @@ author_profile: true
   </div>
 </div>
 
+<h2 class="section-header">Public Engagement</h2>
+
+<div class="talk-item">
+  <span class="talk-year">2026</span>
+  <div class="talk-content">
+    <div class="talk-title">Neptune’s Diamond Rain Meets Fusion Targets</div>
+    <div class="talk-meta">SLAC SLAM · September 2026</div>
+  </div>
+</div>
+
+<div class="talk-item">
+  <span class="talk-year">2026</span>
+  <div class="talk-content">
+    <div class="talk-title">Not Solid, Not Liquid: A New State of Matter in Iron</div>
+    <div class="talk-meta"><a href="https://pintofscience.us/event/atoms-planets-and-the-cosmos/">Pint of Science</a> · Palo Alto, CA · May 2026</div>
+  </div>
+</div>
+
 <!-- MENTORED -->
-<div class="section-header">Mentored Presentations</div>
+<h2 class="section-header">Mentored Presentations</h2>
+
+<div class="talk-item">
+  <span class="talk-year">2026</span>
+  <div class="talk-content">
+    <div class="talk-title">Image-Informed Equation of State of Hydrocarbon Ablator Foams for Inertial Fusion Energy <span class="talk-badge badge-poster">Poster</span></div>
+    <div class="talk-meta">IFE-SURE Symposium · Washington, DC</div><div class="mentored-note">S. Ketchum, mentored by M. Ghosh</div>
+  </div>
+</div>
 
 <div class="talk-item">
   <span class="talk-year">2025</span>
