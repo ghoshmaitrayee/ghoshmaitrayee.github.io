@@ -3,6 +3,7 @@
   const slides = [...carousel.querySelectorAll('.home-planet-slides img')];
   const controls = carousel.querySelector('.home-planet-controls');
   const rotationButton = controls.querySelector('[data-planet-rotation]');
+  const rotationIcon = rotationButton.querySelector('span');
   const status = controls.querySelector('[role="status"]');
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   let currentSlide = 0;
@@ -17,14 +18,18 @@
   function pause() {
     window.clearInterval(timer);
     timer = undefined;
-    rotationButton.textContent = 'Play';
+    rotationButton.setAttribute('aria-label', 'Play planet slideshow');
+    rotationButton.title = 'Play slideshow';
+    rotationIcon.textContent = '▶';
   }
 
   function play() {
     timer = window.setInterval(() => {
       if (!document.hidden) showSlide(1);
     }, 6000);
-    rotationButton.textContent = 'Pause';
+    rotationButton.setAttribute('aria-label', 'Pause planet slideshow');
+    rotationButton.title = 'Pause slideshow';
+    rotationIcon.textContent = 'Ⅱ';
   }
 
   rotationButton.addEventListener('click', () => {
@@ -40,7 +45,7 @@
     });
   });
 
-  carousel.querySelector('.home-planet-slides').addEventListener('focusin', pause);
+  carousel.querySelector('figcaption').addEventListener('focusin', pause);
   reducedMotion.addEventListener('change', event => {
     if (event.matches) pause();
   });

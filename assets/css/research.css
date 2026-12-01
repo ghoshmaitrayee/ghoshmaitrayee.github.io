@@ -30,15 +30,51 @@
   display: none;
 }
 
-.home-planet-controls:not([hidden]) {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.4rem;
-  margin-top: 0.5rem;
+.home-planet-frame {
+  position: relative;
 }
 
-.home-planet-controls .btn {
-  margin: 0;
+.home-planet-controls button {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: rgb(0 0 0 / 62%);
+  color: #fff;
+  font: 1.4rem/1 system-ui, sans-serif;
+  cursor: pointer;
+}
+
+.home-planet-controls button:hover,
+.home-planet-controls button:focus-visible {
+  background: #111;
+}
+
+.home-planet-controls button:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+}
+
+.home-planet-controls [data-planet-rotation] {
+  top: 0.35rem;
+  right: 0.35rem;
+  font-size: 0.85rem;
+}
+
+.home-planet-controls [data-planet-step] {
+  bottom: 0.35rem;
+}
+
+.home-planet-controls [data-planet-step="-1"] {
+  left: 0.35rem;
+}
+
+.home-planet-controls [data-planet-step="1"] {
+  right: 0.35rem;
 }
 
 .research-image {
