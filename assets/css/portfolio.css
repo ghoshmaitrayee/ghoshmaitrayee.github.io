@@ -124,3 +124,25 @@ html[data-theme="dark"] .research-portfolio {
     align-items: start;
   }
 }
+
+.portfolio-fusion-intro {
+  grid-column: 1 / -1;
+}
+
+.portfolio-fusion-project {
+  padding: 1rem;
+  border-radius: 0.35rem;
+  background: var(--portfolio-surface);
+}
+
+.portfolio-fusion-project h3 {
+  margin: 0 0 0.65rem;
+  font-size: 1.15rem;
+}
+
+@media (min-width: 62rem) {
+  .portfolio-fusion {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch;
+  }
+}

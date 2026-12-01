@@ -8,12 +8,13 @@ author_profile: true
 <link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url }}">
 
 <div class="research-portfolio">
-  <p class="portfolio-intro">What happens to diamond, iron, and rock-forming minerals deep inside planets? I use atomic-scale simulations to see how these materials move, melt, and conduct heat under extreme pressure.</p>
+  <p class="portfolio-intro">What happens to diamond, iron, and rock-forming minerals deep inside planets? I use atomic-scale simulations to study how materials move, melt, conduct heat, and respond to compression in planetary interiors and fusion energy research.</p>
 
   <nav class="portfolio-topics" aria-label="Featured studies">
     <a href="#diamond">Diamond in ice giants</a>
     <a href="#iron">Iron in planetary cores</a>
     <a href="#alumina">Alumina under pressure</a>
+    <a href="#fusion-energy">Inertial fusion energy</a>
   </nav>
 
   <article class="portfolio-study" id="diamond">
@@ -69,5 +70,26 @@ author_profile: true
     </figure>
   </article>
 
-  <p class="portfolio-more">Explore other work on <a href="{{ '/research/' | relative_url }}">planetary materials, polymer foams, and atomistic modeling</a>, or browse the <a href="{{ '/publications/' | relative_url }}">full publication list</a>.</p>
+  <article class="portfolio-study portfolio-fusion" id="fusion-energy">
+    <div class="portfolio-copy portfolio-fusion-intro">
+      <h2>Materials for inertial fusion energy</h2>
+      <p><strong>How a polymer responds to compression depends on both its chemistry and its internal structure.</strong> My work studies those two factors in low-density foams and resins. An <em>equation of state</em> describes how a material’s pressure, density, and temperature are related.</p>
+    </div>
+
+    <section class="portfolio-copy portfolio-fusion-project">
+      <p class="portfolio-journal">TMS 2027 proceedings · Accepted</p>
+      <h3>Modeling the pore structure of polymer foams</h3>
+      <p>Low-density PMMA foam contains a network of tiny pores. Our work uses three-dimensional imaging to represent that network in atomistic models and study how it affects the foam’s response to compression. This lets us compare a model that represents the pores with one that treats the foam as uniform.</p>
+      <p><em>Toward Scalable Atomistic Modeling of Low-Density PMMA Foams for Inertial Fusion Energy</em></p>
+    </section>
+
+    <section class="portfolio-copy portfolio-fusion-project">
+      <p class="portfolio-journal">Physical Review E · 2022</p>
+      <h3>Predicting the behavior of CHON resin</h3>
+      <p>In a collaborative study, we used quantum-mechanical simulations to build an equation of state for a resin containing carbon, hydrogen, oxygen, and nitrogen. We compared it with polystyrene to understand how the materials’ different chemistry affects their response to rapid compression.</p>
+      <a href="https://doi.org/10.1103/PhysRevE.106.045207">Read the CHON resin paper</a>
+    </section>
+  </article>
+
+  <p class="portfolio-more">Explore other work on <a href="{{ '/research/' | relative_url }}">planetary materials and atomistic modeling</a>, or browse the <a href="{{ '/publications/' | relative_url }}">full publication list</a>.</p>
 </div>
