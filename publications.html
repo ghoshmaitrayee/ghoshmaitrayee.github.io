@@ -27,7 +27,8 @@ permalink: /publications/
     --pub-accent-soft: rgba(96, 165, 250, 0.12);
   }
 
-  html[data-theme="dark"] .pub-badge.first-author {
+  html[data-theme="dark"] .pub-badge.first-author,
+  html[data-theme="dark"] .pub-badge.corresponding-author {
     color: #99f6e4;
   }
 
@@ -36,18 +37,6 @@ permalink: /publications/
     margin: 0 auto;
     padding: 2rem 1rem 3rem;
     color: var(--pub-text);
-  }
-
-  .pub-hero {
-    margin-bottom: 2.5rem;
-  }
-
-  .pub-lead {
-    margin: 0;
-    max-width: 760px;
-    color: var(--pub-muted);
-    font-size: 1.02rem;
-    line-height: 1.8;
   }
 
   .pub-toolbar {
@@ -171,7 +160,8 @@ permalink: /publications/
     background: transparent;
   }
 
-  .pub-badge.first-author {
+  .pub-badge.first-author,
+  .pub-badge.corresponding-author {
     color: #0f766e;
     border-color: rgba(15, 118, 110, 0.2);
     background: rgba(15, 118, 110, 0.08);
@@ -211,13 +201,6 @@ permalink: /publications/
 </style>
 
 <div class="pub-page">
-  <section class="pub-hero">
-    <p class="pub-lead">
-      My peer-reviewed publications focus on matter under extreme conditions, planetary interiors, inertial fusion energy, and materials chemistry. I am especially interested in how atomistic simulations reveal phase behavior, transport, and emergent properties in challenging thermodynamic regimes.
-    </p>
-    <p class="pub-meta">Citation counts from <a href="https://scholar.google.com/citations?user=Lertno4AAAAJ">Google Scholar</a> · checked {{ site.data.scholar_citations.checked_on | date: "%B %-d, %Y" }}.</p>
-  </section>
-
   <div class="pub-toolbar" aria-label="Publication filters">
     <button class="pub-chip is-active" data-filter="all" aria-pressed="true" type="button">All</button>
     <button class="pub-chip" data-filter="extreme" aria-pressed="false" type="button">Extreme conditions</button>
@@ -230,20 +213,20 @@ permalink: /publications/
       <h2>Peer-reviewed Publications</h2>
     </div>
 
-    <ol class="pub-list" id="peer-reviewed-publications">
+    <ol class="pub-list" id="peer-reviewed-publications" reversed>
 
-        <li class="pub-item" value="1" data-tags="extreme first-author">
+        <li class="pub-item" value="10" data-tags="extreme first-author">
           <div class="pub-row">
             <div class="pub-main">
               <p class="pub-title"><strong>M. Ghosh</strong>, S. Ketchum, S. Glenzer, A. Gleason, “Toward Scalable Atomistic Modeling of Low-Density PMMA Foams for Inertial Fusion Energy”</p>
               <p class="pub-meta"><em>TMS 2027 Supplemental Proceedings</em>, Springer Nature · Accepted</p>
               <div class="pub-actions">{% include publication-scholar.html key="pmma" %}</div>
             </div>
-            <div class="pub-badges"><span class="pub-badge first-author">First author</span> <span class="pub-badge">Corresponding author</span></div>
+            <div class="pub-badges"><span class="pub-badge first-author">First author</span> <span class="pub-badge corresponding-author">Corresponding author</span></div>
           </div>
         </li>
 
-        <li class="pub-item" value="2" data-tags="extreme first-author">
+        <li class="pub-item" value="9" data-tags="extreme first-author">
           <div class="pub-row">
             <div class="pub-main">
               <p class="pub-title"><strong>M. Ghosh</strong>, S. Zhang, S. X. Hu, A. Bergermann, A. E. Gleason, S. Glenzer, “Diamond survival in hydrocarbon fluids under warm dense matter conditions from first principles and machine-learned molecular dynamics”</p>
@@ -256,7 +239,7 @@ permalink: /publications/
           </div>
         </li>
 
-        <li class="pub-item" value="3" data-tags="extreme">
+        <li class="pub-item" value="8" data-tags="extreme">
           <div class="pub-row">
             <div class="pub-main">
               <p class="pub-title">S. Zhang, A. Panjwani, P. Xiao, <strong>M. Ghosh</strong>, T. Ogitsu, Y. Ping, S. X. Hu, “Thermally induced structural competitiveness and metastability of body-centered-cubic iron under nonequilibrium conditions”</p>
@@ -268,7 +251,7 @@ permalink: /publications/
           </div>
         </li>
 
-        <li class="pub-item" value="4" data-tags="extreme first-author">
+        <li class="pub-item" value="7" data-tags="extreme first-author">
           <div class="pub-row">
             <div class="pub-main">
               <p class="pub-title"><strong>M. Ghosh</strong>, S. X. Hu, E. Blackman, T.-A. Suer, S. Zhang, “Melting and transport properties of Al<sub>2</sub>O<sub>3</sub> at extreme conditions”</p>
@@ -286,7 +269,7 @@ permalink: /publications/
           </div>
         </li>
 
-        <li class="pub-item" value="5" data-tags="extreme">
+        <li class="pub-item" value="6" data-tags="extreme">
           <div class="pub-row">
             <div class="pub-main">
               <p class="pub-title">D. A. Chin, P. M. Nilson, J. J. Ruby, G. Bunker, <strong>M. Ghosh</strong>, M. E. Signor, D. T. Bishel, E. A. Smith, F. Coppari, Y. Ping, J. R. Rygg, G. W. Collins, “Parametrized ion-distribution model for extended x-ray absorption fine-structure analysis at high-energy-density conditions”</p>
@@ -301,7 +284,7 @@ permalink: /publications/
           </div>
         </li>
 
-        <li class="pub-item" value="6" data-tags="materials">
+        <li class="pub-item" value="5" data-tags="materials">
           <div class="pub-row">
             <div class="pub-main">
               <p class="pub-title">K. Wang, B. R. Ecker, <strong>M. Ghosh</strong>, M. Li, V. V. Karasiev, S. X. Hu, J. Huang, Y. Gao, “Light-enhanced Oxygen degradation of MAPbBr<sub>3</sub> Single Crystal”</p>
@@ -316,7 +299,7 @@ permalink: /publications/
           </div>
         </li>
 
-        <li class="pub-item" value="7" data-tags="extreme">
+        <li class="pub-item" value="4" data-tags="extreme">
           <div class="pub-row">
             <div class="pub-main">
               <p class="pub-title">S. X. Hu, L. Ceurvorst, J. L. Peebles, A. Mao, P. Li, Y. Lu, A. Shvydky, V. N. Goncharov, R. Epstein, K. Nichols, R. M. N. Goshadze, <strong>M. Ghosh</strong>, J. Hinz, V. V. Karasiev, S. Zhang, N. R. Shaffer, D. I. Mihaylov, J. Cappelletti, D. R. Harding, C. K. Li, E. M. Campbell, R. C. Shah, T. J. B. Collins, S. P. Regan, C. Deeney, “Laser-Direct-Drive Fusion Target Design with a High-Z Gradient-Density Pusher Shell”</p>
@@ -331,7 +314,7 @@ permalink: /publications/
           </div>
         </li>
 
-        <li class="pub-item" value="8" data-tags="extreme first-author">
+        <li class="pub-item" value="3" data-tags="extreme first-author">
           <div class="pub-row">
             <div class="pub-main">
               <p class="pub-title"><strong>M. Ghosh</strong>, S. Zhang, L. Hu, S. X. Hu, “Cooperative diffusion in body-centered cubic iron in Earth and super-Earths’ inner core conditions”</p>
@@ -349,7 +332,7 @@ permalink: /publications/
           </div>
         </li>
 
-        <li class="pub-item" value="9" data-tags="extreme">
+        <li class="pub-item" value="2" data-tags="extreme">
           <div class="pub-row">
             <div class="pub-main">
               <p class="pub-title">S. Zhang, V. V. Karasiev, N. Shaffer, D. I. Mihaylov, K. Nichols, R. Paul, R. M. N. Goshadze, <strong>M. Ghosh</strong>, J. Hinz, R. Epstein, S. Goedecker, S. X. Hu, “A first-principles equation of state of CHON resin for inertial confinement fusion applications”</p>
@@ -364,7 +347,7 @@ permalink: /publications/
           </div>
         </li>
 
-        <li class="pub-item" value="10" data-tags="materials first-author">
+        <li class="pub-item" value="1" data-tags="materials first-author">
           <div class="pub-row">
             <div class="pub-main">
               <p class="pub-title"><strong>M. Ghosh</strong> and A. Datta, “Pseudo Jahn-Teller Effect in silicene, germanene and stanene: a crystal orbital density coupling analysis”</p>
