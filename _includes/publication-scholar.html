@@ -1,0 +1,7 @@
+{% assign scholar_paper = site.data.scholar_citations.papers[include.key] %}
+{% if scholar_paper.scholar_id %}
+  <a class="pub-link" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=Lertno4AAAAJ&amp;citation_for_view=Lertno4AAAAJ:{{ scholar_paper.scholar_id }}">{{ scholar_paper.count }} Google Scholar {% if scholar_paper.count == 1 %}citation{% else %}citations{% endif %}</a>
+{% else %}
+  <a class="pub-link" href="https://scholar.google.com/scholar?q={{ scholar_paper.title | uri_escape }}">Google Scholar search</a>
+  <span class="pub-link">Count unavailable</span>
+{% endif %}

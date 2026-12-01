@@ -1,0 +1,60 @@
+{
+  "checked_on": "2026-12-01",
+  "papers": {
+    "pmma": {
+      "title": "Toward Scalable Atomistic Modeling of Low-Density PMMA Foams for Inertial Fusion Energy",
+      "scholar_id": null,
+      "count": null
+    },
+    "diamond": {
+      "title": "Diamond survival in hydrocarbon fluids under warm dense matter conditions from first principles and machine-learned molecular dynamics",
+      "scholar_id": "J-pR_7NvFogC",
+      "count": 0
+    },
+    "iron-metastability": {
+      "title": "Thermally induced structural competitiveness and metastability of body-centered-cubic iron under nonequilibrium conditions",
+      "scholar_id": "rO6llkc54NcC",
+      "count": 8
+    },
+    "alumina": {
+      "title": "Melting and transport properties of Al2O3 at extreme conditions",
+      "scholar_id": "SeFeTyx0c_EC",
+      "count": 6
+    },
+    "exafs": {
+      "title": "Parametrized ion-distribution model for extended x-ray absorption fine-structure analysis at high-energy-density conditions",
+      "scholar_id": "2P1L_qKh6hAC",
+      "count": 3
+    },
+    "perovskite": {
+      "title": "Light-enhanced Oxygen degradation of MAPbBr3 Single Crystal",
+      "scholar_id": "RHpTSmoSYBkC",
+      "count": 3
+    },
+    "fusion-pusher": {
+      "title": "Laser-Direct-Drive Fusion Target Design with a High-Z Gradient-Density Pusher Shell",
+      "scholar_id": "e5wmG9Sq2KIC",
+      "count": 9
+    },
+    "iron-diffusion": {
+      "title": "Cooperative diffusion in body-centered cubic iron in Earth and super-Earths’ inner core conditions",
+      "scholar_id": "zYLM7Y9cAGgC",
+      "count": 28
+    },
+    "chon": {
+      "title": "A first-principles equation of state of CHON resin for inertial confinement fusion applications",
+      "scholar_id": "_FxGoFyzp5QC",
+      "count": 18
+    },
+    "two-dimensional": {
+      "title": "Pseudo Jahn-Teller Effect in silicene, germanene and stanene: a crystal orbital density coupling analysis",
+      "scholar_id": "u5HHmVD_uO8C",
+      "count": 7
+    },
+    "iron-correspondence": {
+      "title": "BCC Iron Cannot Be Refuted at Earth and Super-Earth’s Inner-Core Conditions",
+      "scholar_id": null,
+      "count": null
+    }
+  }
+}

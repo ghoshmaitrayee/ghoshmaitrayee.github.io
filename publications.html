@@ -94,22 +94,19 @@ permalink: /publications/
     letter-spacing: -0.01em;
   }
 
-  .pub-subsection {
-    margin-top: 1.7rem;
-  }
-
-  .pub-subsection h3 {
-    margin: 0 0 0.9rem;
-    font-size: 0.98rem;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.05em;
-    color: var(--pub-muted);
-  }
-
   .pub-list {
     display: grid;
     gap: 0;
+  }
+
+  ol.pub-list {
+    display: block;
+    padding-inline-start: 1.75rem;
+  }
+
+  ol.pub-list > li::marker {
+    color: var(--pub-muted);
+    font-weight: 700;
   }
 
   .pub-item {
@@ -218,6 +215,7 @@ permalink: /publications/
     <p class="pub-lead">
       My peer-reviewed publications focus on matter under extreme conditions, planetary interiors, inertial fusion energy, and materials chemistry. I am especially interested in how atomistic simulations reveal phase behavior, transport, and emergent properties in challenging thermodynamic regimes.
     </p>
+    <p class="pub-meta">Citation counts from <a href="https://scholar.google.com/citations?user=Lertno4AAAAJ">Google Scholar</a> · checked {{ site.data.scholar_citations.checked_on | date: "%B %-d, %Y" }}.</p>
   </section>
 
   <div class="pub-toolbar" aria-label="Publication filters">
@@ -232,42 +230,45 @@ permalink: /publications/
       <h2>Peer-reviewed Publications</h2>
     </div>
 
-    <div class="pub-subsection">
-      <h3>Matter Under Extreme Conditions</h3>
-      <div class="pub-list">
+    <ol class="pub-list" id="peer-reviewed-publications">
 
-        <article class="pub-item" data-tags="extreme first-author">
+        <li class="pub-item" value="1" data-tags="extreme first-author">
           <div class="pub-row">
             <div class="pub-main">
               <p class="pub-title"><strong>M. Ghosh</strong>, S. Ketchum, S. Glenzer, A. Gleason, “Toward Scalable Atomistic Modeling of Low-Density PMMA Foams for Inertial Fusion Energy”</p>
               <p class="pub-meta"><em>TMS 2027 Supplemental Proceedings</em>, Springer Nature · Accepted</p>
+              <div class="pub-actions">{% include publication-scholar.html key="pmma" %}</div>
             </div>
-            <div class="pub-badges"><span class="pub-badge first-author">First author</span></div>
+            <div class="pub-badges"><span class="pub-badge first-author">First author</span> <span class="pub-badge">Corresponding author</span></div>
           </div>
-        </article>
+        </li>
 
-        <article class="pub-item" data-tags="extreme first-author">
+        <li class="pub-item" value="2" data-tags="extreme first-author">
           <div class="pub-row">
             <div class="pub-main">
               <p class="pub-title"><strong>M. Ghosh</strong>, S. Zhang, S. X. Hu, A. Bergermann, A. E. Gleason, S. Glenzer, “Diamond survival in hydrocarbon fluids under warm dense matter conditions from first principles and machine-learned molecular dynamics”</p>
               <p class="pub-meta"><em>Physical Review B</em>, 114, 214202 (2026)</p>
-              <div class="pub-actions"><a class="pub-link" href="https://doi.org/10.1103/r6hx-gbhj">DOI</a></div>
+              <div class="pub-actions"><a class="pub-link" href="https://doi.org/10.1103/r6hx-gbhj">DOI</a>
+                {% include publication-scholar.html key="diamond" %}
+              </div>
             </div>
             <div class="pub-badges"><span class="pub-badge first-author">First author</span></div>
           </div>
-        </article>
+        </li>
 
-        <article class="pub-item" data-tags="extreme">
+        <li class="pub-item" value="3" data-tags="extreme">
           <div class="pub-row">
             <div class="pub-main">
               <p class="pub-title">S. Zhang, A. Panjwani, P. Xiao, <strong>M. Ghosh</strong>, T. Ogitsu, Y. Ping, S. X. Hu, “Thermally induced structural competitiveness and metastability of body-centered-cubic iron under nonequilibrium conditions”</p>
               <p class="pub-meta"><em>Physical Review B</em>, 111(22), 224106 (2025)</p>
-              <div class="pub-actions"><a class="pub-link" href="https://doi.org/10.1103/ws64-kmzr">DOI</a></div>
+              <div class="pub-actions"><a class="pub-link" href="https://doi.org/10.1103/ws64-kmzr">DOI</a>
+                {% include publication-scholar.html key="iron-metastability" %}
+              </div>
             </div>
           </div>
-        </article>
+        </li>
 
-        <article class="pub-item" data-tags="extreme first-author">
+        <li class="pub-item" value="4" data-tags="extreme first-author">
           <div class="pub-row">
             <div class="pub-main">
               <p class="pub-title"><strong>M. Ghosh</strong>, S. X. Hu, E. Blackman, T.-A. Suer, S. Zhang, “Melting and transport properties of Al<sub>2</sub>O<sub>3</sub> at extreme conditions”</p>
@@ -275,16 +276,17 @@ permalink: /publications/
               <div class="pub-actions">
                 <a class="pub-link" href="https://doi.org/10.1103/PhysRevB.110.174107" target="_blank" rel="noopener">DOI</a>
                 <a class="pub-link" href="https://link.aps.org/doi/10.1103/PhysRevB.110.174107" target="_blank" rel="noopener">Journal</a>
-                <a class="pub-link" href="https://scholar.google.com/scholar?q=Melting+and+transport+properties+of+Al2O3+at+extreme+conditions" target="_blank" rel="noopener">Google Scholar</a>
+
+                {% include publication-scholar.html key="alumina" %}
               </div>
             </div>
             <div class="pub-badges">
               <span class="pub-badge first-author">First author</span>
             </div>
           </div>
-        </article>
+        </li>
 
-        <article class="pub-item" data-tags="extreme">
+        <li class="pub-item" value="5" data-tags="extreme">
           <div class="pub-row">
             <div class="pub-main">
               <p class="pub-title">D. A. Chin, P. M. Nilson, J. J. Ruby, G. Bunker, <strong>M. Ghosh</strong>, M. E. Signor, D. T. Bishel, E. A. Smith, F. Coppari, Y. Ping, J. R. Rygg, G. W. Collins, “Parametrized ion-distribution model for extended x-ray absorption fine-structure analysis at high-energy-density conditions”</p>
@@ -292,67 +294,14 @@ permalink: /publications/
               <div class="pub-actions">
                 <a class="pub-link" href="https://doi.org/10.1063/5.0191549" target="_blank" rel="noopener">DOI</a>
                 <a class="pub-link" href="https://pubs.aip.org/aip/pop/article/31/4/042708/3283125/Parametrized-ion-distribution-model-for-extended-x" target="_blank" rel="noopener">Journal</a>
-                <a class="pub-link" href="https://scholar.google.com/scholar?q=Parametrized+ion-distribution+model+for+extended+x-ray+absorption+fine-structure+analysis+at+high-energy-density+conditions" target="_blank" rel="noopener">Google Scholar</a>
+
+                {% include publication-scholar.html key="exafs" %}
               </div>
             </div>
           </div>
-        </article>
+        </li>
 
-        <article class="pub-item" data-tags="extreme">
-          <div class="pub-row">
-            <div class="pub-main">
-              <p class="pub-title">S. X. Hu, L. Ceurvorst, J. L. Peebles, A. Mao, P. Li, Y. Lu, A. Shvydky, V. N. Goncharov, R. Epstein, K. Nichols, R. M. N. Goshadze, <strong>M. Ghosh</strong>, J. Hinz, V. V. Karasiev, S. Zhang, N. R. Shaffer, D. I. Mihaylov, J. Cappelletti, D. R. Harding, C. K. Li, E. M. Campbell, R. C. Shah, T. J. B. Collins, S. P. Regan, C. Deeney, “Laser-Direct-Drive Fusion Target Design with a High-Z Gradient-Density Pusher Shell”</p>
-              <p class="pub-meta"><em>Physical Review E</em>, 108(3), 035209 (2023)</p>
-              <div class="pub-actions">
-                <a class="pub-link" href="https://doi.org/10.1103/PhysRevE.108.035209" target="_blank" rel="noopener">DOI</a>
-                <a class="pub-link" href="https://link.aps.org/doi/10.1103/PhysRevE.108.035209" target="_blank" rel="noopener">Journal</a>
-                <a class="pub-link" href="https://scholar.google.com/scholar?q=Laser-Direct-Drive+Fusion+Target+Design+with+a+High-Z+Gradient-Density+Pusher+Shell" target="_blank" rel="noopener">Google Scholar</a>
-              </div>
-            </div>
-          </div>
-        </article>
-
-        <article class="pub-item" data-tags="extreme first-author">
-          <div class="pub-row">
-            <div class="pub-main">
-              <p class="pub-title"><strong>M. Ghosh</strong>, S. Zhang, L. Hu, S. X. Hu, “Cooperative diffusion in body-centered cubic iron in Earth and super-Earths’ inner core conditions”</p>
-              <p class="pub-meta"><em>Journal of Physics: Condensed Matter</em>, 35, 154002 (2023)</p>
-              <div class="pub-actions">
-                <a class="pub-link" href="https://doi.org/10.1088/1361-648X/acba71" target="_blank" rel="noopener">DOI</a>
-                <a class="pub-link" href="https://iopscience.iop.org/article/10.1088/1361-648X/acba71" target="_blank" rel="noopener">Journal</a>
-                <a class="pub-link" href="https://scholar.google.com/scholar?q=Cooperative+diffusion+in+body-centered+iron+in+Earth+and+super-Earths%27+inner+core+conditions" target="_blank" rel="noopener">Google Scholar</a>
-              </div>
-            </div>
-            <div class="pub-badges">
-              <span class="pub-badge first-author">First author</span>
-            </div>
-          </div>
-        </article>
-
-        <article class="pub-item" data-tags="extreme">
-          <div class="pub-row">
-            <div class="pub-main">
-              <p class="pub-title">S. Zhang, V. V. Karasiev, N. Shaffer, D. I. Mihaylov, K. Nichols, R. Paul, R. M. N. Goshadze, <strong>M. Ghosh</strong>, J. Hinz, R. Epstein, S. Goedecker, S. X. Hu, “A first-principles equation of state of CHON resin for inertial confinement fusion applications”</p>
-              <p class="pub-meta"><em>Physical Review E</em>, 106(4), 045207 (2022)</p>
-              <div class="pub-actions">
-                <a class="pub-link" href="https://doi.org/10.1103/PhysRevE.106.045207" target="_blank" rel="noopener">DOI</a>
-                <a class="pub-link" href="https://link.aps.org/doi/10.1103/PhysRevE.106.045207" target="_blank" rel="noopener">Journal</a>
-                <a class="pub-link" href="https://scholar.google.com/scholar?q=A+first-principles+equation+of+state+of+CHON+resin+for+inertial+confinement+fusion+applications" target="_blank" rel="noopener">Google Scholar</a>
-              </div>
-            </div>
-          </div>
-        </article>
-
-
-
-      </div>
-    </div>
-
-    <div class="pub-subsection">
-      <h3>Materials Chemistry</h3>
-      <div class="pub-list">
-
-        <article class="pub-item" data-tags="materials">
+        <li class="pub-item" value="6" data-tags="materials">
           <div class="pub-row">
             <div class="pub-main">
               <p class="pub-title">K. Wang, B. R. Ecker, <strong>M. Ghosh</strong>, M. Li, V. V. Karasiev, S. X. Hu, J. Huang, Y. Gao, “Light-enhanced Oxygen degradation of MAPbBr<sub>3</sub> Single Crystal”</p>
@@ -360,13 +309,62 @@ permalink: /publications/
               <div class="pub-actions">
                 <a class="pub-link" href="https://doi.org/10.1039/D3CP03493C" target="_blank" rel="noopener">DOI</a>
                 <a class="pub-link" href="https://pubs.rsc.org/doi/d3cp03493c" target="_blank" rel="noopener">Journal</a>
-                <a class="pub-link" href="https://scholar.google.com/scholar?q=Light-enhanced+oxygen+degradation+of+MAPbBr3+single+crystal" target="_blank" rel="noopener">Google Scholar</a>
+
+                {% include publication-scholar.html key="perovskite" %}
               </div>
             </div>
           </div>
-        </article>
+        </li>
 
-        <article class="pub-item" data-tags="materials first-author">
+        <li class="pub-item" value="7" data-tags="extreme">
+          <div class="pub-row">
+            <div class="pub-main">
+              <p class="pub-title">S. X. Hu, L. Ceurvorst, J. L. Peebles, A. Mao, P. Li, Y. Lu, A. Shvydky, V. N. Goncharov, R. Epstein, K. Nichols, R. M. N. Goshadze, <strong>M. Ghosh</strong>, J. Hinz, V. V. Karasiev, S. Zhang, N. R. Shaffer, D. I. Mihaylov, J. Cappelletti, D. R. Harding, C. K. Li, E. M. Campbell, R. C. Shah, T. J. B. Collins, S. P. Regan, C. Deeney, “Laser-Direct-Drive Fusion Target Design with a High-Z Gradient-Density Pusher Shell”</p>
+              <p class="pub-meta"><em>Physical Review E</em>, 108(3), 035209 (2023)</p>
+              <div class="pub-actions">
+                <a class="pub-link" href="https://doi.org/10.1103/PhysRevE.108.035209" target="_blank" rel="noopener">DOI</a>
+                <a class="pub-link" href="https://link.aps.org/doi/10.1103/PhysRevE.108.035209" target="_blank" rel="noopener">Journal</a>
+
+                {% include publication-scholar.html key="fusion-pusher" %}
+              </div>
+            </div>
+          </div>
+        </li>
+
+        <li class="pub-item" value="8" data-tags="extreme first-author">
+          <div class="pub-row">
+            <div class="pub-main">
+              <p class="pub-title"><strong>M. Ghosh</strong>, S. Zhang, L. Hu, S. X. Hu, “Cooperative diffusion in body-centered cubic iron in Earth and super-Earths’ inner core conditions”</p>
+              <p class="pub-meta"><em>Journal of Physics: Condensed Matter</em>, 35, 154002 (2023)</p>
+              <div class="pub-actions">
+                <a class="pub-link" href="https://doi.org/10.1088/1361-648X/acba71" target="_blank" rel="noopener">DOI</a>
+                <a class="pub-link" href="https://iopscience.iop.org/article/10.1088/1361-648X/acba71" target="_blank" rel="noopener">Journal</a>
+
+                {% include publication-scholar.html key="iron-diffusion" %}
+              </div>
+            </div>
+            <div class="pub-badges">
+              <span class="pub-badge first-author">First author</span>
+            </div>
+          </div>
+        </li>
+
+        <li class="pub-item" value="9" data-tags="extreme">
+          <div class="pub-row">
+            <div class="pub-main">
+              <p class="pub-title">S. Zhang, V. V. Karasiev, N. Shaffer, D. I. Mihaylov, K. Nichols, R. Paul, R. M. N. Goshadze, <strong>M. Ghosh</strong>, J. Hinz, R. Epstein, S. Goedecker, S. X. Hu, “A first-principles equation of state of CHON resin for inertial confinement fusion applications”</p>
+              <p class="pub-meta"><em>Physical Review E</em>, 106(4), 045207 (2022)</p>
+              <div class="pub-actions">
+                <a class="pub-link" href="https://doi.org/10.1103/PhysRevE.106.045207" target="_blank" rel="noopener">DOI</a>
+                <a class="pub-link" href="https://link.aps.org/doi/10.1103/PhysRevE.106.045207" target="_blank" rel="noopener">Journal</a>
+
+                {% include publication-scholar.html key="chon" %}
+              </div>
+            </div>
+          </div>
+        </li>
+
+        <li class="pub-item" value="10" data-tags="materials first-author">
           <div class="pub-row">
             <div class="pub-main">
               <p class="pub-title"><strong>M. Ghosh</strong> and A. Datta, “Pseudo Jahn-Teller Effect in silicene, germanene and stanene: a crystal orbital density coupling analysis”</p>
@@ -374,17 +372,17 @@ permalink: /publications/
               <div class="pub-actions">
                 <a class="pub-link" href="https://doi.org/10.1007/s12034-018-1634-y" target="_blank" rel="noopener">DOI</a>
                 <a class="pub-link" href="https://www.ias.ac.in/describe/article/boms/041/05/0117" target="_blank" rel="noopener">Journal</a>
-                <a class="pub-link" href="https://scholar.google.com/scholar?q=Pseudo+Jahn-Teller+Effect+in+silicene,+germanene+and+stanene+a+crystal+orbital+density+coupling+analysis" target="_blank" rel="noopener">Google Scholar</a>
+
+                {% include publication-scholar.html key="two-dimensional" %}
               </div>
             </div>
             <div class="pub-badges">
               <span class="pub-badge first-author">First author</span>
             </div>
           </div>
-        </article>
+        </li>
 
-      </div>
-    </div>
+    </ol>
   </section>
 
   <section class="pub-section" id="scientific-correspondence">
@@ -395,6 +393,7 @@ permalink: /publications/
             <div class="pub-main">
               <p class="pub-title">S. Zhang and <strong>M. Ghosh</strong>, “BCC Iron Cannot Be Refuted at Earth and Super-Earth’s Inner-Core Conditions”</p>
               <p class="pub-meta">eLetter to <em>Science</em> 375, 202 (2022) · 16 February 2022</p>
+              <div class="pub-actions">{% include publication-scholar.html key="iron-correspondence" %}</div>
             </div>
           </div>
         </article>
@@ -407,7 +406,7 @@ permalink: /publications/
   (function () {
     const chips = document.querySelectorAll('.pub-chip');
     const correspondence = document.querySelector('#scientific-correspondence');
-    const groups = document.querySelectorAll('.pub-subsection');
+    const items = document.querySelectorAll('#peer-reviewed-publications .pub-item');
 
     chips.forEach(chip => {
       chip.addEventListener('click', () => {
@@ -419,13 +418,9 @@ permalink: /publications/
         const filter = chip.dataset.filter;
         correspondence.hidden = filter !== 'all';
 
-        groups.forEach(group => {
-          const items = Array.from(group.querySelectorAll('.pub-item'));
-          items.forEach(item => {
-            const tags = item.dataset.tags.split(' ');
-            item.classList.toggle('pub-hidden', filter !== 'all' && !tags.includes(filter));
-          });
-          group.hidden = items.every(item => item.classList.contains('pub-hidden'));
+        items.forEach(item => {
+          const tags = item.dataset.tags.split(' ');
+          item.classList.toggle('pub-hidden', filter !== 'all' && !tags.includes(filter));
         });
       });
     });
