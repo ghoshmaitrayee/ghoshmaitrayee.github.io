@@ -22,8 +22,8 @@ From January 2024 to October 2026, I was a postdoctoral scholar in the High Ener
     <figcaption><strong>Earth and a super-Earth.</strong> Artist’s illustration of GJ 1214 b, an exoplanet with more than six times Earth’s mass, shown next to Earth. <a href="https://science.nasa.gov/asset/hubble/planet-comparison-graphic-illustration/">NASA, ESA, A. Feild, and G. Bacon (STScI)</a>.</figcaption>
   </figure>
   <figure>
-    <img src="{{ '/images/research/inertial-fusion-target.webp' | relative_url }}" alt="Photograph of a gold-colored inertial fusion research target held by a positioning assembly" width="744" height="425">
-    <figcaption><strong>Inertial fusion research target.</strong> A cryogenic target photographed at the National Ignition Facility. <a href="https://www.llnl.gov/news/lab-report/llnl-report-april-8-2022">Jason Laurea / LLNL</a>.</figcaption>
+    <img src="{{ '/images/research/ife-capsule-x-rays.webp' | relative_url }}" alt="Illustration of a whole spherical fusion capsule with blue X-rays directed inward from all sides" width="960" height="600">
+    <figcaption><strong>Inertial fusion capsule.</strong> Illustration of X-rays striking the capsule from all sides.</figcaption>
   </figure>
 </div>
 
