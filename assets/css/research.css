@@ -40,15 +40,13 @@
   left: 50%;
   transform: translateX(-50%);
   display: flex;
-  border-radius: 999px;
-  background: rgb(0 0 0 / 70%);
 }
 
 .home-planet-controls button {
   display: grid;
   place-items: center;
-  width: 32px;
-  height: 28px;
+  width: 24px;
+  height: 24px;
   padding: 0;
   border: 0;
   border-radius: 50%;
@@ -63,6 +61,14 @@
   height: 8px;
   border: 1px solid #fff;
   border-radius: 50%;
+}
+
+.home-planet-controls button:first-child::before {
+  transform: translateX(8px);
+}
+
+.home-planet-controls button:last-of-type::before {
+  transform: translateX(-8px);
 }
 
 .home-planet-controls button[aria-current="true"]::before {

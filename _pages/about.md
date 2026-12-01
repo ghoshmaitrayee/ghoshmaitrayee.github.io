@@ -52,5 +52,5 @@ From January 2024 to October 2026, I was a postdoctoral scholar in the High Ener
 - **2025** · Best Postdoc Talk Award, High Energy Density Science Summer School.
 - **2025–2026** · Principal investigator on two NERSC DOE Mission Science allocations for studies of nickel and polymer foams.
 
-<link rel="stylesheet" href="{{ '/assets/css/research.css' | relative_url }}?v=slide-dots">
+<link rel="stylesheet" href="{{ '/assets/css/research.css' | relative_url }}?v=compact-dots">
 <script defer src="{{ '/assets/js/home-planet-carousel.js' | relative_url }}?v=slide-dots"></script>
