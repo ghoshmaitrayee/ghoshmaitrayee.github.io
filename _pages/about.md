@@ -52,10 +52,10 @@ From January 2024 to October 2026, I was a postdoctoral scholar in the High Ener
     <p>See how atoms move together inside a solid and how crystal order breaks down as a material melts.</p>
     <div class="home-chemistry-videos">
       <figure>
-        <video controls playsinline preload="none" width="480" height="270" aria-label="Illustration of cooperative diffusion in solid iron" poster="{{ '/videos/research/cooperative-diffusion.webp' | relative_url }}">
-          <source src="{{ '/videos/research/cooperative-diffusion.mp4' | relative_url }}" type="video/mp4">
+        <video controls playsinline preload="metadata" width="720" height="720" aria-label="Belonoshko and coauthors’ simulation of diffusion in solid iron">
+          <source src="https://static-content.springer.com/esm/art%3A10.1038%2Fngeo2892/MediaObjects/41561_2017_BFngeo2892_MOESM158_ESM.mp4" type="video/mp4">
         </video>
-        <figcaption><strong>Cooperative diffusion.</strong> The highlighted atoms move together while the surrounding iron crystal stays ordered. <a href="https://doi.org/10.1088/1361-648X/acba71">Read the iron study</a>.</figcaption>
+        <figcaption><strong>Cooperative diffusion in iron.</strong> A molecular dynamics movie of body-centred cubic iron under Earth’s inner-core conditions. <a href="https://www.nature.com/articles/ngeo2892#Sec8">Belonoshko et al., <em>Nature Geoscience</em> (2017)</a> · <a href="https://static-content.springer.com/esm/art%3A10.1038%2Fngeo2892/MediaObjects/41561_2017_BFngeo2892_MOESM158_ESM.mp4">Open the supplementary MP4</a>.</figcaption>
       </figure>
       <figure>
         <video controls playsinline preload="none" width="480" height="270" aria-label="Illustration of a crystal melting" poster="{{ '/videos/research/crystal-melting.webp' | relative_url }}">
@@ -64,7 +64,7 @@ From January 2024 to October 2026, I was a postdoctoral scholar in the High Ener
         <figcaption><strong>Phase transition.</strong> As the crystal melts, atoms lose their regular arrangement and move more freely. <a href="{{ '/research/' | relative_url }}?v=themes">Explore the research</a>.</figcaption>
       </figure>
     </div>
-    <p class="home-chemistry-note">Both videos are schematic illustrations.</p>
+    <p class="home-chemistry-note">The melting video is a schematic illustration.</p>
   </section>
 </div>
 
