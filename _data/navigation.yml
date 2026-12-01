@@ -3,7 +3,7 @@ main:
     url: /research/?v=themes
 
   - title: "Publications"
-    url: /publications/
+    url: /publications/?v=correspondence
 
   - title: "Talks"
     url: /talks/    
