@@ -158,9 +158,10 @@ html[data-theme="dark"] .research-portfolio {
 
 .research-flowcharts {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
   gap: 1rem;
-  margin-block: 1rem;
+  max-width: 540px;
+  margin: 1rem auto;
 }
 
 .research-flowcharts figure {
@@ -170,9 +171,11 @@ html[data-theme="dark"] .research-portfolio {
 
 .research-flowcharts img {
   display: block;
-  width: 100%;
+  width: auto;
   height: auto;
-  margin-bottom: 0.5rem;
+  max-width: 100%;
+  max-height: 370px;
+  margin: 0 auto 0.5rem;
   border: 1px solid var(--portfolio-border);
   border-radius: 0.35rem;
   background: #fff;
