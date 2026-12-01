@@ -1,0 +1,17 @@
+{% assign exports = site.data.publication_exports[include.key] %}
+<div class="pub-exports">
+  <div class="pub-export-buttons">
+    <button type="button" class="pub-export-button" aria-expanded="false" aria-controls="{{ include.key }}-bibtex">BibTeX</button>
+    <button type="button" class="pub-export-button" aria-expanded="false" aria-controls="{{ include.key }}-ris">EndNote (RIS)</button>
+  </div>
+  <div id="{{ include.key }}-bibtex" class="pub-export-panel" hidden>
+    <pre tabindex="0"><code>{{ exports.bibtex | escape }}</code></pre>
+    <button type="button" class="pub-copy-button">Copy BibTeX</button>
+    <span class="pub-copy-status" role="status"></span>
+  </div>
+  <div id="{{ include.key }}-ris" class="pub-export-panel" hidden>
+    <pre tabindex="0"><code>{{ exports.ris | escape }}</code></pre>
+    <button type="button" class="pub-copy-button">Copy EndNote citation</button>
+    <span class="pub-copy-status" role="status"></span>
+  </div>
+</div>

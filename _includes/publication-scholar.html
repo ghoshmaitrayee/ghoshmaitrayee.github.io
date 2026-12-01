@@ -1,6 +1,6 @@
 {% assign scholar_paper = site.data.scholar_citations.papers[include.key] %}
 {% if scholar_paper.scholar_id %}
   <a class="pub-link" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=Lertno4AAAAJ&amp;citation_for_view=Lertno4AAAAJ:{{ scholar_paper.scholar_id }}">{% if scholar_paper.count and scholar_paper.count > 0 %}{{ scholar_paper.count }} {% if scholar_paper.count == 1 %}citation{% else %}citations{% endif %}{% else %}Google Scholar{% endif %}</a>
-{% else %}
+{% elsif include.key != "pmma" %}
   <a class="pub-link" href="https://scholar.google.com/scholar?q={{ scholar_paper.title | uri_escape }}">Google Scholar search</a>
 {% endif %}

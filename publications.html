@@ -193,6 +193,61 @@ permalink: /publications/
     display: none !important;
   }
 
+  .pub-actions:empty,
+  .pub-export-panel[hidden] {
+    display: none !important;
+  }
+
+  .pub-exports {
+    margin-top: 0.55rem;
+  }
+
+  .pub-export-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+  }
+
+  .pub-export-button,
+  .pub-copy-button {
+    padding: 0.2rem 0.55rem;
+    border: 1px solid var(--pub-border);
+    border-radius: 0.3rem;
+    background: var(--pub-surface);
+    color: var(--pub-text);
+    font: inherit;
+    font-size: 0.85rem;
+    cursor: pointer;
+  }
+
+  .pub-export-button[aria-expanded="true"] {
+    color: var(--pub-accent);
+    background: var(--pub-accent-soft);
+  }
+
+  .pub-export-panel {
+    margin-top: 0.5rem;
+    padding: 0.65rem;
+    border: 1px solid var(--pub-border);
+    border-radius: 0.3rem;
+    background: var(--pub-surface);
+  }
+
+  .pub-export-panel pre {
+    margin: 0 0 0.5rem;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    user-select: text;
+  }
+
+  .pub-export-panel code {
+    color: var(--pub-text);
+  }
+
+  .pub-copy-status {
+    font-size: 0.85rem;
+    color: var(--pub-muted);
+  }
 </style>
 
 <div class="pub-page">
@@ -216,10 +271,11 @@ permalink: /publications/
             <div class="pub-main">
               <p class="pub-title"><strong>M. Ghosh<sup aria-hidden="true">*</sup></strong>, S. Ketchum, S. Glenzer, A. Gleason, “Toward Scalable Atomistic Modeling of Low-Density PMMA Foams for Inertial Fusion Energy”</p>
               <p class="pub-meta"><em>TMS 2027 Supplemental Proceedings</em>, Springer Nature · Accepted</p>
-              <div class="pub-actions">{% include publication-scholar.html key="pmma" %}</div>
+              <div class="pub-actions">{%- include publication-scholar.html key="pmma" -%}</div>
             </div>
             <div class="pub-badges"><span class="pub-badge first-author">First author</span> <span class="pub-badge corresponding-author">Corresponding author</span></div>
           </div>
+          {% include publication-exports.html key="pmma" %}
         </li>
 
         <li class="pub-item" value="9" data-tags="extreme first-author">
@@ -233,6 +289,7 @@ permalink: /publications/
             </div>
             <div class="pub-badges"><span class="pub-badge first-author">First author</span></div>
           </div>
+          {% include publication-exports.html key="diamond" %}
         </li>
 
         <li class="pub-item" value="8" data-tags="extreme">
@@ -245,6 +302,7 @@ permalink: /publications/
               </div>
             </div>
           </div>
+          {% include publication-exports.html key="iron-metastability" %}
         </li>
 
         <li class="pub-item" value="7" data-tags="extreme first-author">
@@ -263,6 +321,7 @@ permalink: /publications/
               <span class="pub-badge first-author">First author</span>
             </div>
           </div>
+          {% include publication-exports.html key="alumina" %}
         </li>
 
         <li class="pub-item" value="6" data-tags="extreme">
@@ -278,6 +337,7 @@ permalink: /publications/
               </div>
             </div>
           </div>
+          {% include publication-exports.html key="exafs" %}
         </li>
 
         <li class="pub-item" value="5" data-tags="materials">
@@ -293,6 +353,7 @@ permalink: /publications/
               </div>
             </div>
           </div>
+          {% include publication-exports.html key="perovskite" %}
         </li>
 
         <li class="pub-item" value="4" data-tags="extreme">
@@ -308,6 +369,7 @@ permalink: /publications/
               </div>
             </div>
           </div>
+          {% include publication-exports.html key="fusion-pusher" %}
         </li>
 
         <li class="pub-item" value="3" data-tags="extreme first-author">
@@ -326,6 +388,7 @@ permalink: /publications/
               <span class="pub-badge first-author">First author</span>
             </div>
           </div>
+          {% include publication-exports.html key="iron-diffusion" %}
         </li>
 
         <li class="pub-item" value="2" data-tags="extreme">
@@ -341,6 +404,7 @@ permalink: /publications/
               </div>
             </div>
           </div>
+          {% include publication-exports.html key="chon" %}
         </li>
 
         <li class="pub-item" value="1" data-tags="materials first-author">
@@ -359,6 +423,7 @@ permalink: /publications/
               <span class="pub-badge first-author">First author</span>
             </div>
           </div>
+          {% include publication-exports.html key="two-dimensional" %}
         </li>
 
     </ol>
@@ -375,6 +440,7 @@ permalink: /publications/
               <div class="pub-actions">{% include publication-scholar.html key="iron-correspondence" %}</div>
             </div>
           </div>
+          {% include publication-exports.html key="iron-correspondence" %}
         </article>
     </div>
   </section>
@@ -404,4 +470,40 @@ permalink: /publications/
       });
     });
   })();
+</script>
+
+<script>
+  document.querySelectorAll('.pub-exports').forEach(exports => {
+    const toggles = exports.querySelectorAll('.pub-export-button');
+
+    toggles.forEach(toggle => {
+      toggle.addEventListener('click', () => {
+        const opening = toggle.getAttribute('aria-expanded') === 'false';
+        toggles.forEach(button => {
+          const expanded = opening && button === toggle;
+          button.setAttribute('aria-expanded', String(expanded));
+          document.getElementById(button.getAttribute('aria-controls')).hidden = !expanded;
+        });
+      });
+    });
+
+    exports.querySelectorAll('.pub-copy-button').forEach(button => {
+      button.addEventListener('click', async () => {
+        const panel = button.closest('.pub-export-panel');
+        const code = panel.querySelector('code');
+        const status = panel.querySelector('.pub-copy-status');
+        try {
+          await navigator.clipboard.writeText(code.textContent);
+          status.textContent = 'Copied.';
+        } catch {
+          const range = document.createRange();
+          range.selectNodeContents(code);
+          const selection = window.getSelection();
+          selection.removeAllRanges();
+          selection.addRange(range);
+          status.textContent = 'Citation selected. Use your copy shortcut.';
+        }
+      });
+    });
+  });
 </script>
