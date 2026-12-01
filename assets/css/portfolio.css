@@ -1,0 +1,126 @@
+.research-portfolio {
+  --portfolio-surface: #f5f8fa;
+  --portfolio-border: #d4dee5;
+  --portfolio-secondary: #46586a;
+  --portfolio-link: #135777;
+}
+
+html[data-theme="dark"] .research-portfolio {
+  --portfolio-surface: #182730;
+  --portfolio-border: #40515d;
+  --portfolio-secondary: #c0ccd7;
+  --portfolio-link: #a0d8f4;
+}
+
+.portfolio-intro {
+  max-width: 65ch;
+  font-size: 1.08rem;
+}
+
+.portfolio-topics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin: 1rem 0 1.5rem;
+}
+
+.portfolio-topics a {
+  padding: 0.35rem 0.65rem;
+  border: 1px solid var(--portfolio-border);
+  border-radius: 0.35rem;
+  background: var(--portfolio-surface);
+  font-size: 0.9rem;
+}
+
+.research-portfolio a {
+  color: var(--portfolio-link);
+}
+
+.research-portfolio a:focus-visible,
+.portfolio-detail summary:focus-visible {
+  outline: 2px solid var(--portfolio-link);
+  outline-offset: 3px;
+}
+
+.portfolio-study {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+  margin: 0 0 1.25rem;
+  padding: clamp(1rem, 3vw, 1.5rem);
+  border: 1px solid var(--portfolio-border);
+  border-radius: 0.75rem;
+  scroll-margin-top: 6rem;
+}
+
+.portfolio-copy h2 {
+  margin: 0 0 0.65rem;
+  padding: 0;
+  border: 0;
+  font-size: clamp(1.35rem, 3.2vw, 2rem);
+  line-height: 1.2;
+}
+
+.portfolio-copy p {
+  margin: 0 0 0.75rem;
+}
+
+.portfolio-journal,
+.portfolio-study figcaption {
+  color: var(--portfolio-secondary);
+  font-size: 0.85rem;
+  line-height: 1.55;
+}
+
+.portfolio-study figure {
+  display: block;
+  margin: 0;
+}
+
+.portfolio-study figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 22rem;
+  margin: 0 0 0.5rem;
+  border-radius: 0.35rem;
+  object-fit: contain;
+}
+
+.portfolio-photo img {
+  background: #060e18;
+}
+
+.portfolio-paper-figure img {
+  background: #fff;
+}
+
+.portfolio-detail {
+  grid-column: 1 / -1;
+  padding: 0.7rem 0.85rem;
+  background: var(--portfolio-surface);
+  border-radius: 0.35rem;
+}
+
+.portfolio-detail summary {
+  color: var(--portfolio-link);
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.portfolio-detail figure {
+  max-width: 42rem;
+  margin: 0.75rem auto 0;
+}
+
+.portfolio-more {
+  margin: 1.5rem 0;
+}
+
+@media (min-width: 62rem) {
+  .portfolio-study {
+    grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+    align-items: start;
+  }
+}
