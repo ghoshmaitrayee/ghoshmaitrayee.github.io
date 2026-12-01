@@ -53,7 +53,7 @@ html[data-theme="dark"] .research-portfolio {
   scroll-margin-top: 6rem;
 }
 
-.portfolio-copy h2 {
+.portfolio-copy h3 {
   margin: 0 0 0.65rem;
   padding: 0;
   border: 0;
@@ -139,7 +139,7 @@ html[data-theme="dark"] .research-portfolio {
   margin: 0.85rem 0;
 }
 
-.portfolio-fusion-project h3 {
+.portfolio-fusion-project h4 {
   margin: 0 0 0.65rem;
   font-size: 1.15rem;
 }
@@ -149,4 +149,9 @@ html[data-theme="dark"] .research-portfolio {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     align-items: stretch;
   }
+}
+
+.research-theme {
+  margin-block: 2rem;
+  scroll-margin-top: 6rem;
 }
