@@ -18,20 +18,12 @@ From January 2024 to October 2026, I was a postdoctoral scholar in the High Ener
 
 <div class="home-research-panels">
   <div class="home-planet-carousel" role="group" aria-label="Planet images">
-    <div class="home-planet-slides">
-      <figure>
-        <img src="{{ '/images/research/earth-super-earth.webp' | relative_url }}" alt="NASA illustration comparing Earth on the left with the much larger super-Earth GJ 1214 b on the right" width="460" height="285">
-        <figcaption><strong>Earth and a super-Earth.</strong> Artist’s illustration of GJ 1214 b, an exoplanet with more than six times Earth’s mass, shown next to Earth. <a href="https://science.nasa.gov/asset/hubble/planet-comparison-graphic-illustration/">NASA, ESA, A. Feild, and G. Bacon (STScI)</a>.</figcaption>
-      </figure>
-      <figure hidden>
-        <img src="{{ '/images/research/home-mars.webp' | relative_url }}" alt="Global color view of Mars showing its rust-colored surface and dark terrain" width="750" height="750" loading="lazy">
-        <figcaption><strong>Mars.</strong> A global color view of the rocky planet. <a href="https://images.nasa.gov/details/PIA00407">NASA/JPL</a>.</figcaption>
-      </figure>
-      <figure hidden>
-        <img src="{{ '/images/research/home-ice-giants.webp' | relative_url }}" alt="Voyager 2 images of Neptune on the left and Uranus on the right" width="960" height="600" loading="lazy">
-        <figcaption><strong>Neptune and Uranus.</strong> Voyager 2 photographed both of our solar system’s ice giants. <a href="https://images.nasa.gov/details/PIA01492">Neptune</a> and <a href="https://science.nasa.gov/resource/uranus-as-seen-by-nasas-voyager-2/">Uranus</a> images from NASA/JPL.</figcaption>
-      </figure>
-    </div>
+    <figure class="home-planet-slides">
+      <img src="{{ '/images/research/earth-super-earth.webp' | relative_url }}" alt="NASA illustration comparing Earth on the left with the much larger super-Earth GJ 1214 b on the right" width="460" height="285">
+      <img src="{{ '/images/research/home-mars.webp' | relative_url }}" alt="Global color view of Mars showing its rust-colored surface and dark terrain" width="750" height="750" hidden>
+      <img src="{{ '/images/research/home-ice-giants.webp' | relative_url }}" alt="Voyager 2 images of Neptune on the left and Uranus on the right" width="960" height="600" hidden>
+      <figcaption><strong>Planetary worlds.</strong> Earth and the exoplanet GJ 1214 b, rocky Mars, and the ice giants Neptune and Uranus. Image credits for <a href="https://science.nasa.gov/asset/hubble/planet-comparison-graphic-illustration/">Earth and GJ 1214 b</a>, <a href="https://images.nasa.gov/details/PIA00407">Mars</a>, <a href="https://images.nasa.gov/details/PIA01492">Neptune</a>, and <a href="https://science.nasa.gov/resource/uranus-as-seen-by-nasas-voyager-2/">Uranus</a>.</figcaption>
+    </figure>
     <div class="home-planet-controls" hidden>
       <button class="btn" type="button" data-planet-rotation>Pause</button>
       <button class="btn" type="button" data-planet-step="-1" aria-label="Previous planet image">Previous</button>
@@ -58,5 +50,5 @@ From January 2024 to October 2026, I was a postdoctoral scholar in the High Ener
 - **2025** · Best Postdoc Talk Award, High Energy Density Science Summer School.
 - **2025–2026** · Principal investigator on two NERSC DOE Mission Science allocations for studies of nickel and polymer foams.
 
-<link rel="stylesheet" href="{{ '/assets/css/research.css' | relative_url }}?v=planet-carousel">
-<script defer src="{{ '/assets/js/home-planet-carousel.js' | relative_url }}"></script>
+<link rel="stylesheet" href="{{ '/assets/css/research.css' | relative_url }}?v=steady-caption">
+<script defer src="{{ '/assets/js/home-planet-carousel.js' | relative_url }}?v=steady-caption"></script>

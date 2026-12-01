@@ -26,17 +26,8 @@
   line-height: 1.5;
 }
 
-.home-planet-slides {
-  display: grid;
-}
-
-.home-research-panels .home-planet-slides figure {
-  grid-area: 1 / 1;
-}
-
-.home-research-panels .home-planet-slides figure[hidden] {
-  display: block;
-  visibility: hidden;
+.home-research-panels .home-planet-slides img[hidden] {
+  display: none;
 }
 
 .home-planet-controls:not([hidden]) {

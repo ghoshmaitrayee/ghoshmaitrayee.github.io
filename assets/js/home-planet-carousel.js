@@ -1,6 +1,6 @@
 (() => {
   const carousel = document.querySelector('.home-planet-carousel');
-  const slides = [...carousel.querySelectorAll('figure')];
+  const slides = [...carousel.querySelectorAll('.home-planet-slides img')];
   const controls = carousel.querySelector('.home-planet-controls');
   const rotationButton = controls.querySelector('[data-planet-rotation]');
   const status = controls.querySelector('[role="status"]');
@@ -36,7 +36,7 @@
     button.addEventListener('click', () => {
       pause();
       showSlide(Number(button.dataset.planetStep));
-      status.textContent = slides[currentSlide].querySelector('strong').textContent;
+      status.textContent = slides[currentSlide].alt;
     });
   });
 
