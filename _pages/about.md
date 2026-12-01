@@ -36,15 +36,15 @@ From January 2024 to October 2026, I was a postdoctoral scholar in the High Ener
   <div class="home-image-carousel" data-rotation-ms="8000" role="group" aria-label="Inertial fusion images">
     <figure class="home-image-slides home-fusion-slides">
       <div class="home-image-frame">
-        <img src="{{ '/images/research/omega-direct-drive.webp' | relative_url }}" alt="University of Rochester illustration of OMEGA laser beams striking the outer shell of a fusion capsule in direct drive" width="1000" height="964">
-        <img src="{{ '/images/research/icf-drive-comparison.webp' | relative_url }}" alt="Indirect drive at left uses X-rays from a metal cylinder to compress the fuel capsule. Direct drive at right aims lasers at the capsule itself." width="1200" height="1166" hidden>
+        <img src="{{ '/images/research/lle-direct-drive.webp' | relative_url }}" alt="Direct drive. Laser beams strike the fusion capsule from several directions." width="880" height="550">
+        <img src="{{ '/images/research/lle-indirect-drive.webp' | relative_url }}" alt="Indirect drive. Lasers enter a gold enclosure, where they produce X-rays that drive the capsule implosion." width="880" height="550" hidden>
         <div class="home-image-controls" hidden>
-          <button type="button" aria-label="Show OMEGA direct-drive illustration" title="OMEGA direct drive" aria-current="true"></button>
-          <button type="button" aria-label="Show indirect- and direct-drive comparison" title="Indirect and direct drive"></button>
+          <button type="button" aria-label="Show direct-drive illustration" title="Direct drive" aria-current="true"></button>
+          <button type="button" aria-label="Show indirect-drive illustration" title="Indirect drive"></button>
           <span class="sr-only" role="status"></span>
         </div>
       </div>
-      <figcaption><strong>Laser-driven fusion.</strong> At Rochester’s OMEGA laser, beams strike the capsule directly. In NIF’s indirect-drive experiments, lasers heat a metal enclosure that produces the X-rays that drive the implosion. Images by <a href="https://www.rochester.edu/newscenter/a-first-for-direct-drive-fusion/">Michael Osadciw / University of Rochester</a> and <a href="https://bigthink.com/the-future/nuclear-fusion-power-update/">5W Infographic / Knowable Magazine, via Big Think</a>.</figcaption>
+      <figcaption><strong>Laser-driven fusion.</strong> In direct drive, lasers strike the capsule. In indirect drive, lasers heat an enclosure that produces X-rays, which drive the implosion. Illustrations from the <a href="https://www.lle.rochester.edu/publications/lle-in-focus/fusion-science-high-yield-applications/">University of Rochester Laboratory for Laser Energetics</a>.</figcaption>
     </figure>
   </div>
 </div>
