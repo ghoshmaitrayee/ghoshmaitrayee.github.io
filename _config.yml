@@ -160,6 +160,11 @@ include:
   - _pages
   - files
 exclude:
+  # Restore these entries' pages by removing the exclusions and re-adding their navigation links.
+  - _pages/lumos.md
+  - images/lumos
+  - _pages/year-archive.html
+  - _posts
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache
