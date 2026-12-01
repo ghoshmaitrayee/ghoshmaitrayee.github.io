@@ -2,14 +2,17 @@
   const carousel = document.querySelector('.home-planet-carousel');
   const slides = [...carousel.querySelectorAll('.home-planet-slides img')];
   const controls = carousel.querySelector('.home-planet-controls');
+  const dots = [...controls.querySelectorAll('button')];
   const status = controls.querySelector('[role="status"]');
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   let currentSlide = 0;
   let timer;
 
-  function showSlide(step) {
+  function showSlide(index) {
     slides[currentSlide].hidden = true;
-    currentSlide = (currentSlide + step + slides.length) % slides.length;
+    dots[currentSlide].removeAttribute('aria-current');
+    currentSlide = index;
+    dots[currentSlide].setAttribute('aria-current', 'true');
     slides[currentSlide].hidden = false;
   }
 
@@ -17,10 +20,10 @@
     window.clearInterval(timer);
   }
 
-  controls.querySelectorAll('[data-planet-step]').forEach(button => {
+  dots.forEach((button, index) => {
     button.addEventListener('click', () => {
       pause();
-      showSlide(Number(button.dataset.planetStep));
+      showSlide(index);
       status.textContent = slides[currentSlide].alt;
     });
   });
@@ -33,7 +36,7 @@
   controls.hidden = false;
   if (!reducedMotion.matches) {
     timer = window.setInterval(() => {
-      if (!document.hidden) showSlide(1);
+      if (!document.hidden) showSlide((currentSlide + 1) % slides.length);
     }, 6000);
   }
 })();
