@@ -64,6 +64,23 @@ permalink: /publications/
     background: var(--pub-accent-soft);
   }
 
+  .pub-chip--corresponding {
+    color: #fff;
+    background: #681834;
+    border-color: #a35972;
+  }
+
+  .pub-chip--corresponding:hover,
+  .pub-chip--corresponding.is-active {
+    color: #fff;
+    background: #481024;
+    border-color: #b76983;
+  }
+
+  .pub-chip--corresponding.is-active {
+    box-shadow: inset 0 0 0 1px #fff;
+  }
+
   .pub-section {
     margin-top: 2.4rem;
   }
@@ -206,6 +223,7 @@ permalink: /publications/
     <button class="pub-chip" data-filter="extreme" aria-pressed="false" type="button">Extreme conditions</button>
     <button class="pub-chip" data-filter="materials" aria-pressed="false" type="button">Materials chemistry</button>
     <button class="pub-chip" data-filter="first-author" aria-pressed="false" type="button">First author</button>
+    <button class="pub-chip pub-chip--corresponding" data-filter="corresponding-author" aria-pressed="false" type="button">Corresponding author</button>
   </div>
 
   <section class="pub-section">
@@ -215,7 +233,7 @@ permalink: /publications/
 
     <ol class="pub-list" id="peer-reviewed-publications" reversed>
 
-        <li class="pub-item" value="10" data-tags="extreme first-author">
+        <li class="pub-item" value="10" data-tags="extreme first-author corresponding-author">
           <div class="pub-row">
             <div class="pub-main">
               <p class="pub-title"><strong>M. Ghosh</strong>, S. Ketchum, S. Glenzer, A. Gleason, “Toward Scalable Atomistic Modeling of Low-Density PMMA Foams for Inertial Fusion Energy”</p>
