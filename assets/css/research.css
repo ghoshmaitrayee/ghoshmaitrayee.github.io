@@ -59,12 +59,6 @@
   outline-offset: 2px;
 }
 
-.home-planet-controls [data-planet-rotation] {
-  top: 0.35rem;
-  right: 0.35rem;
-  font-size: 0.85rem;
-}
-
 .home-planet-controls [data-planet-step] {
   bottom: 0.35rem;
 }

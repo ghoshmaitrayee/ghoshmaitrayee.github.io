@@ -24,7 +24,6 @@ From January 2024 to October 2026, I was a postdoctoral scholar in the High Ener
         <img src="{{ '/images/research/home-mars.webp' | relative_url }}" alt="Global color view of Mars showing its rust-colored surface and dark terrain" width="750" height="750" hidden>
         <img src="{{ '/images/research/home-ice-giants.webp' | relative_url }}" alt="Voyager 2 images of Neptune on the left and Uranus on the right" width="960" height="600" hidden>
         <div class="home-planet-controls" hidden>
-          <button type="button" data-planet-rotation aria-label="Pause planet slideshow" title="Pause slideshow"><span aria-hidden="true">Ⅱ</span></button>
           <button type="button" data-planet-step="-1" aria-label="Previous planet image" title="Previous image"><span aria-hidden="true">‹</span></button>
           <button type="button" data-planet-step="1" aria-label="Next planet image" title="Next image"><span aria-hidden="true">›</span></button>
           <span class="sr-only" role="status"></span>
@@ -52,5 +51,5 @@ From January 2024 to October 2026, I was a postdoctoral scholar in the High Ener
 - **2025** · Best Postdoc Talk Award, High Energy Density Science Summer School.
 - **2025–2026** · Principal investigator on two NERSC DOE Mission Science allocations for studies of nickel and polymer foams.
 
-<link rel="stylesheet" href="{{ '/assets/css/research.css' | relative_url }}?v=corner-controls">
-<script defer src="{{ '/assets/js/home-planet-carousel.js' | relative_url }}?v=corner-controls"></script>
+<link rel="stylesheet" href="{{ '/assets/css/research.css' | relative_url }}?v=corner-arrows">
+<script defer src="{{ '/assets/js/home-planet-carousel.js' | relative_url }}?v=corner-arrows"></script>
