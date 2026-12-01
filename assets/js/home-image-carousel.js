@@ -4,6 +4,8 @@ document.querySelectorAll('.home-image-carousel').forEach(carousel => {
   const dots = [...controls.querySelectorAll('button')];
   const status = controls.querySelector('[role="status"]');
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const caption = carousel.querySelector('figcaption');
+  const rotationMs = Number(carousel.dataset.rotationMs ?? 6000);
   let currentSlide = 0;
   let timer;
 
@@ -19,23 +21,27 @@ document.querySelectorAll('.home-image-carousel').forEach(carousel => {
     window.clearInterval(timer);
   }
 
+  function restartRotation() {
+    pause();
+    if (reducedMotion.matches) return;
+
+    timer = window.setInterval(() => {
+      if (!document.hidden && !caption.contains(document.activeElement)) {
+        showSlide((currentSlide + 1) % slides.length);
+      }
+    }, rotationMs);
+  }
+
   dots.forEach((button, index) => {
     button.addEventListener('click', () => {
-      pause();
       showSlide(index);
+      restartRotation();
       status.textContent = slides[currentSlide].alt;
     });
   });
 
-  carousel.querySelector('figcaption').addEventListener('focusin', pause);
-  reducedMotion.addEventListener('change', event => {
-    if (event.matches) pause();
-  });
+  reducedMotion.addEventListener('change', restartRotation);
 
   controls.hidden = false;
-  if (!reducedMotion.matches) {
-    timer = window.setInterval(() => {
-      if (!document.hidden) showSlide((currentSlide + 1) % slides.length);
-    }, Number(carousel.dataset.rotationMs ?? 6000));
-  }
+  restartRotation();
 });

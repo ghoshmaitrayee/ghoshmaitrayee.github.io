@@ -36,9 +36,9 @@ From January 2024 to October 2026, I was a postdoctoral scholar in the High Ener
   <div class="home-image-carousel" data-rotation-ms="8000" role="group" aria-label="Inertial fusion images">
     <figure class="home-image-slides home-fusion-slides">
       <div class="home-image-frame">
-        <img src="{{ '/images/research/lle-direct-drive-dark.webp' | relative_url }}" alt="Direct drive. Laser beams strike the fusion capsule from several directions." width="880" height="550">
+        <img src="{{ '/images/research/lle-direct-drive-dark.webp' | relative_url }}?v=rotation-refresh" alt="Direct drive. Laser beams strike the fusion capsule from several directions." width="880" height="550">
         <span class="home-fusion-title" aria-hidden="true">Direct Drive</span>
-        <img src="{{ '/images/research/lle-indirect-drive-dark.webp' | relative_url }}" alt="Indirect drive. Lasers enter a gold enclosure, where they produce X-rays that drive the capsule implosion." width="880" height="550" hidden>
+        <img src="{{ '/images/research/lle-indirect-drive-dark.webp' | relative_url }}?v=rotation-refresh" alt="Indirect drive. Lasers enter a gold enclosure, where they produce X-rays that drive the capsule implosion." width="880" height="550" hidden>
         <span class="home-fusion-title" aria-hidden="true">Indirect Drive</span>
         <div class="home-image-controls" hidden>
           <button type="button" aria-label="Show direct-drive illustration" title="Direct drive" aria-current="true"></button>
@@ -65,4 +65,4 @@ From January 2024 to October 2026, I was a postdoctoral scholar in the High Ener
 - **2025–2026** · Principal investigator on two NERSC DOE Mission Science allocations for studies of nickel and polymer foams.
 
 <link rel="stylesheet" href="{{ '/assets/css/research.css' | relative_url }}?v=fusion-dark">
-<script defer src="{{ '/assets/js/home-image-carousel.js' | relative_url }}"></script>
+<script defer src="{{ '/assets/js/home-image-carousel.js' | relative_url }}?v=rotation-refresh"></script>
