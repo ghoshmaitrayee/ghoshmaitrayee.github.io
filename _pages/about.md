@@ -17,13 +17,13 @@ From January 2024 to October 2026, I was a postdoctoral scholar in the High Ener
 [View my CV]({{ '/cv/' | relative_url }}){: .btn }
 
 <div class="home-research-panels">
-  <div class="home-planet-carousel" role="group" aria-label="Planet images">
-    <figure class="home-planet-slides">
-      <div class="home-planet-frame">
+  <div class="home-image-carousel" role="group" aria-label="Planet images">
+    <figure class="home-image-slides">
+      <div class="home-image-frame">
         <img src="{{ '/images/research/earth-super-earth.webp' | relative_url }}" alt="NASA illustration comparing Earth on the left with the much larger super-Earth GJ 1214 b on the right" width="460" height="285">
         <img src="{{ '/images/research/home-mars.webp' | relative_url }}" alt="Global color view of Mars showing its rust-colored surface and dark terrain" width="750" height="750" hidden>
         <img src="{{ '/images/research/home-ice-giants.webp' | relative_url }}" alt="Voyager 2 images of Neptune on the left and Uranus on the right" width="960" height="600" hidden>
-        <div class="home-planet-controls" hidden>
+        <div class="home-image-controls" hidden>
           <button type="button" aria-label="Show Earth and the super-Earth" title="Earth and the super-Earth" aria-current="true"></button>
           <button type="button" aria-label="Show Mars" title="Mars"></button>
           <button type="button" aria-label="Show Neptune and Uranus" title="Neptune and Uranus"></button>
@@ -33,10 +33,22 @@ From January 2024 to October 2026, I was a postdoctoral scholar in the High Ener
       <figcaption><strong>Planetary worlds.</strong> Earth and the exoplanet GJ 1214 b, rocky Mars, and the ice giants Neptune and Uranus. Image credits for <a href="https://science.nasa.gov/asset/hubble/planet-comparison-graphic-illustration/">Earth and GJ 1214 b</a>, <a href="https://images.nasa.gov/details/PIA00407">Mars</a>, <a href="https://images.nasa.gov/details/PIA01492">Neptune</a>, and <a href="https://science.nasa.gov/resource/uranus-as-seen-by-nasas-voyager-2/">Uranus</a>.</figcaption>
     </figure>
   </div>
-  <figure>
-    <img src="{{ '/images/research/slam-fusion-capsule.webp' | relative_url }}" alt="Concept illustration with blue beams converging on a bright fusion capsule at the center of a circular chamber" width="624" height="390">
-    <figcaption><strong>Inertial fusion capsule.</strong> Concept illustration from my SLAC SLAM presentation, showing radiation converging on a capsule.</figcaption>
-  </figure>
+  <div class="home-image-carousel" data-rotation-ms="8000" role="group" aria-label="Inertial fusion images">
+    <figure class="home-image-slides">
+      <div class="home-image-frame">
+        <img src="{{ '/images/research/slam-fusion-capsule.webp' | relative_url }}" alt="Concept illustration with blue beams converging on a bright fusion capsule at the center of a circular chamber" width="624" height="390">
+        <img src="{{ '/images/research/inertial-fusion-target.webp' | relative_url }}" alt="Gold-colored indirect-drive fusion target mounted on a positioning assembly at the National Ignition Facility" width="744" height="425" hidden>
+        <img src="{{ '/images/research/omega-wetted-foam.webp' | relative_url }}" alt="Close-up of a mounted wetted-foam target used in direct-drive experiments on the OMEGA laser" width="788" height="525" hidden>
+        <div class="home-image-controls" hidden>
+          <button type="button" aria-label="Show fusion capsule illustration" title="Fusion capsule illustration" aria-current="true"></button>
+          <button type="button" aria-label="Show NIF indirect-drive target" title="NIF indirect-drive target"></button>
+          <button type="button" aria-label="Show LLE OMEGA direct-drive target" title="LLE OMEGA direct-drive target"></button>
+          <span class="sr-only" role="status"></span>
+        </div>
+      </div>
+      <figcaption><strong>Inertial fusion targets.</strong> A capsule illustration from my SLAC SLAM presentation, an <a href="https://www.llnl.gov/news/lab-report/llnl-report-april-8-2022">indirect-drive target at NIF</a> (Jason Laurea / LLNL), and a <a href="https://www.lle.rochester.edu/publications/lle-in-focus/a-gentle-puff-with-a-big-impact-a-new-system-advances-cryogenic-target-technology/">direct-drive wetted-foam target on OMEGA</a> (University of Rochester LLE).</figcaption>
+    </figure>
+  </div>
 </div>
 
 ## Selected research
@@ -52,5 +64,5 @@ From January 2024 to October 2026, I was a postdoctoral scholar in the High Ener
 - **2025** · Best Postdoc Talk Award, High Energy Density Science Summer School.
 - **2025–2026** · Principal investigator on two NERSC DOE Mission Science allocations for studies of nickel and polymer foams.
 
-<link rel="stylesheet" href="{{ '/assets/css/research.css' | relative_url }}?v=compact-dots">
-<script defer src="{{ '/assets/js/home-planet-carousel.js' | relative_url }}?v=slide-dots"></script>
+<link rel="stylesheet" href="{{ '/assets/css/research.css' | relative_url }}?v=fusion-slideshow">
+<script defer src="{{ '/assets/js/home-image-carousel.js' | relative_url }}"></script>

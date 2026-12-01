@@ -26,15 +26,15 @@
   line-height: 1.5;
 }
 
-.home-research-panels .home-planet-slides img[hidden] {
+.home-research-panels .home-image-slides img[hidden] {
   display: none;
 }
 
-.home-planet-frame {
+.home-image-frame {
   position: relative;
 }
 
-.home-planet-controls:not([hidden]) {
+.home-image-controls:not([hidden]) {
   position: absolute;
   bottom: 0.35rem;
   left: 50%;
@@ -42,7 +42,7 @@
   display: flex;
 }
 
-.home-planet-controls button {
+.home-image-controls button {
   display: grid;
   place-items: center;
   width: 24px;
@@ -54,7 +54,7 @@
   cursor: pointer;
 }
 
-.home-planet-controls button::before {
+.home-image-controls button::before {
   content: "";
   box-sizing: border-box;
   width: 8px;
@@ -63,24 +63,24 @@
   border-radius: 50%;
 }
 
-.home-planet-controls button:first-child::before {
+.home-image-controls button:first-child::before {
   transform: translateX(8px);
 }
 
-.home-planet-controls button:last-of-type::before {
+.home-image-controls button:last-of-type::before {
   transform: translateX(-8px);
 }
 
-.home-planet-controls button[aria-current="true"]::before {
+.home-image-controls button[aria-current="true"]::before {
   background: #fff;
 }
 
-.home-planet-controls button:hover,
-.home-planet-controls button:focus-visible {
+.home-image-controls button:hover,
+.home-image-controls button:focus-visible {
   background: rgb(255 255 255 / 20%);
 }
 
-.home-planet-controls button:focus-visible {
+.home-image-controls button:focus-visible {
   outline: 2px solid #fff;
   outline-offset: -2px;
 }

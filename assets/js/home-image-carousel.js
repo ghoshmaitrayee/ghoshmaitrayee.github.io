@@ -1,7 +1,6 @@
-(() => {
-  const carousel = document.querySelector('.home-planet-carousel');
-  const slides = [...carousel.querySelectorAll('.home-planet-slides img')];
-  const controls = carousel.querySelector('.home-planet-controls');
+document.querySelectorAll('.home-image-carousel').forEach(carousel => {
+  const slides = [...carousel.querySelectorAll('.home-image-slides img')];
+  const controls = carousel.querySelector('.home-image-controls');
   const dots = [...controls.querySelectorAll('button')];
   const status = controls.querySelector('[role="status"]');
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
@@ -37,6 +36,6 @@
   if (!reducedMotion.matches) {
     timer = window.setInterval(() => {
       if (!document.hidden) showSlide((currentSlide + 1) % slides.length);
-    }, 6000);
+    }, Number(carousel.dataset.rotationMs ?? 6000));
   }
-})();
+});
