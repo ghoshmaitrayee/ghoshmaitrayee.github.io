@@ -34,19 +34,17 @@ From January 2024 to October 2026, I was a postdoctoral scholar in the High Ener
     </figure>
   </div>
   <div class="home-image-carousel" data-rotation-ms="8000" role="group" aria-label="Inertial fusion images">
-    <figure class="home-image-slides">
+    <figure class="home-image-slides home-fusion-slides">
       <div class="home-image-frame">
-        <img src="{{ '/images/research/slam-fusion-capsule.webp' | relative_url }}" alt="Concept illustration with blue beams converging on a bright fusion capsule at the center of a circular chamber" width="624" height="390">
-        <img src="{{ '/images/research/inertial-fusion-target.webp' | relative_url }}" alt="Gold-colored indirect-drive fusion target mounted on a positioning assembly at the National Ignition Facility" width="744" height="425" hidden>
-        <img src="{{ '/images/research/omega-wetted-foam.webp' | relative_url }}" alt="Close-up of a mounted wetted-foam target used in direct-drive experiments on the OMEGA laser" width="788" height="525" hidden>
+        <img src="{{ '/images/research/omega-direct-drive.webp' | relative_url }}" alt="University of Rochester illustration of OMEGA laser beams striking the outer shell of a fusion capsule in direct drive" width="1000" height="964">
+        <img src="{{ '/images/research/icf-drive-comparison.webp' | relative_url }}" alt="Indirect drive at left uses X-rays from a metal cylinder to compress the fuel capsule. Direct drive at right aims lasers at the capsule itself." width="1200" height="1166" hidden>
         <div class="home-image-controls" hidden>
-          <button type="button" aria-label="Show fusion capsule illustration" title="Fusion capsule illustration" aria-current="true"></button>
-          <button type="button" aria-label="Show NIF indirect-drive target" title="NIF indirect-drive target"></button>
-          <button type="button" aria-label="Show LLE OMEGA direct-drive target" title="LLE OMEGA direct-drive target"></button>
+          <button type="button" aria-label="Show OMEGA direct-drive illustration" title="OMEGA direct drive" aria-current="true"></button>
+          <button type="button" aria-label="Show indirect- and direct-drive comparison" title="Indirect and direct drive"></button>
           <span class="sr-only" role="status"></span>
         </div>
       </div>
-      <figcaption><strong>Inertial fusion targets.</strong> A capsule illustration from my SLAC SLAM presentation, an <a href="https://www.llnl.gov/news/lab-report/llnl-report-april-8-2022">indirect-drive target at NIF</a> (Jason Laurea / LLNL), and a <a href="https://www.lle.rochester.edu/publications/lle-in-focus/a-gentle-puff-with-a-big-impact-a-new-system-advances-cryogenic-target-technology/">direct-drive wetted-foam target on OMEGA</a> (University of Rochester LLE).</figcaption>
+      <figcaption><strong>Laser-driven fusion.</strong> At Rochester’s OMEGA laser, beams strike the capsule directly. In NIF’s indirect-drive experiments, lasers heat a metal enclosure that produces the X-rays that drive the implosion. Images by <a href="https://www.rochester.edu/newscenter/a-first-for-direct-drive-fusion/">Michael Osadciw / University of Rochester</a> and <a href="https://bigthink.com/the-future/nuclear-fusion-power-update/">5W Infographic / Knowable Magazine, via Big Think</a>.</figcaption>
     </figure>
   </div>
 </div>
@@ -64,5 +62,5 @@ From January 2024 to October 2026, I was a postdoctoral scholar in the High Ener
 - **2025** · Best Postdoc Talk Award, High Energy Density Science Summer School.
 - **2025–2026** · Principal investigator on two NERSC DOE Mission Science allocations for studies of nickel and polymer foams.
 
-<link rel="stylesheet" href="{{ '/assets/css/research.css' | relative_url }}?v=fusion-slideshow">
+<link rel="stylesheet" href="{{ '/assets/css/research.css' | relative_url }}?v=fusion-diagrams">
 <script defer src="{{ '/assets/js/home-image-carousel.js' | relative_url }}"></script>

@@ -71,6 +71,18 @@
   transform: translateX(-8px);
 }
 
+.home-fusion-slides .home-image-controls button::before {
+  box-shadow: 0 0 0 1px rgb(0 0 0 / 70%);
+}
+
+.home-fusion-slides .home-image-controls button:first-child::before {
+  transform: translateX(4px);
+}
+
+.home-fusion-slides .home-image-controls button:last-of-type::before {
+  transform: translateX(-4px);
+}
+
 .home-image-controls button[aria-current="true"]::before {
   background: #fff;
 }
