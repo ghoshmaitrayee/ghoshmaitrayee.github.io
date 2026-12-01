@@ -1,3 +1,31 @@
+.home-research-panels {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0 2rem;
+}
+
+.home-research-panels figure {
+  display: block;
+  margin: 0;
+}
+
+.home-research-panels img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: contain;
+  background: #000;
+  border-radius: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.home-research-panels figcaption {
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
 .research-image {
   display: block;
   margin: 1.5rem 0 2rem;
