@@ -17,10 +17,28 @@ From January 2024 to October 2026, I was a postdoctoral scholar in the High Ener
 [View my CV]({{ '/cv/' | relative_url }}){: .btn }
 
 <div class="home-research-panels">
-  <figure>
-    <img src="{{ '/images/research/earth-super-earth.webp' | relative_url }}" alt="NASA illustration comparing Earth on the left with the much larger super-Earth GJ 1214 b on the right" width="460" height="285">
-    <figcaption><strong>Earth and a super-Earth.</strong> Artist’s illustration of GJ 1214 b, an exoplanet with more than six times Earth’s mass, shown next to Earth. <a href="https://science.nasa.gov/asset/hubble/planet-comparison-graphic-illustration/">NASA, ESA, A. Feild, and G. Bacon (STScI)</a>.</figcaption>
-  </figure>
+  <div class="home-planet-carousel" role="group" aria-label="Planet images">
+    <div class="home-planet-slides">
+      <figure>
+        <img src="{{ '/images/research/earth-super-earth.webp' | relative_url }}" alt="NASA illustration comparing Earth on the left with the much larger super-Earth GJ 1214 b on the right" width="460" height="285">
+        <figcaption><strong>Earth and a super-Earth.</strong> Artist’s illustration of GJ 1214 b, an exoplanet with more than six times Earth’s mass, shown next to Earth. <a href="https://science.nasa.gov/asset/hubble/planet-comparison-graphic-illustration/">NASA, ESA, A. Feild, and G. Bacon (STScI)</a>.</figcaption>
+      </figure>
+      <figure hidden>
+        <img src="{{ '/images/research/home-mars.webp' | relative_url }}" alt="Global color view of Mars showing its rust-colored surface and dark terrain" width="750" height="750" loading="lazy">
+        <figcaption><strong>Mars.</strong> A global color view of the rocky planet. <a href="https://images.nasa.gov/details/PIA00407">NASA/JPL</a>.</figcaption>
+      </figure>
+      <figure hidden>
+        <img src="{{ '/images/research/home-ice-giants.webp' | relative_url }}" alt="Voyager 2 images of Neptune on the left and Uranus on the right" width="960" height="600" loading="lazy">
+        <figcaption><strong>Neptune and Uranus.</strong> Voyager 2 photographed both of our solar system’s ice giants. <a href="https://images.nasa.gov/details/PIA01492">Neptune</a> and <a href="https://science.nasa.gov/resource/uranus-as-seen-by-nasas-voyager-2/">Uranus</a> images from NASA/JPL.</figcaption>
+      </figure>
+    </div>
+    <div class="home-planet-controls" hidden>
+      <button class="btn" type="button" data-planet-rotation>Pause</button>
+      <button class="btn" type="button" data-planet-step="-1" aria-label="Previous planet image">Previous</button>
+      <button class="btn" type="button" data-planet-step="1" aria-label="Next planet image">Next</button>
+      <span class="sr-only" role="status"></span>
+    </div>
+  </div>
   <figure>
     <img src="{{ '/images/research/slam-fusion-capsule.webp' | relative_url }}" alt="Concept illustration with blue beams converging on a bright fusion capsule at the center of a circular chamber" width="624" height="390">
     <figcaption><strong>Inertial fusion capsule.</strong> Concept illustration from my SLAC SLAM presentation, showing radiation converging on a capsule.</figcaption>
@@ -40,4 +58,5 @@ From January 2024 to October 2026, I was a postdoctoral scholar in the High Ener
 - **2025** · Best Postdoc Talk Award, High Energy Density Science Summer School.
 - **2025–2026** · Principal investigator on two NERSC DOE Mission Science allocations for studies of nickel and polymer foams.
 
-<link rel="stylesheet" href="{{ '/assets/css/research.css' | relative_url }}?v=home-panels">
+<link rel="stylesheet" href="{{ '/assets/css/research.css' | relative_url }}?v=planet-carousel">
+<script defer src="{{ '/assets/js/home-planet-carousel.js' | relative_url }}"></script>

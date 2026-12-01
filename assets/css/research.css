@@ -26,6 +26,30 @@
   line-height: 1.5;
 }
 
+.home-planet-slides {
+  display: grid;
+}
+
+.home-research-panels .home-planet-slides figure {
+  grid-area: 1 / 1;
+}
+
+.home-research-panels .home-planet-slides figure[hidden] {
+  display: block;
+  visibility: hidden;
+}
+
+.home-planet-controls:not([hidden]) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 0.5rem;
+}
+
+.home-planet-controls .btn {
+  margin: 0;
+}
+
 .research-image {
   display: block;
   margin: 1.5rem 0 2rem;
