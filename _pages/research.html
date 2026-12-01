@@ -117,7 +117,8 @@ redirect_from:
 
   <section class="research-theme portfolio-more" id="research-directions" aria-labelledby="methods-heading">
     <h2 id="methods-heading">Computational methods &amp; machine learning</h2>
-    <p>I combine first-principles molecular dynamics with machine-learned models of atomic forces to study materials across a wider range of system sizes and timescales. Applications include <a href="{{ '/talks/' | relative_url }}">simulations of nickel under planetary core conditions</a> and <a href="#fusion-energy">image-informed models of polymer foams</a>.</p>
+    <p>In my <a href="{{ '/talks/' | relative_url }}">simulations of nickel at planetary core conditions</a>, I use on-the-fly machine-learned force fields (MLFFs) in the Vienna Ab initio Simulation Package (VASP). During training, the force field predicts atomic forces and estimates its uncertainty as the atoms move. When that uncertainty exceeds a threshold, VASP performs a density functional theory (DFT) calculation for the new configuration and uses it to update the model.</p>
+    <p>Once the model has learned enough about the configurations it encounters, it can take many simulation steps using its own force predictions. Skipping those repeated electronic-structure calculations makes larger simulations and longer trajectories practical. <a href="https://doi.org/10.1103/PhysRevB.100.014105">Method reference: Jinnouchi, Karsai, and Kresse (2019)</a>.</p>
     <p>My earlier work explored the electronic origins of structural distortion in atomically thin silicene, germanene, and stanene. <a href="https://doi.org/10.1007/s12034-018-1634-y">Read the two-dimensional materials paper</a>.</p>
   </section>
 
