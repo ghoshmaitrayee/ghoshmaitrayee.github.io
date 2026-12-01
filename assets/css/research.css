@@ -1,0 +1,35 @@
+.research-image {
+  display: block;
+  margin: 1.5rem 0 2rem;
+}
+
+.research-image img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: contain;
+  background: #06101d;
+  border-radius: 0.5rem;
+}
+
+.research-image figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+.research-topics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: 1.25rem;
+}
+
+.research-topics section {
+  border: 1px solid currentColor;
+  border-radius: 0.5rem;
+  padding: 1rem;
+}
+
+.research-topics h2 {
+  margin-top: 0;
+}
