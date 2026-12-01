@@ -22,8 +22,8 @@ From January 2024 to October 2026, I was a postdoctoral scholar in the High Ener
     <figcaption><strong>Earth and a super-Earth.</strong> Artist’s illustration of GJ 1214 b, an exoplanet with more than six times Earth’s mass, shown next to Earth. <a href="https://science.nasa.gov/asset/hubble/planet-comparison-graphic-illustration/">NASA, ESA, A. Feild, and G. Bacon (STScI)</a>.</figcaption>
   </figure>
   <figure>
-    <img src="{{ '/images/research/ife-capsule-x-rays.webp' | relative_url }}" alt="Illustration of a whole spherical fusion capsule with blue X-rays directed inward from all sides" width="960" height="600">
-    <figcaption><strong>Inertial fusion capsule.</strong> Illustration of X-rays striking the capsule from all sides.</figcaption>
+    <img src="{{ '/images/research/slam-fusion-capsule.webp' | relative_url }}" alt="Concept illustration with blue beams converging on a bright fusion capsule at the center of a circular chamber" width="624" height="390">
+    <figcaption><strong>Inertial fusion capsule.</strong> Concept illustration from my SLAC SLAM presentation, showing radiation converging on a capsule.</figcaption>
   </figure>
 </div>
 
