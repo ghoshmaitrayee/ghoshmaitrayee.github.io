@@ -135,6 +135,10 @@ html[data-theme="dark"] .research-portfolio {
   background: var(--portfolio-surface);
 }
 
+.portfolio-fusion-project .portfolio-fusion-figure {
+  margin: 0.85rem 0;
+}
+
 .portfolio-fusion-project h3 {
   margin: 0 0 0.65rem;
   font-size: 1.15rem;
