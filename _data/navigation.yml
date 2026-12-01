@@ -1,6 +1,6 @@
 main:
   - title: "Research"
-    url: /research/
+    url: /research/?v=illustrated
 
   - title: "Publications"
     url: /publications/
