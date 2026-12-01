@@ -8,7 +8,7 @@ redirect_from:
   - /portfolio/
 ---
 
-<link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url }}?v=flowchart-layout">
+<link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url }}?v=slam-research">
 
 <div class="research-portfolio">
   <p class="portfolio-intro">What happens to diamond, iron, and rock-forming minerals deep inside planets? I use atomic-scale simulations to study how materials move, melt, conduct heat, and respond to compression in planetary interiors and fusion energy research.</p>
@@ -23,7 +23,7 @@ redirect_from:
   <section class="research-theme" id="planetary-interiors" aria-labelledby="planetary-heading">
     <h2 id="planetary-heading">Planetary interiors &amp; mineral physics</h2>
     <p>My planetary research spans iron diffusion, diamond survival, and the melting and directional sound speeds of nickel at conditions relevant to Mars’s core.</p>
-    <article class="portfolio-study" id="diamond">
+    <article class="portfolio-study portfolio-study--wide-figure" id="diamond">
       <div class="portfolio-copy">
         <p class="portfolio-journal">Physical Review B · 2026</p>
         <h3>Can diamond survive inside ice giants?</h3>
@@ -32,8 +32,10 @@ redirect_from:
         <a href="https://doi.org/10.1103/r6hx-gbhj">Read the diamond survival paper</a>
       </div>
       <figure class="portfolio-photo">
-        <img src="{{ '/images/research/neptune-voyager2.webp' | relative_url }}" alt="Neptune’s blue disk and bright clouds photographed by Voyager 2" width="960" height="959">
-        <figcaption>Neptune as seen by Voyager 2. The simulations model conditions deep below the visible clouds. <a href="https://images.nasa.gov/details/PIA01492">NASA/JPL image</a>.</figcaption>
+        <a href="{{ '/images/research/slam-neptune-fusion.webp' | relative_url }}">
+          <img src="{{ '/images/research/slam-neptune-fusion.webp' | relative_url }}" alt="Concept illustration of diamonds inside Neptune alongside radiation converging on an inertial fusion capsule" width="1440" height="810">
+        </a>
+        <figcaption>Concept illustration from my SLAC SLAM presentation. The diamond study asks how carbon behaves in hydrogen-rich fluid deep inside an ice giant. The same simulation methods can help interpret how carbon-rich materials respond to extreme conditions in <a href="#fusion-energy">inertial fusion energy research</a>.</figcaption>
       </figure>
     </article>
 

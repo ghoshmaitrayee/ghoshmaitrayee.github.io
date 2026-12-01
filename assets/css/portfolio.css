@@ -180,3 +180,11 @@ html[data-theme="dark"] .research-portfolio {
   border-radius: 0.35rem;
   background: #fff;
 }
+
+.portfolio-study.portfolio-study--wide-figure {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.portfolio-study--wide-figure figure img {
+  max-height: none;
+}
