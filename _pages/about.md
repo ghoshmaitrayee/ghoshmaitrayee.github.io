@@ -18,7 +18,7 @@ From January 2024 to October 2026, I was a postdoctoral scholar in the High Ener
 
 <div class="home-research-panels">
   <div class="home-image-carousel" role="group" aria-label="Planet images">
-    <figure class="home-image-slides">
+    <figure class="home-image-slides home-planet-slides">
       <div class="home-image-frame">
         <img src="{{ '/images/research/earth-super-earth.webp' | relative_url }}" alt="NASA illustration comparing Earth on the left with the much larger super-Earth GJ 1214 b on the right" width="460" height="285">
         <img src="{{ '/images/research/home-mars.webp' | relative_url }}" alt="Global color view of Mars showing its rust-colored surface and dark terrain" width="750" height="750" hidden>
@@ -62,5 +62,5 @@ From January 2024 to October 2026, I was a postdoctoral scholar in the High Ener
 - **2025** · Best Postdoc Talk Award, High Energy Density Science Summer School.
 - **2025–2026** · Principal investigator on two NERSC DOE Mission Science allocations for studies of nickel and polymer foams.
 
-<link rel="stylesheet" href="{{ '/assets/css/research.css' | relative_url }}?v=fusion-theme">
+<link rel="stylesheet" href="{{ '/assets/css/research.css' | relative_url }}?v=home-theme">
 <script defer src="{{ '/assets/js/home-image-carousel.js' | relative_url }}?v=rotation-refresh"></script>

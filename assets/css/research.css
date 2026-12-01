@@ -32,6 +32,32 @@
 
 .home-image-frame {
   position: relative;
+  --slide-background: #f2f6fa;
+  --slide-dot-color: #34465a;
+}
+
+html[data-theme="dark"] .home-image-frame {
+  --slide-background: #101820;
+  --slide-dot-color: #fff;
+}
+
+.home-planet-slides .home-image-frame {
+  box-sizing: border-box;
+  aspect-ratio: 16 / 10;
+  padding: 0.35rem 0.35rem 24px;
+  margin-bottom: 0.5rem;
+  border-radius: 0.5rem;
+  background: var(--slide-background);
+}
+
+.home-research-panels .home-planet-slides img {
+  height: 100%;
+  margin: 0;
+  border-radius: 0.25rem;
+}
+
+.home-planet-slides .home-image-controls:not([hidden]) {
+  bottom: 0;
 }
 
 .home-image-controls:not([hidden]) {
@@ -61,7 +87,7 @@
   box-sizing: border-box;
   width: 3px;
   height: 3px;
-  border: 1px solid #fff;
+  border: 1px solid var(--slide-dot-color);
   border-radius: 50%;
 }
 
@@ -74,27 +100,7 @@
 }
 
 .home-research-panels .home-fusion-slides img {
-  background: #f2f6fa;
-}
-
-.home-fusion-slides .home-image-controls {
-  --fusion-dot-color: #34465a;
-}
-
-html[data-theme="dark"] .home-research-panels .home-fusion-slides img {
-  background: #101820;
-}
-
-html[data-theme="dark"] .home-fusion-slides .home-image-controls {
-  --fusion-dot-color: #fff;
-}
-
-.home-fusion-slides .home-image-controls button::before {
-  border-color: var(--fusion-dot-color);
-}
-
-.home-fusion-slides .home-image-controls button:focus-visible {
-  outline-color: var(--fusion-dot-color);
+  background: var(--slide-background);
 }
 
 .home-fusion-slides .home-image-controls button:first-child::before {
@@ -106,20 +112,16 @@ html[data-theme="dark"] .home-fusion-slides .home-image-controls {
 }
 
 .home-image-controls button[aria-current="true"]::before {
-  background: #fff;
-}
-
-.home-fusion-slides .home-image-controls button[aria-current="true"]::before {
-  background: var(--fusion-dot-color);
+  background: var(--slide-dot-color);
 }
 
 .home-image-controls button:hover,
 .home-image-controls button:focus-visible {
-  background: rgb(255 255 255 / 20%);
+  background: color-mix(in srgb, var(--slide-dot-color) 15%, transparent);
 }
 
 .home-image-controls button:focus-visible {
-  outline: 2px solid #fff;
+  outline: 2px solid var(--slide-dot-color);
   outline-offset: -2px;
 }
 
