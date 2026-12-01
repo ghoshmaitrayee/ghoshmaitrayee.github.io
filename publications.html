@@ -451,7 +451,7 @@ permalink: /publications/
   (function () {
     const chips = document.querySelectorAll('.pub-chip');
     const correspondence = document.querySelector('#scientific-correspondence');
-    const items = document.querySelectorAll('#peer-reviewed-publications .pub-item');
+    const items = Array.from(document.querySelectorAll('#peer-reviewed-publications .pub-item'));
 
     chips.forEach(chip => {
       chip.addEventListener('click', () => {
@@ -463,9 +463,14 @@ permalink: /publications/
         const filter = chip.dataset.filter;
         correspondence.hidden = filter !== 'all' && filter !== 'extreme';
 
-        items.forEach(item => {
+        const visibleItems = items.filter(item => {
           const tags = item.dataset.tags.split(' ');
-          item.classList.toggle('pub-hidden', filter !== 'all' && !tags.includes(filter));
+          const matches = filter === 'all' || tags.includes(filter);
+          item.classList.toggle('pub-hidden', !matches);
+          return matches;
+        });
+        visibleItems.forEach((item, index) => {
+          item.value = visibleItems.length - index;
         });
       });
     });
