@@ -73,23 +73,6 @@
   transform: translateX(-8px);
 }
 
-.home-fusion-title {
-  position: absolute;
-  top: 5%;
-  inset-inline: 0;
-  color: #fff;
-  font-family: inherit;
-  font-size: clamp(1rem, 0.85rem + 0.7vw, 1.4rem);
-  font-weight: 700;
-  line-height: 1.2;
-  text-align: center;
-  pointer-events: none;
-}
-
-.home-fusion-slides img[hidden] + .home-fusion-title {
-  display: none;
-}
-
 .home-fusion-slides .home-image-controls button:first-child::before {
   transform: translateX(4px);
 }
