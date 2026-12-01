@@ -1,7 +1,22 @@
-.home-research-panels {
+#main > .page:has(.home-research-panels) {
+  padding-inline-end: 0;
+}
+
+.home-research-panels,
+.home-chemistry-videos {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+  grid-template-columns: minmax(0, 1fr);
   gap: 1rem;
+}
+
+@media (min-width: 560px) {
+  .home-research-panels,
+  .home-chemistry-videos {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.home-research-panels {
   margin: 1.5rem 0 2rem;
 }
 
@@ -14,7 +29,7 @@
   display: block;
   width: 100%;
   height: auto;
-  aspect-ratio: 16 / 10;
+  aspect-ratio: 16 / 9;
   object-fit: contain;
   background: #000;
   border-radius: 0.5rem;
@@ -43,7 +58,7 @@ html[data-theme="dark"] .home-image-frame {
 
 .home-planet-slides .home-image-frame {
   box-sizing: border-box;
-  aspect-ratio: 16 / 10;
+  aspect-ratio: 16 / 9;
   padding: 0.35rem 0.35rem 24px;
   margin-bottom: 0.5rem;
   border-radius: 0.5rem;
@@ -133,12 +148,6 @@ html[data-theme="dark"] .home-image-frame {
 
 .home-chemistry-panel h3 {
   margin-top: 0;
-}
-
-.home-chemistry-videos {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
-  gap: 1rem;
 }
 
 .home-chemistry-videos video {
