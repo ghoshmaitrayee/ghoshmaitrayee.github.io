@@ -9,6 +9,9 @@ layout: compress
   <head>
     {% include head.html %}
     {% include head/custom.html %}
+    {% if page.wide_content %}
+      <link rel="stylesheet" href="{{ '/assets/css/wide-content.css' | relative_url }}">
+    {% endif %}
   </head>
 
   <body>

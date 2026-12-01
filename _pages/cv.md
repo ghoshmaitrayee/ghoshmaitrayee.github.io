@@ -2,7 +2,8 @@
 layout: single
 title: "Curriculum Vitae"
 permalink: /cv/
-author_profile: true
+author_profile: false
+wide_content: true
 redirect_from:
   - /resume
   - /cv-json/
