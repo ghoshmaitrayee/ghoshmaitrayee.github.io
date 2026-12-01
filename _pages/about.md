@@ -49,7 +49,6 @@ From January 2024 to October 2026, I was a postdoctoral scholar in the High Ener
   </div>
   <section class="home-chemistry-panel" aria-labelledby="home-chemistry-title">
     <h3 id="home-chemistry-title">Novel Chemistry at Extreme Conditions</h3>
-    <p>See how atoms move together inside a solid and how crystal order breaks down as a material melts.</p>
     <div class="home-chemistry-videos">
       <figure>
         <video controls playsinline preload="metadata" width="720" height="720" aria-label="Belonoshko and coauthors’ simulation of diffusion in solid iron">
