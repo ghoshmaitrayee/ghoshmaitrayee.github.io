@@ -47,6 +47,25 @@ From January 2024 to October 2026, I was a postdoctoral scholar in the High Ener
       <figcaption><strong>Laser-driven fusion.</strong> In direct drive, lasers strike the capsule. In indirect drive, lasers heat an enclosure that produces X-rays, which drive the implosion. Illustrations from the <a href="https://www.lle.rochester.edu/publications/lle-in-focus/fusion-science-high-yield-applications/">University of Rochester Laboratory for Laser Energetics</a>.</figcaption>
     </figure>
   </div>
+  <section class="home-chemistry-panel" aria-labelledby="home-chemistry-title">
+    <h3 id="home-chemistry-title">Novel Chemistry at Extreme Conditions</h3>
+    <p>See how atoms move together inside a solid and how crystal order breaks down as a material melts.</p>
+    <div class="home-chemistry-videos">
+      <figure>
+        <video controls playsinline preload="none" width="480" height="270" aria-label="Illustration of cooperative diffusion in solid iron" poster="{{ '/videos/research/cooperative-diffusion.webp' | relative_url }}">
+          <source src="{{ '/videos/research/cooperative-diffusion.mp4' | relative_url }}" type="video/mp4">
+        </video>
+        <figcaption><strong>Cooperative diffusion.</strong> The highlighted atoms move together while the surrounding iron crystal stays ordered. <a href="https://doi.org/10.1088/1361-648X/acba71">Read the iron study</a>.</figcaption>
+      </figure>
+      <figure>
+        <video controls playsinline preload="none" width="480" height="270" aria-label="Illustration of a crystal melting" poster="{{ '/videos/research/crystal-melting.webp' | relative_url }}">
+          <source src="{{ '/videos/research/crystal-melting.mp4' | relative_url }}" type="video/mp4">
+        </video>
+        <figcaption><strong>Phase transition.</strong> As the crystal melts, atoms lose their regular arrangement and move more freely. <a href="{{ '/research/' | relative_url }}?v=themes">Explore the research</a>.</figcaption>
+      </figure>
+    </div>
+    <p class="home-chemistry-note">Both videos are schematic illustrations.</p>
+  </section>
 </div>
 
 ## Selected research
@@ -62,5 +81,5 @@ From January 2024 to October 2026, I was a postdoctoral scholar in the High Ener
 - **2025** · Best Postdoc Talk Award, High Energy Density Science Summer School.
 - **2025–2026** · Principal investigator on two NERSC DOE Mission Science allocations for studies of nickel and polymer foams.
 
-<link rel="stylesheet" href="{{ '/assets/css/research.css' | relative_url }}?v=home-theme">
+<link rel="stylesheet" href="{{ '/assets/css/research.css' | relative_url }}?v=chemistry-videos">
 <script defer src="{{ '/assets/js/home-image-carousel.js' | relative_url }}?v=rotation-refresh"></script>

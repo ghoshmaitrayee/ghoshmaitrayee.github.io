@@ -125,6 +125,37 @@ html[data-theme="dark"] .home-image-frame {
   outline-offset: -2px;
 }
 
+.home-chemistry-panel {
+  grid-column: 1 / -1;
+  border-top: 1px solid var(--global-dark-border-color, #d6dce2);
+  padding-top: 0.75rem;
+}
+
+.home-chemistry-panel h3 {
+  margin-top: 0;
+}
+
+.home-chemistry-videos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+  gap: 1rem;
+}
+
+.home-chemistry-videos video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  margin-bottom: 0.5rem;
+  border-radius: 0.5rem;
+  background: #132538;
+}
+
+.home-chemistry-panel .home-chemistry-note {
+  margin: 0.5rem 0 0;
+  font-size: 0.8rem;
+}
+
 .research-image {
   display: block;
   margin: 1.5rem 0 2rem;
