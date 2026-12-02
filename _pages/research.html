@@ -31,11 +31,44 @@ redirect_from:
         <p>Tracking individual atoms with quantum simulations and machine-learned models helped us see what happened at the diamond–fluid boundary. The results help identify conditions where diamonds could persist inside planets such as Neptune.</p>
         <a href="https://doi.org/10.1103/r6hx-gbhj">Read the diamond survival paper</a>
       </div>
-      <figure class="portfolio-photo">
-        <a href="{{ '/images/research/slam-neptune-fusion.webp' | relative_url }}">
-          <img src="{{ '/images/research/slam-neptune-fusion.webp' | relative_url }}" alt="Concept illustration of diamonds inside Neptune alongside radiation converging on an inertial fusion capsule" width="1440" height="810">
-        </a>
-        <figcaption>Concept illustration from my SLAC SLAM presentation. The diamond study asks how carbon behaves in hydrogen-rich fluid deep inside an ice giant. The same simulation methods can help interpret how carbon-rich materials respond to extreme conditions in <a href="#fusion-energy">inertial fusion energy research</a>.</figcaption>
+      <div class="portfolio-figure-gallery" role="group" aria-label="Diamond survival figures">
+        <div class="portfolio-figure-buttons" hidden>
+          <button type="button" class="btn">Simulation snapshots</button>
+          <button type="button" class="btn">Diamond fraction</button>
+          <button type="button" class="btn">Temperature comparison</button>
+          <button type="button" class="btn">Planetary context</button>
+        </div>
+        <figure class="portfolio-paper-figure">
+          <a href="{{ '/images/portfolio/diamond-survival-snapshots.webp' | relative_url }}">
+            <img src="{{ '/images/portfolio/diamond-survival-snapshots.webp' | relative_url }}" alt="Atomic snapshots at 0 and 100 picoseconds showing blue diamond structures surrounded by hydrogen-rich fluid" width="736" height="520" loading="lazy">
+          </a>
+          <figcaption>At 300 GPa and 4,000 K, diamond remains visible after 100 ps in the simulation initialized with diamond surrounded by hydrogen. Study figure from my JHU presentation.</figcaption>
+        </figure>
+        <figure class="portfolio-paper-figure">
+          <a href="{{ '/images/portfolio/diamond-survival-fraction.webp' | relative_url }}">
+            <img src="{{ '/images/portfolio/diamond-survival-fraction.webp' | relative_url }}" alt="Diamond fraction initially falls and then recovers over a 100-picosecond simulation" width="729" height="560" loading="lazy">
+          </a>
+          <figcaption>The cubic diamond fraction first drops, then recovers as carbon–hydrogen bonds break and carbon–carbon bonds form. Study figure from my JHU presentation.</figcaption>
+        </figure>
+        <figure class="portfolio-paper-figure">
+          <a href="{{ '/images/portfolio/diamond-survival-temperatures.webp' | relative_url }}">
+            <img src="{{ '/images/portfolio/diamond-survival-temperatures.webp' | relative_url }}" alt="Atomic configurations retain blue diamond structure at 3,000 and 4,000 K and show dissolution at 5,000 K" width="832" height="616" loading="lazy">
+          </a>
+          <figcaption>At 150 GPa, machine-learned simulations show diamond survival at 3,000–4,000 K and dissolution at 5,000 K for the cases shown. Study figure from my JHU presentation.</figcaption>
+        </figure>
+        <figure class="portfolio-photo">
+          <a href="{{ '/images/research/slam-neptune-fusion.webp' | relative_url }}">
+            <img src="{{ '/images/research/slam-neptune-fusion.webp' | relative_url }}" alt="Concept illustration of diamonds inside Neptune alongside radiation converging on an inertial fusion capsule" width="1440" height="810">
+          </a>
+          <figcaption>Concept illustration from my SLAC SLAM presentation. The diamond study asks how carbon behaves in hydrogen-rich fluid deep inside an ice giant. The same simulation methods can help interpret how carbon-rich materials respond to extreme conditions in <a href="#fusion-energy">inertial fusion energy research</a>.</figcaption>
+        </figure>
+      </div>
+      <figure class="portfolio-plot-video">
+        <video controls playsinline preload="none" width="1280" height="720" aria-label="Video walkthrough of diamond survival snapshots and the diamond fraction over time" poster="{{ '/images/portfolio/diamond-survival-video-poster.webp' | relative_url }}">
+          <source src="{{ '/videos/research/diamond-survival-walkthrough.mp4' | relative_url }}" type="video/mp4">
+          <a href="{{ '/videos/research/diamond-survival-walkthrough.mp4' | relative_url }}">Open the diamond survival walkthrough</a>
+        </video>
+        <figcaption><strong>Diamond survival over 100 ps.</strong> Two simulation snapshots and a moving cursor on the reported diamond-fraction curve show partial dissolution followed by recovery.</figcaption>
       </figure>
     </article>
 
