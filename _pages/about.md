@@ -60,7 +60,7 @@ I am a former postdoctoral scholar in the High Energy Density Sciences Division 
         <video controls playsinline preload="none" width="1600" height="900" aria-label="Animation of the electronic density of states as alumina melts" poster="{{ '/images/portfolio/alumina-density-of-states-poster.webp' | relative_url }}">
           <source src="{{ '/videos/research/alumina-density-of-states.mp4' | relative_url }}" type="video/mp4">
         </video>
-        <figcaption><strong>Why molten alumina conducts better.</strong> As alumina melts, its electronic band gap closes, helping it conduct electricity more readily. The animation uses data digitized from Figure 4. <a href="https://doi.org/10.1103/PhysRevB.110.174107">Ghosh et al., <em>Physical Review B</em> (2024)</a>.</figcaption>
+        <figcaption><strong>Insulator-to-metal transition upon solid-to-liquid phase transition.</strong> As alumina melts, its electronic band gap closes, helping it conduct electricity more readily. The animation uses data digitized from Figure 4. <a href="https://doi.org/10.1103/PhysRevB.110.174107">Ghosh et al., <em>Physical Review B</em> (2024)</a>.</figcaption>
       </figure>
     </div>
   </section>
