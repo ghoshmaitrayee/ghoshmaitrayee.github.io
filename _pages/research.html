@@ -151,10 +151,31 @@ redirect_from:
         <p class="portfolio-journal">TMS 2027 proceedings · Accepted</p>
         <h4>How do pores change the behavior of PMMA foam?</h4>
         <p>Low-density poly(methyl methacrylate), or PMMA, is a candidate material for inertial fusion energy research. We used three-dimensional X-ray scans of a foam to map its voids and represent them in atomistic PMMA models. This gives us a way to compare porous models with uniform ones and ask how much the pore structure matters.</p>
-        <figure class="portfolio-fusion-figure">
-          <img src="{{ '/images/portfolio/polymer-foam-structure.webp' | relative_url }}" alt="Schematic cross-section with light pore spaces surrounded by a dark polymer matrix" width="1000" height="600" loading="lazy">
-          <figcaption>Foam schematic. In the study, the starting pore geometry came from a three-dimensional scan.</figcaption>
-        </figure>
+        <div class="portfolio-figure-gallery" role="group" aria-label="PMMA foam poster figures">
+          <div class="portfolio-figure-buttons" hidden>
+            <button type="button" class="btn">3D foam scan</button>
+            <button type="button" class="btn">Pore visualization</button>
+            <button type="button" class="btn">Model comparison</button>
+          </div>
+          <figure class="portfolio-paper-figure">
+            <a href="{{ '/images/portfolio/pmma-poster-scan.webp' | relative_url }}">
+              <img src="{{ '/images/portfolio/pmma-poster-scan.webp' | relative_url }}" alt="Three-dimensional scan rendering of a foam sample with triangular openings" width="958" height="900" loading="lazy">
+            </a>
+            <figcaption>The 3D foam scan provides the geometry used to identify voids.</figcaption>
+          </figure>
+          <figure class="portfolio-paper-figure">
+            <a href="{{ '/images/portfolio/pmma-poster-pores.webp' | relative_url }}">
+              <img src="{{ '/images/portfolio/pmma-poster-pores.webp' | relative_url }}" alt="Red volumes showing voids identified in the scanned foam" width="1148" height="900" loading="lazy">
+            </a>
+            <figcaption>The highlighted regions show the void space identified in the scan.</figcaption>
+          </figure>
+          <figure class="portfolio-paper-figure">
+            <a href="{{ '/images/portfolio/pmma-poster-comparison.webp' | relative_url }}">
+              <img src="{{ '/images/portfolio/pmma-poster-comparison.webp' | relative_url }}" alt="Side-by-side atomistic views of uniform PMMA at left and PMMA with visible dark voids at right" width="1064" height="520" loading="lazy">
+            </a>
+            <figcaption>Atomistic PMMA models before (left) and after (right) adding the scan-informed pores.</figcaption>
+          </figure>
+        </div>
         <p><strong>What the poster reports.</strong> Introducing the scan-informed pores reduced the modeled bulk density by about 14% across three starting densities.</p>
         <p><strong>What comes next.</strong> Compare pore collapse and shock propagation in porous and uniform models, and benchmark the predicted equation of state against reference data.</p>
         <p class="portfolio-journal">Poster by Sarah Ketchum, Maitrayee Ghosh, Arianna Gleason-Holbrook, and Siegfried Glenzer. <em>Image-Informed Equation of State of Hydrocarbon Ablator Foams for Inertial Fusion Energy.</em></p>
