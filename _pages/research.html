@@ -8,7 +8,7 @@ redirect_from:
   - /portfolio/
 ---
 
-<link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url }}?v=slam-research">
+<link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url }}?v=iron-figures">
 
 <div class="research-portfolio">
   <p class="portfolio-intro">What happens to diamond, iron, and rock-forming minerals deep inside planets? I use atomic-scale simulations to study how materials move, melt, conduct heat, and respond to compression in planetary interiors and fusion energy research.</p>
@@ -47,11 +47,45 @@ redirect_from:
         <p>This coordinated motion offers one way to connect the behavior of atoms to how deep planetary interiors transmit seismic waves.</p>
         <a href="https://doi.org/10.1088/1361-648X/acba71">Read the iron diffusion paper</a>
       </div>
-      <figure class="portfolio-paper-figure">
-        <a href="{{ '/images/portfolio/iron-atomic-motion.webp' | relative_url }}" aria-label="View the full-size iron atom motion figure">
-          <img src="{{ '/images/portfolio/iron-atomic-motion.webp' | relative_url }}" alt="Four simulation panels show small movements in solid iron, motion along chains at intermediate temperatures, and widespread motion in liquid iron" width="892" height="1004" loading="lazy">
-        </a>
-        <figcaption>Yellow arrows show how far and in what direction the red iron atoms moved. Panels b and c show the coordinated motion. Ghosh et al., <a href="https://doi.org/10.21203/rs.3.rs-1558928/v1">Research Square preprint, Fig. 1</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption>
+      <div class="iron-figure-gallery" role="group" aria-label="Iron diffusion figures">
+        <div class="iron-figure-buttons" hidden>
+          <button type="button" class="btn">Atomic motion</button>
+          <button type="button" class="btn">DeepMD diffusion</button>
+          <button type="button" class="btn">DeepMD vs. DFT</button>
+          <button type="button" class="btn">MSD and RDF</button>
+        </div>
+        <figure class="portfolio-paper-figure">
+          <a href="{{ '/images/portfolio/iron-atomic-motion.webp' | relative_url }}" aria-label="View the full-size iron atom motion figure">
+            <img src="{{ '/images/portfolio/iron-atomic-motion.webp' | relative_url }}" alt="Four simulation panels show small movements in solid iron, motion along chains at intermediate temperatures, and widespread motion in liquid iron" width="892" height="1004" loading="lazy">
+          </a>
+          <figcaption>Yellow arrows show how far and in what direction the red iron atoms moved. Panels b and c show the coordinated motion. Ghosh et al., <a href="https://doi.org/10.21203/rs.3.rs-1558928/v1">Research Square preprint, Fig. 1</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption>
+        </figure>
+        <figure class="portfolio-paper-figure">
+          <a href="{{ '/images/portfolio/iron-deepmd-displacements.webp' | relative_url }}">
+            <img src="{{ '/images/portfolio/iron-deepmd-displacements.webp' | relative_url }}" alt="Three views of DeepMD atomic displacements, with blue arrows over red iron atoms" width="727" height="299" loading="lazy">
+          </a>
+          <figcaption>Blue arrows show coordinated displacements along equivalent ⟨111⟩ directions in a 2,000-atom DeepMD simulation. <a href="https://iopscience.iop.org/article/10.1088/1361-648X/acba71/data">Fig. S16</a>.</figcaption>
+        </figure>
+        <figure class="portfolio-paper-figure">
+          <a href="{{ '/images/portfolio/iron-deepmd-rdf.webp' | relative_url }}">
+            <img src="{{ '/images/portfolio/iron-deepmd-rdf.webp' | relative_url }}" alt="Overlapping LAMMPS and DFT radial distribution curves for iron at 7000 K" width="631" height="411" loading="lazy">
+          </a>
+          <figcaption>The DeepMD and DFT radial distribution functions closely agree at 7,000 K. <a href="https://iopscience.iop.org/article/10.1088/1361-648X/acba71/data">Fig. S15</a>.</figcaption>
+        </figure>
+        <figure class="portfolio-paper-figure">
+          <a href="{{ '/images/portfolio/iron-msd-rdf.webp' | relative_url }}">
+            <img src="{{ '/images/portfolio/iron-msd-rdf.webp' | relative_url }}" alt="Mean-square displacement versus time and radial distribution function versus distance at four temperatures" width="1600" height="618" loading="lazy">
+          </a>
+          <figcaption>The steps in mean-square displacement at 7,000 and 8,000 K mark episodes of cooperative diffusion. <a href="https://doi.org/10.1088/1361-648X/acba71">Fig. 4</a>.</figcaption>
+        </figure>
+        <p class="portfolio-journal iron-figure-credit">Figures S15, S16 and 4 from Ghosh et al., <a href="https://doi.org/10.1088/1361-648X/acba71"><em>Cooperative diffusion in body-centered cubic iron in Earth and super-Earths’ inner core conditions</em>, J. Phys.: Condens. Matter 35, 154002 (2023)</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
+      </div>
+      <figure class="iron-plot-video">
+        <video controls playsinline preload="none" width="1280" height="720" aria-label="Video walkthrough of the published mean-square displacement and radial distribution plots" poster="{{ '/images/portfolio/iron-msd-rdf.webp' | relative_url }}">
+          <source src="{{ '/videos/research/iron-msd-rdf.mp4' | relative_url }}" type="video/mp4">
+          <a href="{{ '/videos/research/iron-msd-rdf.mp4' | relative_url }}">Open the plot walkthrough</a>
+        </video>
+        <figcaption><strong>MSD and radial distribution functions.</strong> A 16-second walkthrough of both panels in Fig. 4.</figcaption>
       </figure>
       <details class="portfolio-detail">
         <summary>See where coordinated motion appears on the phase diagram</summary>
@@ -143,3 +177,5 @@ redirect_from:
 
   <p class="portfolio-more">Browse the <a href="{{ '/publications/' | relative_url }}">full publication list</a>.</p>
 </div>
+
+<script defer src="{{ '/assets/js/iron-figure-gallery.js' | relative_url }}"></script>
