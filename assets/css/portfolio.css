@@ -189,22 +189,22 @@ html[data-theme="dark"] .research-portfolio {
   max-height: none;
 }
 
-.portfolio-study .iron-figure-gallery figure[hidden] {
+.portfolio-study .portfolio-figure-gallery figure[hidden] {
   display: none;
 }
 
-.iron-figure-buttons:not([hidden]) {
+.portfolio-figure-buttons:not([hidden]) {
   display: flex;
   flex-wrap: wrap;
   gap: 0.35rem;
   margin-bottom: 0.5rem;
 }
 
-.iron-figure-buttons .btn {
+.portfolio-figure-buttons .btn {
   margin: 0;
 }
 
-.iron-figure-buttons .btn[aria-pressed="true"] {
+.portfolio-figure-buttons .btn[aria-pressed="true"] {
   outline: 2px solid var(--portfolio-link);
   outline-offset: 1px;
 }

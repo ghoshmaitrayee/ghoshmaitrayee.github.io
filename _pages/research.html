@@ -8,7 +8,7 @@ redirect_from:
   - /portfolio/
 ---
 
-<link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url }}?v=iron-figures">
+<link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url }}?v=alumina-figures">
 
 <div class="research-portfolio">
   <p class="portfolio-intro">What happens to diamond, iron, and rock-forming minerals deep inside planets? I use atomic-scale simulations to study how materials move, melt, conduct heat, and respond to compression in planetary interiors and fusion energy research.</p>
@@ -47,8 +47,8 @@ redirect_from:
         <p>This coordinated motion offers one way to connect the behavior of atoms to how deep planetary interiors transmit seismic waves.</p>
         <a href="https://doi.org/10.1088/1361-648X/acba71">Read the iron diffusion paper</a>
       </div>
-      <div class="iron-figure-gallery" role="group" aria-label="Iron diffusion figures">
-        <div class="iron-figure-buttons" hidden>
+      <div class="portfolio-figure-gallery" role="group" aria-label="Iron diffusion figures">
+        <div class="portfolio-figure-buttons" hidden>
           <button type="button" class="btn">Atomic motion</button>
           <button type="button" class="btn">DeepMD diffusion</button>
           <button type="button" class="btn">DeepMD vs. DFT</button>
@@ -77,7 +77,7 @@ redirect_from:
           <source src="{{ '/videos/research/iron-msd-animation-events.mp4' | relative_url }}" type="video/mp4">
           <a href="{{ '/videos/research/iron-msd-animation-events.mp4' | relative_url }}">Open the MSD animation</a>
         </video>
-        <figcaption><strong>How the MSD curves evolve.</strong> The animation traces the four temperatures in Fig. 4(a), with markers in the zoomed view that flag cooperative diffusion events as MSD jumps at 7,000 and 8,000 K. Values are approximate and digitized from the published plot. <a href="{{ '/videos/research/iron-msd-digitized.csv' | relative_url }}" download>Download digitized data (CSV)</a> · <a href="{{ '/videos/research/iron-msd-rdf.mp4' | relative_url }}">Watch the MSD and RDF walkthrough</a>.</figcaption>
+        <figcaption><strong>How the MSD curves evolve.</strong> The animation traces the four temperatures in Fig. 4(a), with markers in the zoomed view that flag cooperative diffusion events as MSD jumps at 7,000 and 8,000 K.</figcaption>
       </figure>
       <details class="portfolio-detail">
         <summary>See where coordinated motion appears on the phase diagram</summary>
@@ -103,10 +103,36 @@ redirect_from:
         <p>Alumina and related mineral phases matter for understanding how heat and electric currents move through the interiors of rocky planets.</p>
         <a href="https://doi.org/10.1103/PhysRevB.110.174107">Read the alumina paper</a>
       </div>
-      <figure class="portfolio-photo">
-        <img src="{{ '/images/research/earth-apollo17.webp' | relative_url }}" alt="Earth from Apollo 17, with Africa, the Indian Ocean, and Antarctica visible" width="960" height="961" loading="lazy">
-        <figcaption>Earth photographed from Apollo 17. The study addresses conditions relevant to deep rocky mantles. <a href="https://commons.wikimedia.org/wiki/File:The_Earth_seen_from_Apollo_17.jpg">NASA image</a>.</figcaption>
-      </figure>
+      <div class="portfolio-figure-gallery" role="group" aria-label="Alumina research figures">
+        <div class="portfolio-figure-buttons" hidden>
+          <button type="button" class="btn">Phase diagram</button>
+          <button type="button" class="btn">Conductivity</button>
+          <button type="button" class="btn">Oxygen vacancy</button>
+          <button type="button" class="btn">Planetary context</button>
+        </div>
+        <figure class="portfolio-paper-figure">
+          <a href="{{ '/images/portfolio/alumina-phase-diagram.webp' | relative_url }}">
+            <img src="{{ '/images/portfolio/alumina-phase-diagram.webp' | relative_url }}" alt="Pressure–temperature diagram of alumina with solid phases and a shaded estimated melting range" width="640" height="435" loading="lazy">
+          </a>
+          <figcaption>The phase diagram locates the simulated solid phases and the estimated melting range. <a href="https://doi.org/10.1103/PhysRevB.110.174107">Ghosh et al. (2024), Fig. 1</a>.</figcaption>
+        </figure>
+        <figure class="portfolio-paper-figure">
+          <a href="{{ '/images/portfolio/alumina-transport.webp' | relative_url }}">
+            <img src="{{ '/images/portfolio/alumina-transport.webp' | relative_url }}" alt="Electrical conductivity, thermal conductivity, and reflectivity of alumina versus temperature" width="821" height="553" loading="lazy">
+          </a>
+          <figcaption>Electrical and thermal conductivity rise sharply on melting at the conditions studied. <a href="https://doi.org/10.1103/PhysRevB.110.174107">Ghosh et al. (2024), Fig. 3</a>.</figcaption>
+        </figure>
+        <figure class="portfolio-paper-figure">
+          <a href="{{ '/images/portfolio/alumina-oxygen-vacancy.webp' | relative_url }}">
+            <img src="{{ '/images/portfolio/alumina-oxygen-vacancy.webp' | relative_url }}" alt="Atom displacement snapshots and mean-square displacement curves for alumina with and without an oxygen vacancy" width="623" height="473" loading="lazy">
+          </a>
+          <figcaption>At 10,000 K and 7.33 g/cm³, the simulation with an oxygen vacancy showed greater oxygen motion than the defect-free crystal. <a href="https://doi.org/10.1103/PhysRevB.110.174107">Ghosh et al. (2024), Fig. 19</a>.</figcaption>
+        </figure>
+        <figure class="portfolio-photo">
+          <img src="{{ '/images/research/earth-apollo17.webp' | relative_url }}" alt="Earth from Apollo 17, with Africa, the Indian Ocean, and Antarctica visible" width="960" height="961" loading="lazy">
+          <figcaption>Earth photographed from Apollo 17. The study addresses conditions relevant to deep rocky mantles. <a href="https://commons.wikimedia.org/wiki/File:The_Earth_seen_from_Apollo_17.jpg">NASA image</a>.</figcaption>
+        </figure>
+      </div>
     </article>
 
   </section>
@@ -170,4 +196,4 @@ redirect_from:
   <p class="portfolio-more">Browse the <a href="{{ '/publications/' | relative_url }}">full publication list</a>.</p>
 </div>
 
-<script defer src="{{ '/assets/js/iron-figure-gallery.js' | relative_url }}"></script>
+<script defer src="{{ '/assets/js/portfolio-figure-gallery.js' | relative_url }}"></script>
