@@ -11,7 +11,7 @@ redirect_from:
 
 I study how materials change under the pressures and temperatures found inside planets and in inertial fusion experiments. I use density functional theory, first-principles molecular dynamics, and machine-learned interatomic potentials to investigate phase transitions, diffusion, and transport.
 
-From January 2024 to October 2026, I was a postdoctoral scholar in the High Energy Density Sciences Division at SLAC National Accelerator Laboratory and Stanford University. I earned my Ph.D. in physical chemistry at the University of Rochester, where I held a Frank J. Horton Fellowship at the Laboratory for Laser Energetics.
+I am a former postdoctoral scholar in the High Energy Density Sciences Division at SLAC National Accelerator Laboratory and Stanford University. I earned my Ph.D. in physical chemistry at the University of Rochester, where I held a Frank J. Horton Fellowship at the Laboratory for Laser Energetics.
 
 [Explore my research]({{ '/research/?v=themes' | relative_url }}){: .btn .btn--primary }
 [View my CV]({{ '/cv/' | relative_url }}){: .btn }
