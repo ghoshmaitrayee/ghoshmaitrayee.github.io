@@ -209,10 +209,6 @@ html[data-theme="dark"] .research-portfolio {
   outline-offset: 1px;
 }
 
-.iron-figure-credit {
-  margin: 0.6rem 0 0;
-}
-
 .iron-plot-video {
   grid-column: 1 / -1;
 }
