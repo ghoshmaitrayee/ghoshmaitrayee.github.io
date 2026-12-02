@@ -8,7 +8,7 @@ redirect_from:
   - /portfolio/
 ---
 
-<link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url }}?v=alumina-figures">
+<link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url }}?v=alumina-conductivity">
 
 <div class="research-portfolio">
   <p class="portfolio-intro">What happens to diamond, iron, and rock-forming minerals deep inside planets? I use atomic-scale simulations to study how materials move, melt, conduct heat, and respond to compression in planetary interiors and fusion energy research.</p>
@@ -72,7 +72,7 @@ redirect_from:
           <figcaption>The DeepMD and DFT radial distribution functions closely agree at 7,000 K. <a href="https://iopscience.iop.org/article/10.1088/1361-648X/acba71/data">Fig. S15</a>.</figcaption>
         </figure>
       </div>
-      <figure class="iron-plot-video">
+      <figure class="portfolio-plot-video">
         <video controls playsinline preload="none" width="1280" height="720" aria-label="Animated mean-square displacement curves for iron at four temperatures" poster="{{ '/images/portfolio/iron-msd-animation-events.webp' | relative_url }}">
           <source src="{{ '/videos/research/iron-msd-animation-events.mp4' | relative_url }}" type="video/mp4">
           <a href="{{ '/videos/research/iron-msd-animation-events.mp4' | relative_url }}">Open the MSD animation</a>
@@ -133,6 +133,13 @@ redirect_from:
           <figcaption>Earth photographed from Apollo 17. The study addresses conditions relevant to deep rocky mantles. <a href="https://commons.wikimedia.org/wiki/File:The_Earth_seen_from_Apollo_17.jpg">NASA image</a>.</figcaption>
         </figure>
       </div>
+      <figure class="portfolio-plot-video">
+        <video controls playsinline preload="none" width="1600" height="900" aria-label="Animated electrical and thermal conductivity plots for alumina" poster="{{ '/images/portfolio/alumina-conductivity-poster.webp' | relative_url }}">
+          <source src="{{ '/videos/research/alumina-conductivity.mp4' | relative_url }}" type="video/mp4">
+          <a href="{{ '/videos/research/alumina-conductivity.mp4' | relative_url }}">Open the alumina conductivity animation</a>
+        </video>
+        <figcaption><strong>How conductivity changes with temperature.</strong> The seven density series build from 4,000 to 20,000 K on logarithmic axes. Values are approximate, digitized from <a href="https://doi.org/10.1103/PhysRevB.110.174107">Figure 3(a–b)</a>.</figcaption>
+      </figure>
     </article>
 
   </section>

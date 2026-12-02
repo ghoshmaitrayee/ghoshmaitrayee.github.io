@@ -209,11 +209,11 @@ html[data-theme="dark"] .research-portfolio {
   outline-offset: 1px;
 }
 
-.iron-plot-video {
+.portfolio-plot-video {
   grid-column: 1 / -1;
 }
 
-.iron-plot-video video {
+.portfolio-plot-video video {
   display: block;
   width: 100%;
   max-width: 52rem;
