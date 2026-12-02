@@ -273,13 +273,17 @@ html[data-theme="dark"] .research-portfolio {
   margin: 0;
 }
 
-.portfolio-study-heading .portfolio-cite-button {
+.portfolio-cite-button {
   margin: 0;
   padding: 0.2rem 0.55rem;
   border: 1px solid var(--portfolio-link);
-  background: transparent;
+  border-radius: 0.35rem;
+  background: var(--portfolio-surface);
   color: var(--portfolio-link);
+  font: inherit;
   font-size: 0.8rem;
+  font-weight: 700;
+  line-height: 1.4;
   cursor: pointer;
 }
 
