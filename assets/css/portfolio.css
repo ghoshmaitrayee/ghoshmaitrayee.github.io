@@ -260,22 +260,40 @@ html[data-theme="dark"] .research-portfolio {
   --arrow-angle: -50deg;
 }
 
-.portfolio-citation {
-  min-width: 0;
-  margin-block: 0.55rem 0.75rem;
+.portfolio-study-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.35rem 0.65rem;
+  margin-bottom: 0.65rem;
 }
 
-.portfolio-citation summary.btn {
-  display: inline-block;
+.portfolio-study-heading h3,
+.portfolio-study-heading h4 {
   margin: 0;
+}
+
+.portfolio-study-heading .portfolio-cite-button {
+  margin: 0;
+  padding: 0.2rem 0.55rem;
+  border: 1px solid var(--portfolio-link);
+  background: transparent;
+  color: var(--portfolio-link);
+  font-size: 0.8rem;
   cursor: pointer;
 }
 
-.portfolio-citation summary::-webkit-details-marker {
+.portfolio-cite-button[hidden],
+.portfolio-citation[hidden] {
   display: none;
 }
 
-.portfolio-citation summary:focus-visible {
+.portfolio-cite-button:focus-visible {
   outline: 2px solid var(--portfolio-link);
   outline-offset: 3px;
+}
+
+.portfolio-citation {
+  min-width: 0;
+  margin-bottom: 0.75rem;
 }

@@ -8,7 +8,7 @@ redirect_from:
   - /portfolio/
 ---
 
-<link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url }}?v=research-cite">
+<link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url }}?v=cite-by-title">
 <link rel="stylesheet" href="{{ '/assets/css/publication-exports.css' | relative_url }}">
 
 <div class="research-portfolio">
@@ -27,14 +27,16 @@ redirect_from:
     <article class="portfolio-study portfolio-study--wide-figure" id="diamond">
       <div class="portfolio-copy">
         <p class="portfolio-journal">Physical Review B · 2026</p>
-        <h3>Can diamond survive inside ice giants?</h3>
+        <div class="portfolio-study-heading">
+          <h3>Can diamond survive inside ice giants?</h3>
+          <button type="button" class="btn portfolio-cite-button" aria-expanded="false" aria-controls="cite-diamond" hidden>Cite<span class="sr-only"> Diamond survival</span></button>
+        </div>
+        <div class="portfolio-citation" id="cite-diamond" hidden>
+          {% include publication-exports.html key="diamond" %}
+        </div>
         <p><strong>Yes, under some of the conditions we simulated.</strong> Diamond persisted in contact with hydrogen-rich fluid at pressures and temperatures relevant to ice giant mantles.</p>
         <p>Tracking individual atoms with quantum simulations and machine-learned models helped us see what happened at the diamond–fluid boundary. The results help identify conditions where diamonds could persist inside planets such as Neptune.</p>
         <a href="https://doi.org/10.1103/r6hx-gbhj">Read the diamond survival paper</a>
-        <details class="portfolio-citation">
-          <summary class="btn">Cite<span class="sr-only"> Diamond survival</span></summary>
-          {% include publication-exports.html key="diamond" %}
-        </details>
       </div>
       <div class="portfolio-figure-gallery" role="group" aria-label="Diamond survival figures">
         <div class="portfolio-figure-buttons" hidden>
@@ -80,14 +82,16 @@ redirect_from:
     <article class="portfolio-study" id="iron">
       <div class="portfolio-copy">
         <p class="portfolio-journal">Journal of Physics: Condensed Matter · 2023</p>
-        <h3>How does iron move just before it melts?</h3>
+        <div class="portfolio-study-heading">
+          <h3>How does iron move just before it melts?</h3>
+          <button type="button" class="btn portfolio-cite-button" aria-expanded="false" aria-controls="cite-iron-diffusion" hidden>Cite<span class="sr-only"> Iron diffusion</span></button>
+        </div>
+        <div class="portfolio-citation" id="cite-iron-diffusion" hidden>
+          {% include publication-exports.html key="iron-diffusion" %}
+        </div>
         <p><strong>Groups of iron atoms move along chains before the whole crystal melts.</strong> In our simulations, some atoms moved together while much of the crystal retained its underlying structure.</p>
         <p>This coordinated motion offers one way to connect the behavior of atoms to how deep planetary interiors transmit seismic waves.</p>
         <a href="https://doi.org/10.1088/1361-648X/acba71">Read the iron diffusion paper</a>
-        <details class="portfolio-citation">
-          <summary class="btn">Cite<span class="sr-only"> Iron diffusion</span></summary>
-          {% include publication-exports.html key="iron-diffusion" %}
-        </details>
       </div>
       <div class="portfolio-figure-gallery" role="group" aria-label="Iron diffusion figures">
         <div class="portfolio-figure-buttons" hidden>
@@ -140,14 +144,16 @@ redirect_from:
     <article class="portfolio-study" id="alumina">
       <div class="portfolio-copy">
         <p class="portfolio-journal">Physical Review B · 2024</p>
-        <h3>What changes when alumina melts?</h3>
+        <div class="portfolio-study-heading">
+          <h3>What changes when alumina melts?</h3>
+          <button type="button" class="btn portfolio-cite-button" aria-expanded="false" aria-controls="cite-alumina" hidden>Cite<span class="sr-only"> Alumina melting and transport</span></button>
+        </div>
+        <div class="portfolio-citation" id="cite-alumina" hidden>
+          {% include publication-exports.html key="alumina" %}
+        </div>
         <p><strong>At the pressures we studied, molten alumina carried heat and electric current more readily than solid alumina.</strong> Our simulations also found that missing oxygen atoms can increase transport.</p>
         <p>Alumina and related mineral phases matter for understanding how heat and electric currents move through the interiors of rocky planets.</p>
         <a href="https://doi.org/10.1103/PhysRevB.110.174107">Read the alumina paper</a>
-        <details class="portfolio-citation">
-          <summary class="btn">Cite<span class="sr-only"> Alumina melting and transport</span></summary>
-          {% include publication-exports.html key="alumina" %}
-        </details>
       </div>
       <div class="portfolio-figure-gallery" role="group" aria-label="Alumina research figures">
         <div class="portfolio-figure-buttons" hidden>
@@ -195,7 +201,13 @@ redirect_from:
 
       <section class="portfolio-copy portfolio-fusion-project">
         <p class="portfolio-journal">TMS 2027 proceedings · Accepted</p>
-        <h4>How do pores change the behavior of PMMA foam?</h4>
+        <div class="portfolio-study-heading">
+          <h4>How do pores change the behavior of PMMA foam?</h4>
+          <button type="button" class="btn portfolio-cite-button" aria-expanded="false" aria-controls="cite-pmma" hidden>Cite<span class="sr-only"> PMMA foam proceedings</span></button>
+        </div>
+        <div class="portfolio-citation" id="cite-pmma" hidden>
+          {% include publication-exports.html key="pmma" %}
+        </div>
         <p>Low-density poly(methyl methacrylate), or PMMA, is a candidate material for inertial fusion energy research. We used three-dimensional X-ray scans of a foam to map its voids and represent them in atomistic PMMA models. This gives us a way to compare porous models with uniform ones and ask how much the pore structure matters.</p>
         <div class="portfolio-figure-gallery" role="group" aria-label="PMMA foam poster figures">
           <div class="portfolio-figure-buttons" hidden>
@@ -226,15 +238,17 @@ redirect_from:
         <p><strong>What comes next.</strong> Compare pore collapse and shock propagation in porous and uniform models, and benchmark the predicted equation of state against reference data.</p>
         <p class="portfolio-journal">Poster by Sarah Ketchum, Maitrayee Ghosh, Arianna Gleason-Holbrook, and Siegfried Glenzer. <em>Image-Informed Equation of State of Hydrocarbon Ablator Foams for Inertial Fusion Energy.</em></p>
         <p><em>Toward Scalable Atomistic Modeling of Low-Density PMMA Foams for Inertial Fusion Energy</em></p>
-        <details class="portfolio-citation">
-          <summary class="btn">Cite<span class="sr-only"> PMMA foam proceedings</span></summary>
-          {% include publication-exports.html key="pmma" %}
-        </details>
       </section>
 
       <section class="portfolio-copy portfolio-fusion-project" id="chon-resin">
         <p class="portfolio-journal">Physical Review E · 2022</p>
-        <h4>Predicting the behavior of CHON resin</h4>
+        <div class="portfolio-study-heading">
+          <h4>Predicting the behavior of CHON resin</h4>
+          <button type="button" class="btn portfolio-cite-button" aria-expanded="false" aria-controls="cite-chon" hidden>Cite<span class="sr-only"> CHON resin</span></button>
+        </div>
+        <div class="portfolio-citation" id="cite-chon" hidden>
+          {% include publication-exports.html key="chon" %}
+        </div>
         <p>In a collaborative study, we used quantum-mechanical simulations to build an equation of state for a resin containing carbon, hydrogen, oxygen, and nitrogen. We compared it with polystyrene to understand how the materials’ different chemistry affects their response to rapid compression.</p>
         <div class="portfolio-figure-gallery" role="group" aria-label="CHON resin figures">
           <div class="portfolio-figure-buttons" hidden>
@@ -272,10 +286,6 @@ redirect_from:
           </figure>
         </div>
         <a href="https://doi.org/10.1103/PhysRevE.106.045207">Read the CHON resin paper</a>
-        <details class="portfolio-citation">
-          <summary class="btn">Cite<span class="sr-only"> CHON resin</span></summary>
-          {% include publication-exports.html key="chon" %}
-        </details>
       </section>
     </article>
 
@@ -301,15 +311,18 @@ redirect_from:
     </div>
 
     <p class="portfolio-journal"><a href="https://doi.org/10.1103/PhysRevB.100.014105">VASP method: Jinnouchi, Karsai, and Kresse (2019)</a>.</p>
-    <p>My earlier work explored the electronic origins of structural distortion in atomically thin silicene, germanene, and stanene. <a href="https://doi.org/10.1007/s12034-018-1634-y">Read the two-dimensional materials paper</a>.</p>
-    <details class="portfolio-citation">
-      <summary class="btn">Cite<span class="sr-only"> Two-dimensional materials</span></summary>
+    <div class="portfolio-study-heading">
+      <h3>Two-dimensional materials</h3>
+      <button type="button" class="btn portfolio-cite-button" aria-expanded="false" aria-controls="cite-two-dimensional" hidden>Cite<span class="sr-only"> Two-dimensional materials</span></button>
+    </div>
+    <div class="portfolio-citation" id="cite-two-dimensional" hidden>
       {% include publication-exports.html key="two-dimensional" %}
-    </details>
+    </div>
+    <p>My earlier work explored the electronic origins of structural distortion in atomically thin silicene, germanene, and stanene. <a href="https://doi.org/10.1007/s12034-018-1634-y">Read the two-dimensional materials paper</a>.</p>
   </section>
 
   <p class="portfolio-more">Browse the <a href="{{ '/publications/' | relative_url }}">full publication list</a>.</p>
 </div>
 
 <script defer src="{{ '/assets/js/portfolio-figure-gallery.js' | relative_url }}"></script>
-<script defer src="{{ '/assets/js/publication-exports.js' | relative_url }}"></script>
+<script defer src="{{ '/assets/js/publication-exports.js' | relative_url }}?v=cite-by-title"></script>
