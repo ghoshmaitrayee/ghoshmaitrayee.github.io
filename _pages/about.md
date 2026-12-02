@@ -57,13 +57,12 @@ I am a former postdoctoral scholar in the High Energy Density Sciences Division 
         <figcaption><strong>Cooperative diffusion in iron.</strong> A molecular dynamics movie of body-centred cubic iron under Earth’s inner-core conditions. <a href="https://www.nature.com/articles/ngeo2892#Sec8">Belonoshko et al., <em>Nature Geoscience</em> (2017)</a>.</figcaption>
       </figure>
       <figure>
-        <video controls playsinline preload="none" width="480" height="270" aria-label="Illustration of a crystal melting" poster="{{ '/videos/research/crystal-melting.webp' | relative_url }}">
-          <source src="{{ '/videos/research/crystal-melting.mp4' | relative_url }}" type="video/mp4">
+        <video controls playsinline preload="none" width="1600" height="900" aria-label="Animation of the electronic density of states as alumina melts" poster="{{ '/images/portfolio/alumina-density-of-states-poster.webp' | relative_url }}">
+          <source src="{{ '/videos/research/alumina-density-of-states.mp4' | relative_url }}" type="video/mp4">
         </video>
-        <figcaption><strong>Phase transition.</strong> As the crystal melts, atoms lose their regular arrangement and move more freely. <a href="{{ '/research/' | relative_url }}?v=themes">Explore the research</a>.</figcaption>
+        <figcaption><strong>Why molten alumina conducts better.</strong> As alumina melts, its electronic band gap closes, helping it conduct electricity more readily. The animation uses data digitized from Figure 4. <a href="https://doi.org/10.1103/PhysRevB.110.174107">Ghosh et al., <em>Physical Review B</em> (2024)</a>.</figcaption>
       </figure>
     </div>
-    <p class="home-chemistry-note">The melting video is a schematic illustration.</p>
   </section>
 </div>
 
