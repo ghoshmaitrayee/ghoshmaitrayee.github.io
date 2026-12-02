@@ -8,7 +8,7 @@ redirect_from:
   - /portfolio/
 ---
 
-<link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url }}?v=alumina-conductivity">
+<link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url }}?v=chon-eos-arrows">
 
 <div class="research-portfolio">
   <p class="portfolio-intro">What happens to diamond, iron, and rock-forming minerals deep inside planets? I use atomic-scale simulations to study how materials move, melt, conduct heat, and respond to compression in planetary interiors and fusion energy research.</p>
@@ -245,8 +245,13 @@ redirect_from:
             <figcaption>Pair correlations show how likely pairs of atoms are to occur at different separations. The curves compare the two simulation methods at selected densities. <a href="https://doi.org/10.1103/PhysRevE.106.045207">Zhang et al. (2022), Fig. 7</a>.</figcaption>
           </figure>
           <figure class="portfolio-fusion-figure">
-            <img src="{{ '/images/portfolio/resin-equation-of-state.webp' | relative_url }}" alt="Concept diagram linking pressure, density, and temperature through an equation of state" width="1000" height="600" loading="lazy">
-            <figcaption>Concept diagram of the three quantities an equation of state relates.</figcaption>
+            <div class="chon-eos-diagram">
+              <img src="{{ '/images/portfolio/resin-equation-of-state.webp' | relative_url }}" alt="Density and temperature feed into the equation of state, which predicts pressure." width="1000" height="600" loading="lazy">
+              <span class="chon-eos-arrow chon-eos-arrow--pressure" aria-hidden="true"></span>
+              <span class="chon-eos-arrow chon-eos-arrow--density" aria-hidden="true"></span>
+              <span class="chon-eos-arrow chon-eos-arrow--temperature" aria-hidden="true"></span>
+            </div>
+            <figcaption>The equation of state predicts pressure from density and temperature. At high temperatures, the Fermi–Dirac distribution spreads electron occupation across more energy levels. Kohn–Sham DFT molecular dynamics (KS-DFT-MD) therefore needs more bands and becomes more expensive. The study used orbital-free DFT molecular dynamics (OF-DFT-MD) at higher temperatures to avoid calculating individual electronic orbitals.</figcaption>
           </figure>
         </div>
         <a href="https://doi.org/10.1103/PhysRevE.106.045207">Read the CHON resin paper</a>

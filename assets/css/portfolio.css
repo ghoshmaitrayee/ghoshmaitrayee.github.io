@@ -223,3 +223,39 @@ html[data-theme="dark"] .research-portfolio {
   border-radius: 0.35rem;
   background: #132538;
 }
+
+.chon-eos-diagram {
+  position: relative;
+  width: min(100%, 36.666rem);
+  margin-inline: auto;
+}
+
+.portfolio-study .chon-eos-diagram img {
+  max-height: none;
+}
+
+.chon-eos-arrow {
+  position: absolute;
+  width: 2.8%;
+  height: 3.8%;
+  background: #086573;
+  clip-path: polygon(50% 0, 100% 100%, 0 100%);
+  transform: translate(-50%, -50%) rotate(var(--arrow-angle, 0deg));
+}
+
+.chon-eos-arrow--pressure {
+  left: 50%;
+  top: 30%;
+}
+
+.chon-eos-arrow--density {
+  left: 33.1%;
+  top: 62.4%;
+  --arrow-angle: 50deg;
+}
+
+.chon-eos-arrow--temperature {
+  left: 66.9%;
+  top: 62.4%;
+  --arrow-angle: -50deg;
+}
