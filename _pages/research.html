@@ -8,7 +8,8 @@ redirect_from:
   - /portfolio/
 ---
 
-<link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url }}?v=chon-eos-arrows">
+<link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url }}?v=research-cite">
+<link rel="stylesheet" href="{{ '/assets/css/publication-exports.css' | relative_url }}">
 
 <div class="research-portfolio">
   <p class="portfolio-intro">What happens to diamond, iron, and rock-forming minerals deep inside planets? I use atomic-scale simulations to study how materials move, melt, conduct heat, and respond to compression in planetary interiors and fusion energy research.</p>
@@ -30,6 +31,10 @@ redirect_from:
         <p><strong>Yes, under some of the conditions we simulated.</strong> Diamond persisted in contact with hydrogen-rich fluid at pressures and temperatures relevant to ice giant mantles.</p>
         <p>Tracking individual atoms with quantum simulations and machine-learned models helped us see what happened at the diamond–fluid boundary. The results help identify conditions where diamonds could persist inside planets such as Neptune.</p>
         <a href="https://doi.org/10.1103/r6hx-gbhj">Read the diamond survival paper</a>
+        <details class="portfolio-citation">
+          <summary class="btn">Cite<span class="sr-only"> Diamond survival</span></summary>
+          {% include publication-exports.html key="diamond" %}
+        </details>
       </div>
       <div class="portfolio-figure-gallery" role="group" aria-label="Diamond survival figures">
         <div class="portfolio-figure-buttons" hidden>
@@ -79,6 +84,10 @@ redirect_from:
         <p><strong>Groups of iron atoms move along chains before the whole crystal melts.</strong> In our simulations, some atoms moved together while much of the crystal retained its underlying structure.</p>
         <p>This coordinated motion offers one way to connect the behavior of atoms to how deep planetary interiors transmit seismic waves.</p>
         <a href="https://doi.org/10.1088/1361-648X/acba71">Read the iron diffusion paper</a>
+        <details class="portfolio-citation">
+          <summary class="btn">Cite<span class="sr-only"> Iron diffusion</span></summary>
+          {% include publication-exports.html key="iron-diffusion" %}
+        </details>
       </div>
       <div class="portfolio-figure-gallery" role="group" aria-label="Iron diffusion figures">
         <div class="portfolio-figure-buttons" hidden>
@@ -135,6 +144,10 @@ redirect_from:
         <p><strong>At the pressures we studied, molten alumina carried heat and electric current more readily than solid alumina.</strong> Our simulations also found that missing oxygen atoms can increase transport.</p>
         <p>Alumina and related mineral phases matter for understanding how heat and electric currents move through the interiors of rocky planets.</p>
         <a href="https://doi.org/10.1103/PhysRevB.110.174107">Read the alumina paper</a>
+        <details class="portfolio-citation">
+          <summary class="btn">Cite<span class="sr-only"> Alumina melting and transport</span></summary>
+          {% include publication-exports.html key="alumina" %}
+        </details>
       </div>
       <div class="portfolio-figure-gallery" role="group" aria-label="Alumina research figures">
         <div class="portfolio-figure-buttons" hidden>
@@ -213,6 +226,10 @@ redirect_from:
         <p><strong>What comes next.</strong> Compare pore collapse and shock propagation in porous and uniform models, and benchmark the predicted equation of state against reference data.</p>
         <p class="portfolio-journal">Poster by Sarah Ketchum, Maitrayee Ghosh, Arianna Gleason-Holbrook, and Siegfried Glenzer. <em>Image-Informed Equation of State of Hydrocarbon Ablator Foams for Inertial Fusion Energy.</em></p>
         <p><em>Toward Scalable Atomistic Modeling of Low-Density PMMA Foams for Inertial Fusion Energy</em></p>
+        <details class="portfolio-citation">
+          <summary class="btn">Cite<span class="sr-only"> PMMA foam proceedings</span></summary>
+          {% include publication-exports.html key="pmma" %}
+        </details>
       </section>
 
       <section class="portfolio-copy portfolio-fusion-project" id="chon-resin">
@@ -255,6 +272,10 @@ redirect_from:
           </figure>
         </div>
         <a href="https://doi.org/10.1103/PhysRevE.106.045207">Read the CHON resin paper</a>
+        <details class="portfolio-citation">
+          <summary class="btn">Cite<span class="sr-only"> CHON resin</span></summary>
+          {% include publication-exports.html key="chon" %}
+        </details>
       </section>
     </article>
 
@@ -281,9 +302,14 @@ redirect_from:
 
     <p class="portfolio-journal"><a href="https://doi.org/10.1103/PhysRevB.100.014105">VASP method: Jinnouchi, Karsai, and Kresse (2019)</a>.</p>
     <p>My earlier work explored the electronic origins of structural distortion in atomically thin silicene, germanene, and stanene. <a href="https://doi.org/10.1007/s12034-018-1634-y">Read the two-dimensional materials paper</a>.</p>
+    <details class="portfolio-citation">
+      <summary class="btn">Cite<span class="sr-only"> Two-dimensional materials</span></summary>
+      {% include publication-exports.html key="two-dimensional" %}
+    </details>
   </section>
 
   <p class="portfolio-more">Browse the <a href="{{ '/publications/' | relative_url }}">full publication list</a>.</p>
 </div>
 
 <script defer src="{{ '/assets/js/portfolio-figure-gallery.js' | relative_url }}"></script>
+<script defer src="{{ '/assets/js/publication-exports.js' | relative_url }}"></script>

@@ -259,3 +259,23 @@ html[data-theme="dark"] .research-portfolio {
   top: 62.4%;
   --arrow-angle: -50deg;
 }
+
+.portfolio-citation {
+  min-width: 0;
+  margin-block: 0.55rem 0.75rem;
+}
+
+.portfolio-citation summary.btn {
+  display: inline-block;
+  margin: 0;
+  cursor: pointer;
+}
+
+.portfolio-citation summary::-webkit-details-marker {
+  display: none;
+}
+
+.portfolio-citation summary:focus-visible {
+  outline: 2px solid var(--portfolio-link);
+  outline-offset: 3px;
+}

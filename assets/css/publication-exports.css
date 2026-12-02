@@ -1,0 +1,53 @@
+.pub-exports {
+  margin-top: 0.55rem;
+}
+
+.pub-export-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.pub-export-button,
+.pub-copy-button {
+  padding: 0.2rem 0.55rem;
+  border: 1px solid var(--pub-border, var(--portfolio-border));
+  border-radius: 0.3rem;
+  background: var(--pub-surface, var(--portfolio-surface));
+  color: var(--pub-text, var(--global-text-color));
+  font: inherit;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.pub-export-button[aria-expanded="true"] {
+  color: var(--pub-accent, var(--portfolio-link));
+  background: var(--pub-accent-soft, var(--portfolio-surface));
+}
+
+.pub-export-panel {
+  margin-top: 0.5rem;
+  padding: 0.65rem;
+  border: 1px solid var(--pub-border, var(--portfolio-border));
+  border-radius: 0.3rem;
+  background: var(--pub-surface, var(--portfolio-surface));
+}
+
+.pub-export-panel pre {
+  margin: 0 0 0.5rem;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  user-select: text;
+}
+
+.pub-export-panel code {
+  color: var(--pub-text, var(--global-text-color));
+}
+
+.pub-copy-status {
+  font-size: 0.85rem;
+  color: var(--pub-muted, var(--portfolio-secondary));
+}
+.pub-export-panel[hidden] {
+  display: none;
+}

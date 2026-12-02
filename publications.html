@@ -5,6 +5,8 @@ title: Publications
 permalink: /publications/
 ---
 
+<link rel="stylesheet" href="{{ '/assets/css/publication-exports.css' | relative_url }}">
+
 <style>
   :root {
     --pub-bg: #ffffff;
@@ -193,61 +195,10 @@ permalink: /publications/
     display: none !important;
   }
 
-  .pub-actions:empty,
-  .pub-export-panel[hidden] {
+  .pub-actions:empty {
     display: none !important;
   }
 
-  .pub-exports {
-    margin-top: 0.55rem;
-  }
-
-  .pub-export-buttons {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.4rem;
-  }
-
-  .pub-export-button,
-  .pub-copy-button {
-    padding: 0.2rem 0.55rem;
-    border: 1px solid var(--pub-border);
-    border-radius: 0.3rem;
-    background: var(--pub-surface);
-    color: var(--pub-text);
-    font: inherit;
-    font-size: 0.85rem;
-    cursor: pointer;
-  }
-
-  .pub-export-button[aria-expanded="true"] {
-    color: var(--pub-accent);
-    background: var(--pub-accent-soft);
-  }
-
-  .pub-export-panel {
-    margin-top: 0.5rem;
-    padding: 0.65rem;
-    border: 1px solid var(--pub-border);
-    border-radius: 0.3rem;
-    background: var(--pub-surface);
-  }
-
-  .pub-export-panel pre {
-    margin: 0 0 0.5rem;
-    white-space: pre-wrap;
-    overflow-wrap: anywhere;
-    user-select: text;
-  }
-
-  .pub-export-panel code {
-    color: var(--pub-text);
-  }
-
-  .pub-copy-status {
-    font-size: 0.85rem;
-    color: var(--pub-muted);
-  }
 </style>
 
 <div class="pub-page">
@@ -477,38 +428,4 @@ permalink: /publications/
   })();
 </script>
 
-<script>
-  document.querySelectorAll('.pub-exports').forEach(exports => {
-    const toggles = exports.querySelectorAll('.pub-export-button');
-
-    toggles.forEach(toggle => {
-      toggle.addEventListener('click', () => {
-        const opening = toggle.getAttribute('aria-expanded') === 'false';
-        toggles.forEach(button => {
-          const expanded = opening && button === toggle;
-          button.setAttribute('aria-expanded', String(expanded));
-          document.getElementById(button.getAttribute('aria-controls')).hidden = !expanded;
-        });
-      });
-    });
-
-    exports.querySelectorAll('.pub-copy-button').forEach(button => {
-      button.addEventListener('click', async () => {
-        const panel = button.closest('.pub-export-panel');
-        const code = panel.querySelector('code');
-        const status = panel.querySelector('.pub-copy-status');
-        try {
-          await navigator.clipboard.writeText(code.textContent);
-          status.textContent = 'Copied.';
-        } catch {
-          const range = document.createRange();
-          range.selectNodeContents(code);
-          const selection = window.getSelection();
-          selection.removeAllRanges();
-          selection.addRange(range);
-          status.textContent = 'Citation selected. Use your copy shortcut.';
-        }
-      });
-    });
-  });
-</script>
+<script defer src="{{ '/assets/js/publication-exports.js' | relative_url }}"></script>
