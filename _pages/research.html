@@ -33,11 +33,17 @@ redirect_from:
       </div>
       <div class="portfolio-figure-gallery" role="group" aria-label="Diamond survival figures">
         <div class="portfolio-figure-buttons" hidden>
+          <button type="button" class="btn">Extreme Condition Context</button>
           <button type="button" class="btn">Simulation snapshots</button>
           <button type="button" class="btn">Diamond fraction</button>
           <button type="button" class="btn">Temperature comparison</button>
-          <button type="button" class="btn">Planetary context</button>
         </div>
+        <figure class="portfolio-photo">
+          <a href="{{ '/images/research/slam-neptune-fusion.webp' | relative_url }}">
+            <img src="{{ '/images/research/slam-neptune-fusion.webp' | relative_url }}" alt="Concept illustration of diamonds inside Neptune alongside radiation converging on an inertial fusion capsule" width="1440" height="810">
+          </a>
+          <figcaption>Concept illustration from my SLAC SLAM presentation. The diamond study asks how carbon behaves in hydrogen-rich fluid deep inside an ice giant. The same simulation methods can help interpret how carbon-rich materials respond to extreme conditions in <a href="#fusion-energy">inertial fusion energy research</a>.</figcaption>
+        </figure>
         <figure class="portfolio-paper-figure">
           <a href="{{ '/images/portfolio/diamond-survival-snapshots.webp' | relative_url }}">
             <img src="{{ '/images/portfolio/diamond-survival-snapshots.webp' | relative_url }}" alt="Atomic snapshots at 0 and 100 picoseconds showing blue diamond structures surrounded by hydrogen-rich fluid" width="736" height="520" loading="lazy">
@@ -56,19 +62,13 @@ redirect_from:
           </a>
           <figcaption>At 150 GPa, machine-learned simulations show diamond survival at 3,000–4,000 K and dissolution at 5,000 K for the cases shown. Study figure from my JHU presentation.</figcaption>
         </figure>
-        <figure class="portfolio-photo">
-          <a href="{{ '/images/research/slam-neptune-fusion.webp' | relative_url }}">
-            <img src="{{ '/images/research/slam-neptune-fusion.webp' | relative_url }}" alt="Concept illustration of diamonds inside Neptune alongside radiation converging on an inertial fusion capsule" width="1440" height="810">
-          </a>
-          <figcaption>Concept illustration from my SLAC SLAM presentation. The diamond study asks how carbon behaves in hydrogen-rich fluid deep inside an ice giant. The same simulation methods can help interpret how carbon-rich materials respond to extreme conditions in <a href="#fusion-energy">inertial fusion energy research</a>.</figcaption>
-        </figure>
       </div>
       <figure class="portfolio-plot-video">
-        <video controls playsinline preload="none" width="1280" height="720" aria-label="Video walkthrough of diamond survival snapshots and the diamond fraction over time" poster="{{ '/images/portfolio/diamond-survival-video-poster.webp' | relative_url }}">
-          <source src="{{ '/videos/research/diamond-survival-walkthrough.mp4' | relative_url }}" type="video/mp4">
-          <a href="{{ '/videos/research/diamond-survival-walkthrough.mp4' | relative_url }}">Open the diamond survival walkthrough</a>
+        <video controls playsinline preload="none" width="1280" height="720" aria-label="Animated diamond fraction over time at 150 GPa and three temperatures" poster="{{ '/images/portfolio/diamond-fraction-150-gpa.webp' | relative_url }}">
+          <source src="{{ '/videos/research/diamond-fraction-150-gpa.mp4' | relative_url }}" type="video/mp4">
+          <a href="{{ '/videos/research/diamond-fraction-150-gpa.mp4' | relative_url }}">Open the diamond fraction animation</a>
         </video>
-        <figcaption><strong>Diamond survival over 100 ps.</strong> Two simulation snapshots and a moving cursor on the reported diamond-fraction curve show partial dissolution followed by recovery.</figcaption>
+        <figcaption><strong>Diamond fraction at 150 GPa.</strong> The digitized curves show how diamond persists at 3,000 K, partly dissolves and recovers at 4,000 K, and drops to near zero at 5,000 K.</figcaption>
       </figure>
     </article>
 
