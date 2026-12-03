@@ -32,10 +32,15 @@ document.querySelectorAll('.portfolio-figure-gallery').forEach(gallery => {
     }, galleryInterval);
   }
 
+  function stopRotation() {
+    paused = true;
+    window.clearTimeout(timer);
+  }
+
   buttons.forEach((button, index) => {
     button.addEventListener('click', () => {
+      stopRotation();
       showFigure(index);
-      scheduleRotation();
     });
   });
 
@@ -43,17 +48,9 @@ document.querySelectorAll('.portfolio-figure-gallery').forEach(gallery => {
   controls.hidden = false;
   if (figures.length < 2) return;
 
-  const rotation = document.createElement('button');
-  rotation.type = 'button';
-  rotation.className = 'btn';
-  rotation.textContent = 'Pause slideshow';
-  rotation.hidden = galleryMotion.matches;
-  rotation.addEventListener('click', () => {
-    paused = !paused;
-    rotation.textContent = paused ? 'Resume slideshow' : 'Pause slideshow';
-    scheduleRotation();
+  figures.forEach(figure => {
+    figure.addEventListener('click', stopRotation);
   });
-  controls.append(rotation);
 
   const observer = new IntersectionObserver(([entry]) => {
     inView = entry.isIntersecting;
@@ -66,8 +63,5 @@ document.querySelectorAll('.portfolio-figure-gallery').forEach(gallery => {
   gallery.addEventListener('focusin', scheduleRotation);
   gallery.addEventListener('focusout', () => queueMicrotask(scheduleRotation));
   document.addEventListener('visibilitychange', scheduleRotation);
-  galleryMotion.addEventListener('change', () => {
-    rotation.hidden = galleryMotion.matches;
-    scheduleRotation();
-  });
+  galleryMotion.addEventListener('change', scheduleRotation);
 });
