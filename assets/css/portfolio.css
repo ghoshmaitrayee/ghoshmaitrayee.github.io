@@ -36,8 +36,7 @@ html[data-theme="dark"] .research-portfolio {
   color: var(--portfolio-link);
 }
 
-.research-portfolio a:focus-visible,
-.portfolio-detail summary:focus-visible {
+.research-portfolio a:focus-visible {
   outline: 2px solid var(--portfolio-link);
   outline-offset: 3px;
 }
@@ -102,9 +101,8 @@ html[data-theme="dark"] .research-portfolio {
   border-radius: 0.35rem;
 }
 
-.portfolio-detail summary {
-  color: var(--portfolio-link);
-  cursor: pointer;
+.portfolio-detail h4 {
+  margin: 0;
   font-size: 0.9rem;
   font-weight: 600;
 }

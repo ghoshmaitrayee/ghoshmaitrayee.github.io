@@ -8,7 +8,7 @@ redirect_from:
   - /portfolio/
 ---
 
-<link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url }}?v=stop-on-selection">
+<link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url }}?v=iron-phase">
 <link rel="stylesheet" href="{{ '/assets/css/publication-exports.css' | relative_url }}">
 
 <div class="research-portfolio">
@@ -125,15 +125,18 @@ redirect_from:
         </picture>
         <figcaption><strong>How the MSD curves evolve.</strong> The animation traces the four temperatures in Fig. 4(a), with markers in the zoomed view that flag cooperative diffusion events as MSD jumps at 7,000 and 8,000 K.</figcaption>
       </figure>
-      <details class="portfolio-detail">
-        <summary>See where coordinated motion appears on the phase diagram</summary>
+      <section class="portfolio-detail" aria-labelledby="iron-phase-title">
+        <h4 id="iron-phase-title">Cooperative diffusion on the iron phase diagram</h4>
         <figure class="portfolio-paper-figure">
           <a href="{{ '/images/portfolio/iron-phase-diagram.webp' | relative_url }}" aria-label="View the full-size iron phase diagram">
-            <img src="{{ '/images/portfolio/iron-phase-diagram.webp' | relative_url }}" alt="Pressure–temperature plot comparing iron melting curves and marking simulations where iron remains solid, diffuses cooperatively, or melts" width="774" height="466" loading="lazy">
+            <picture>
+              <source media="(prefers-reduced-motion: reduce)" srcset="{{ '/images/portfolio/iron-phase-diagram.webp' | relative_url }}">
+              <img src="{{ '/images/portfolio/iron-phase-diagram.gif' | relative_url }}" alt="Pressure–temperature plot comparing iron melting curves and marking simulations where iron remains solid, diffuses cooperatively, or melts" width="774" height="466" loading="lazy">
+            </picture>
           </a>
-          <figcaption>The colored points locate the three behaviors in pressure and temperature. Ghosh et al., <a href="https://doi.org/10.21203/rs.3.rs-1558928/v1">Research Square preprint, Fig. 4</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption>
+          <figcaption>Published comparison curves appear first, followed by the calculated solid and liquid points. The red cooperative-diffusion points appear last. Animated from Ghosh et al., <a href="https://doi.org/10.21203/rs.3.rs-1558928/v1">Research Square preprint, Fig. 4</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption>
         </figure>
-      </details>
+      </section>
     </article>
 
   </section>
