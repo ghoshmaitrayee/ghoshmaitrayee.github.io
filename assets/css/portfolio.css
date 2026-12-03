@@ -112,6 +112,15 @@ html[data-theme="dark"] .research-portfolio {
   margin: 0.75rem auto 0;
 }
 
+.portfolio-paper-figure .iron-phase-plot {
+  background: transparent;
+}
+
+html[data-theme="dark"] .iron-phase-plot,
+html[data-theme="dark"] .iron-phase-swatch:not(.iron-phase-swatch--lines) {
+  filter: invert(1) hue-rotate(180deg);
+}
+
 .research-portfolio .iron-phase-legend {
   display: flex;
   flex-wrap: wrap;
