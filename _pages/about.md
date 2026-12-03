@@ -54,10 +54,10 @@ I am a former postdoctoral scholar in the High Energy Density Sciences Division 
     <div class="home-chemistry-videos">
       <figure>
         <picture class="home-media-frame">
-          <source media="(prefers-reduced-motion: reduce)" srcset="{{ '/images/portfolio/iron-cooperative-diffusion-poster.webp' | relative_url }}">
-          <img src="{{ '/videos/research/iron-cooperative-diffusion.gif' | relative_url }}" width="320" height="320" loading="lazy" alt="Belonoshko and coauthors’ simulation of diffusion in solid iron">
+          <source media="(prefers-reduced-motion: reduce)" srcset="{{ '/images/portfolio/iron-bcc-111-poster.webp' | relative_url }}">
+          <img src="{{ '/videos/research/iron-bcc-111-diffusion.gif' | relative_url }}" width="832" height="468" loading="lazy" alt="Schematic of a chain of gold-colored atoms moving together along the [111] body diagonal in a body-centered cubic iron lattice">
         </picture>
-        <figcaption><strong>Cooperative diffusion in iron.</strong> A molecular dynamics movie of body-centred cubic iron under Earth’s inner-core conditions. <a href="https://www.nature.com/articles/ngeo2892#Sec8">Belonoshko et al., <em>Nature Geoscience</em> (2017)</a>.</figcaption>
+        <figcaption><strong>Cooperative diffusion in iron.</strong> Gold spheres illustrate a chain of atoms moving together along [111], one of the ⟨111⟩ directions in body-centered cubic iron. Inspired by <a href="https://www.nature.com/articles/ngeo2892#Sec8">Belonoshko et al., <em>Nature Geoscience</em> (2017)</a>. <a href="{{ '/research/' | relative_url }}#iron">Explore the iron diffusion study</a>.</figcaption>
       </figure>
       <figure>
         <picture class="home-media-frame">
