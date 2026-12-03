@@ -54,10 +54,10 @@ I am a former postdoctoral scholar in the High Energy Density Sciences Division 
     <div class="home-chemistry-videos">
       <figure>
         <picture class="home-media-frame">
-          <source media="(prefers-reduced-motion: reduce)" srcset="{{ '/images/portfolio/iron-diffusion-snapshot-poster.webp' | relative_url }}">
-          <img src="{{ '/videos/research/iron-diffusion-snapshots.gif' | relative_url }}" width="880" height="495" loading="lazy" alt="Iron simulation snapshots at 7,000 and 8,000 K with selected red atoms moving along their reported displacement directions">
+          <source media="(prefers-reduced-motion: reduce)" srcset="{{ '/images/portfolio/iron-diffusion-7000k-poster.webp' | relative_url }}">
+          <img src="{{ '/videos/research/iron-diffusion-7000k.gif' | relative_url }}" width="832" height="468" loading="lazy" alt="Digitized 7,000 K iron snapshot showing selected red atoms moving together while the rest vibrate in place">
         </picture>
-        <figcaption><strong>Cooperative diffusion in iron.</strong> Selected atoms move along the displacements shown in the 7,000 K and 8,000 K snapshots. Intermediate motion is interpolated. Adapted from <a href="https://doi.org/10.21203/rs.3.rs-1558928/v1">Ghosh et al., Fig. 1</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption>
+        <figcaption><strong>Cooperative diffusion in iron.</strong> This animation uses the digitized 7,000 K snapshot. Selected atoms follow the plotted displacements, while the surrounding atoms vibrate slightly in place. The intermediate motion and vibrations are illustrative. Adapted from <a href="https://doi.org/10.21203/rs.3.rs-1558928/v1">Ghosh et al., Fig. 1</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption>
       </figure>
       <figure>
         <picture class="home-media-frame">
