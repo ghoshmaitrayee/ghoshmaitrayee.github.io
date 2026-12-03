@@ -8,7 +8,7 @@ redirect_from:
   - /portfolio/
 ---
 
-<link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url }}?v=iron-phase">
+<link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url }}?v=phase-legend">
 <link rel="stylesheet" href="{{ '/assets/css/publication-exports.css' | relative_url }}">
 
 <div class="research-portfolio">
@@ -129,12 +129,18 @@ redirect_from:
         <h4 id="iron-phase-title">Cooperative diffusion on the iron phase diagram</h4>
         <small>Animated from Ghosh et al., <a href="https://doi.org/10.21203/rs.3.rs-1558928/v1">Fig. 4</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small>
         <figure class="portfolio-paper-figure">
-          <a href="{{ '/images/portfolio/iron-phase-diagram.webp' | relative_url }}" aria-label="View the full-size iron phase diagram">
+          <a href="{{ '/images/portfolio/iron-phase-diagram.webp' | relative_url }}" aria-label="Open the original iron phase diagram with the complete reference legend">
             <picture>
-              <source media="(prefers-reduced-motion: reduce)" srcset="{{ '/images/portfolio/iron-phase-diagram.webp' | relative_url }}">
-              <img src="{{ '/images/portfolio/iron-phase-diagram.gif' | relative_url }}?v=clear-reveal" alt="Pressure–temperature plot comparing iron melting curves and marking simulations where iron remains solid, diffuses cooperatively, or melts" width="774" height="466" loading="lazy">
+              <source media="(prefers-reduced-motion: reduce)" srcset="{{ '/images/portfolio/iron-phase-diagram-web.webp' | relative_url }}">
+              <img src="{{ '/images/portfolio/iron-phase-diagram-web.gif' | relative_url }}" alt="Pressure–temperature plot comparing iron melting curves and marking simulations where iron remains solid, diffuses cooperatively, or melts" width="500" height="428" loading="lazy">
             </picture>
           </a>
+          <ul class="iron-phase-legend" aria-label="Phase diagram legend">
+            <li><span class="iron-phase-swatch iron-phase-swatch--lines" aria-hidden="true"></span> Published comparisons</li>
+            <li><span class="iron-phase-swatch iron-phase-swatch--solid" aria-hidden="true"></span> Solid</li>
+            <li><span class="iron-phase-swatch iron-phase-swatch--liquid" aria-hidden="true"></span> Liquid</li>
+            <li><span class="iron-phase-swatch iron-phase-swatch--diffusion" aria-hidden="true"></span> Cooperative diffusion</li>
+          </ul>
         </figure>
       </section>
     </article>

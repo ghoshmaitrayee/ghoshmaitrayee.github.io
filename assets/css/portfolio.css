@@ -112,6 +112,43 @@ html[data-theme="dark"] .research-portfolio {
   margin: 0.75rem auto 0;
 }
 
+.research-portfolio .iron-phase-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1rem;
+  list-style: none;
+  margin: 0.65rem 0 0;
+  padding: 0;
+  font-size: 0.82rem;
+}
+
+.iron-phase-legend li {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin: 0;
+}
+
+.iron-phase-swatch {
+  flex: none;
+  width: 0.65rem;
+  height: 0.65rem;
+  border: 1px solid var(--portfolio-muted);
+  border-radius: 50%;
+}
+
+.iron-phase-swatch--lines {
+  width: 1rem;
+  height: 0;
+  border: 0;
+  border-top: 2px dashed currentColor;
+  border-radius: 0;
+}
+
+.iron-phase-swatch--solid { background: #242728; }
+.iron-phase-swatch--liquid { background: #5192b5; }
+.iron-phase-swatch--diffusion { background: #b94c48; }
+
 .portfolio-more {
   margin: 1.5rem 0;
 }
