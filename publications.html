@@ -119,46 +119,6 @@ permalink: /publications/
     border-top: 1px solid var(--pub-border);
   }
 
-  .pub-row--illustrated {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) clamp(6.5rem, 22vw, 10rem);
-    column-gap: 1rem;
-    align-items: start;
-  }
-
-  .pub-row--illustrated .pub-main,
-  .pub-row--illustrated .pub-badges {
-    grid-column: 1;
-  }
-
-  .pub-page .pub-figure {
-    grid-column: 2;
-    grid-row: 1 / span 2;
-    display: block;
-    margin: 0;
-  }
-
-  .pub-figure img {
-    display: block;
-    width: 100%;
-    aspect-ratio: 4 / 3;
-    object-fit: contain;
-    border: 1px solid var(--pub-border);
-    border-radius: 0.35rem;
-    background: #fff;
-  }
-
-  @media (max-width: 34rem) {
-    .pub-row--illustrated {
-      display: block;
-    }
-
-    .pub-page .pub-figure {
-      width: min(10rem, 100%);
-      margin-top: 0.55rem;
-    }
-  }
-
   .pub-page .pub-title {
     margin: 0;
     font-size: 1rem;
@@ -258,8 +218,7 @@ permalink: /publications/
     <ol class="pub-list" id="peer-reviewed-publications" reversed>
 
         <li class="pub-item" value="10" data-tags="extreme first-author corresponding-author">
-          <div class="pub-row pub-row--illustrated">
-            {% include publication-figure.html image="/images/portfolio/pmma-poster-comparison.webp" alt="Atomistic PMMA models before and after pores are added" %}
+          <div class="pub-row">
             <div class="pub-main">
               <p class="pub-title"><strong>M. Ghosh<sup aria-hidden="true">*</sup></strong>, S. Ketchum, S. Glenzer, A. Gleason, “Toward Scalable Atomistic Modeling of Low-Density PMMA Foams for Inertial Fusion Energy”</p>
               <p class="pub-meta"><em>TMS 2027 Supplemental Proceedings</em>, Springer Nature · Accepted</p>
@@ -271,8 +230,7 @@ permalink: /publications/
         </li>
 
         <li class="pub-item" value="9" data-tags="extreme first-author">
-          <div class="pub-row pub-row--illustrated">
-            {% include publication-figure.html image="/images/portfolio/diamond-survival-temperatures.webp" alt="Simulated diamond at 3,000, 4,000 and 5,000 K" %}
+          <div class="pub-row">
             <div class="pub-main">
               <p class="pub-title"><strong>M. Ghosh</strong>, S. Zhang, S. X. Hu, A. Bergermann, A. E. Gleason, S. Glenzer, “Diamond survival in hydrocarbon fluids under warm dense matter conditions from first principles and machine-learned molecular dynamics”</p>
               <p class="pub-meta"><em>Physical Review B</em>, 114, 214202 (2026)</p>
@@ -286,8 +244,7 @@ permalink: /publications/
         </li>
 
         <li class="pub-item" value="8" data-tags="extreme">
-          <div class="pub-row pub-row--illustrated">
-            {% include publication-figure.html image="/images/publications/meta.webp" alt="Potential-energy contours for iron under orthorhombic distortion" %}
+          <div class="pub-row">
             <div class="pub-main">
               <p class="pub-title">S. Zhang, A. Panjwani, P. Xiao, <strong>M. Ghosh</strong>, T. Ogitsu, Y. Ping, S. X. Hu, “Thermally induced structural competitiveness and metastability of body-centered-cubic iron under nonequilibrium conditions”</p>
               <p class="pub-meta"><em>Physical Review B</em>, 111(22), 224106 (2025)</p>
@@ -300,8 +257,7 @@ permalink: /publications/
         </li>
 
         <li class="pub-item" value="7" data-tags="extreme first-author">
-          <div class="pub-row pub-row--illustrated">
-            {% include publication-figure.html image="/images/portfolio/alumina-phase-diagram.webp" alt="Calculated phase diagram and melting range of alumina" %}
+          <div class="pub-row">
             <div class="pub-main">
               <p class="pub-title"><strong>M. Ghosh</strong>, S. X. Hu, E. Blackman, T.-A. Suer, S. Zhang, “Melting and transport properties of Al<sub>2</sub>O<sub>3</sub> at extreme conditions”</p>
               <p class="pub-meta"><em>Physical Review B</em>, 110, 174107 (2024)</p>
@@ -336,8 +292,7 @@ permalink: /publications/
         </li>
 
         <li class="pub-item" value="5" data-tags="materials">
-          <div class="pub-row pub-row--illustrated">
-            {% include publication-figure.html image="/images/publications/perovskite.webp" alt="Electron micrographs of pristine and exposed MAPbBr₃ crystal surfaces" %}
+          <div class="pub-row">
             <div class="pub-main">
               <p class="pub-title">K. Wang, B. R. Ecker, <strong>M. Ghosh</strong>, M. Li, V. V. Karasiev, S. X. Hu, J. Huang, Y. Gao, “Light-enhanced Oxygen degradation of MAPbBr<sub>3</sub> Single Crystal”</p>
               <p class="pub-meta"><em>Physical Chemistry Chemical Physics</em>, 26, 5027–5037 (2024)</p>
@@ -353,8 +308,7 @@ permalink: /publications/
         </li>
 
         <li class="pub-item" value="4" data-tags="extreme">
-          <div class="pub-row pub-row--illustrated">
-            {% include publication-figure.html image="/images/publications/pusher.webp" alt="Comparison of simulated areal-density modulation over time" %}
+          <div class="pub-row">
             <div class="pub-main">
               <p class="pub-title">S. X. Hu, L. Ceurvorst, J. L. Peebles, A. Mao, P. Li, Y. Lu, A. Shvydky, V. N. Goncharov, R. Epstein, K. Nichols, R. M. N. Goshadze, <strong>M. Ghosh</strong>, J. Hinz, V. V. Karasiev, S. Zhang, N. R. Shaffer, D. I. Mihaylov, J. Cappelletti, D. R. Harding, C. K. Li, E. M. Campbell, R. C. Shah, T. J. B. Collins, S. P. Regan, C. Deeney, “Laser-Direct-Drive Fusion Target Design with a High-Z Gradient-Density Pusher Shell”</p>
               <p class="pub-meta"><em>Physical Review E</em>, 108(3), 035209 (2023)</p>
@@ -370,8 +324,7 @@ permalink: /publications/
         </li>
 
         <li class="pub-item" value="3" data-tags="extreme first-author">
-          <div class="pub-row pub-row--illustrated">
-            {% include publication-figure.html image="/images/portfolio/iron-msd-rdf.webp" alt="Iron mean-square displacements and radial distribution functions at four temperatures" %}
+          <div class="pub-row">
             <div class="pub-main">
               <p class="pub-title"><strong>M. Ghosh</strong>, S. Zhang, L. Hu, S. X. Hu, “Cooperative diffusion in body-centered cubic iron in Earth and super-Earths’ inner core conditions”</p>
               <p class="pub-meta"><em>Journal of Physics: Condensed Matter</em>, 35, 154002 (2023)</p>
@@ -390,8 +343,7 @@ permalink: /publications/
         </li>
 
         <li class="pub-item" value="2" data-tags="extreme">
-          <div class="pub-row pub-row--illustrated">
-            {% include publication-figure.html image="/images/portfolio/chon-pair-correlations.webp" alt="Calculated atom-pair correlations in CHON resin" %}
+          <div class="pub-row">
             <div class="pub-main">
               <p class="pub-title">S. Zhang, V. V. Karasiev, N. Shaffer, D. I. Mihaylov, K. Nichols, R. Paul, R. M. N. Goshadze, <strong>M. Ghosh</strong>, J. Hinz, R. Epstein, S. Goedecker, S. X. Hu, “A first-principles equation of state of CHON resin for inertial confinement fusion applications”</p>
               <p class="pub-meta"><em>Physical Review E</em>, 106(4), 045207 (2022)</p>
@@ -407,8 +359,7 @@ permalink: /publications/
         </li>
 
         <li class="pub-item" value="1" data-tags="materials first-author">
-          <div class="pub-row pub-row--illustrated">
-            {% include publication-figure.html image="/images/publications/two-dimensional.webp" alt="Structures in the study of silicene, germanene and stanene" %}
+          <div class="pub-row">
             <div class="pub-main">
               <p class="pub-title"><strong>M. Ghosh</strong> and A. Datta, “Pseudo Jahn-Teller Effect in silicene, germanene and stanene: a crystal orbital density coupling analysis”</p>
               <p class="pub-meta"><em>Bulletin of Materials Science</em>, 41(5), 117 (2018)</p>
