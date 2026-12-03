@@ -29,7 +29,7 @@ document.querySelectorAll('.portfolio-figure-gallery').forEach(gallery => {
     timer = window.setTimeout(() => {
       showFigure((current + 1) % figures.length);
       scheduleRotation();
-    }, galleryInterval);
+    }, Number(figures[current].dataset.rotationMs) || galleryInterval);
   }
 
   function stopRotation() {
