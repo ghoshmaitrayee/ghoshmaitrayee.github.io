@@ -189,17 +189,20 @@
     }
   }
 
-  button {
+  .nav-menu-toggle {
     position: absolute;
     height: 2.5rem;
     right: 0;
     padding: 0 0.5rem;
     border: 0;
-    outline: none;
     background-color: var(--global-base-color);
     color: #fff;
     cursor: pointer;
     z-index: 100;
+
+    .navicon {
+      display: block;
+    }
   }
 
   .visible-links {
@@ -226,12 +229,15 @@
     }
 
     #theme-toggle {
-      a {
-        width: 25px;
-        display: flex;
-        justify-content: center;
-        cursor: pointer;
-      }
+      display: grid;
+      place-items: center;
+      width: 2rem;
+      height: 2rem;
+      padding: 0;
+      border: 0;
+      background: transparent;
+      color: var(--global-masthead-link-color);
+      cursor: pointer;
     }
 
     a {
@@ -252,6 +258,12 @@
                 transform: scaleX(0); /* hide*/
       }
 
+      &[aria-current="page"]:before {
+        height: 2px;
+        background: currentColor;
+      }
+
+      &[aria-current="page"]:before,
       &:hover:before {
         -webkit-transform: scaleX(1);
             -ms-transform: scaleX(1);
@@ -268,7 +280,7 @@
     padding: 5px;
     border: 1px solid var(--global-border-color);
     border-radius: $border-radius;
-    background: #fff;
+    background: var(--global-bg-color);
     box-shadow: 0 0 10px rgba(#000, 0.25);
 
     a {
@@ -276,9 +288,13 @@
       padding: 10px 20px;
       font-size: $type-size-5;
 
+      &[aria-current="page"] {
+        text-decoration: underline;
+        text-underline-offset: 0.2em;
+      }
+
       &:hover {
-        color: var(--global-masthead-link-color-hover);
-        background: var(--global-border-color);
+        text-decoration: underline;
       }
     }
 
@@ -303,7 +319,7 @@
       width: 0;
       border-style: solid;
       border-width: 0 10px 10px;
-      border-color: #fff transparent;
+      border-color: var(--global-bg-color) transparent;
       display: block;
       z-index: 1;
     }
