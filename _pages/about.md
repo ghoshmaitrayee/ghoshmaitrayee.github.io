@@ -21,7 +21,7 @@ I am a former postdoctoral scholar in the High Energy Density Sciences Division 
 <div class="home-research-panels">
   <div class="home-image-carousel" role="group" aria-label="Planet images">
     <figure class="home-image-slides home-planet-slides">
-      <div class="home-image-frame">
+      <div class="home-media-frame home-image-frame">
         <img src="{{ '/images/research/earth-super-earth.webp' | relative_url }}" alt="NASA illustration comparing Earth on the left with the much larger super-Earth GJ 1214 b on the right" width="460" height="285">
         <img src="{{ '/images/research/home-mars.webp' | relative_url }}" alt="Global color view of Mars showing its rust-colored surface and dark terrain" width="750" height="750" hidden>
         <img src="{{ '/images/research/home-ice-giants.webp' | relative_url }}" alt="Voyager 2 images of Neptune on the left and Uranus on the right" width="960" height="600" hidden>
@@ -37,7 +37,7 @@ I am a former postdoctoral scholar in the High Energy Density Sciences Division 
   </div>
   <div class="home-image-carousel" data-rotation-ms="8000" role="group" aria-label="Inertial fusion images">
     <figure class="home-image-slides home-fusion-slides">
-      <div class="home-image-frame">
+      <div class="home-media-frame home-image-frame">
         <img src="{{ '/images/research/lle-direct-drive-transparent.webp' | relative_url }}" alt="Direct drive. Laser beams strike the fusion capsule from several directions." width="880" height="550">
         <img src="{{ '/images/research/lle-indirect-drive-transparent.webp' | relative_url }}" alt="Indirect drive. Lasers enter a gold enclosure, where they produce X-rays that drive the capsule implosion." width="880" height="550" hidden>
         <div class="home-image-controls" hidden>
@@ -53,14 +53,14 @@ I am a former postdoctoral scholar in the High Energy Density Sciences Division 
     <h3 id="home-chemistry-title">Novel Chemistry at Extreme Conditions</h3>
     <div class="home-chemistry-videos">
       <figure>
-        <picture>
+        <picture class="home-media-frame">
           <source media="(prefers-reduced-motion: reduce)" srcset="{{ '/images/portfolio/iron-cooperative-diffusion-poster.webp' | relative_url }}">
           <img src="{{ '/videos/research/iron-cooperative-diffusion.gif' | relative_url }}" width="320" height="320" loading="lazy" alt="Belonoshko and coauthors’ simulation of diffusion in solid iron">
         </picture>
         <figcaption><strong>Cooperative diffusion in iron.</strong> A molecular dynamics movie of body-centred cubic iron under Earth’s inner-core conditions. <a href="https://www.nature.com/articles/ngeo2892#Sec8">Belonoshko et al., <em>Nature Geoscience</em> (2017)</a>.</figcaption>
       </figure>
       <figure>
-        <picture>
+        <picture class="home-media-frame">
           <source media="(prefers-reduced-motion: reduce)" srcset="{{ '/images/portfolio/alumina-density-of-states-poster.webp' | relative_url }}">
           <img src="{{ '/videos/research/alumina-density-of-states.gif' | relative_url }}" width="960" height="540" loading="lazy" alt="Animation of the electronic density of states as alumina melts">
         </picture>
@@ -83,5 +83,5 @@ I am a former postdoctoral scholar in the High Energy Density Sciences Division 
 - **2025** · Best Postdoc Talk Award, High Energy Density Science Summer School.
 - **2025–2026** · Principal investigator on two NERSC DOE Mission Science allocations for studies of nickel and polymer foams.
 
-<link rel="stylesheet" href="{{ '/assets/css/research.css' | relative_url }}?v=looping-gifs">
+<link rel="stylesheet" href="{{ '/assets/css/research.css' | relative_url }}?v=aligned-media">
 <script defer src="{{ '/assets/js/home-image-carousel.js' | relative_url }}?v=rotation-refresh"></script>

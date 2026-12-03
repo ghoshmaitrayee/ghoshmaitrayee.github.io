@@ -6,13 +6,14 @@
 .home-chemistry-videos {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  gap: 1rem;
+  gap: 2rem 1rem;
 }
 
 @media (min-width: 560px) {
   .home-research-panels,
   .home-chemistry-videos {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: 1rem;
   }
 }
 
@@ -25,15 +26,21 @@
   margin: 0;
 }
 
-.home-research-panels img {
+.home-media-frame {
+  box-sizing: border-box;
+  display: block;
+  aspect-ratio: 16 / 9;
+  margin-bottom: 0.5rem;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  background: #132538;
+}
+
+.home-media-frame img {
   display: block;
   width: 100%;
-  height: auto;
-  aspect-ratio: 16 / 9;
+  height: 100%;
   object-fit: contain;
-  background: #000;
-  border-radius: 0.5rem;
-  margin-bottom: 0.5rem;
 }
 
 .home-research-panels figcaption {
@@ -47,6 +54,8 @@
 
 .home-image-frame {
   position: relative;
+  padding: 0.35rem 0.35rem 24px;
+  background: var(--slide-background);
   --slide-background: #f2f6fa;
   --slide-dot-color: #34465a;
 }
@@ -56,28 +65,14 @@ html[data-theme="dark"] .home-image-frame {
   --slide-dot-color: #fff;
 }
 
-.home-planet-slides .home-image-frame {
-  box-sizing: border-box;
-  aspect-ratio: 16 / 9;
-  padding: 0.35rem 0.35rem 24px;
-  margin-bottom: 0.5rem;
-  border-radius: 0.5rem;
-  background: var(--slide-background);
-}
-
-.home-research-panels .home-planet-slides img {
-  height: 100%;
-  margin: 0;
+.home-planet-slides .home-image-frame img {
+  background: #000;
   border-radius: 0.25rem;
-}
-
-.home-planet-slides .home-image-controls:not([hidden]) {
-  bottom: 0;
 }
 
 .home-image-controls:not([hidden]) {
   position: absolute;
-  bottom: 0.35rem;
+  bottom: 0;
   left: 50%;
   transform: translateX(-50%);
   display: flex;
@@ -114,10 +109,6 @@ html[data-theme="dark"] .home-image-frame {
   transform: translateX(-8px);
 }
 
-.home-research-panels .home-fusion-slides img {
-  background: var(--slide-background);
-}
-
 .home-fusion-slides .home-image-controls button:first-child::before {
   transform: translateX(4px);
 }
@@ -148,17 +139,6 @@ html[data-theme="dark"] .home-image-frame {
 
 .home-chemistry-panel h3 {
   margin-top: 0;
-}
-
-.home-chemistry-videos img {
-  display: block;
-  width: 100%;
-  height: auto;
-  object-fit: contain;
-  aspect-ratio: 16 / 9;
-  margin-bottom: 0.5rem;
-  border-radius: 0.5rem;
-  background: #132538;
 }
 
 .home-chemistry-panel .home-chemistry-note {
