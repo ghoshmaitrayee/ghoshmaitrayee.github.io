@@ -45,11 +45,14 @@ redirect_from:
           <button type="button" class="btn">Diamond fraction</button>
           <button type="button" class="btn">Temperature comparison</button>
         </div>
-        <figure class="portfolio-photo">
+        <figure class="portfolio-photo" data-rotation-ms="10000">
           <a href="{{ '/images/research/slam-neptune-fusion.webp' | relative_url }}">
-            <img src="{{ '/images/research/slam-neptune-fusion.webp' | relative_url }}" alt="Concept illustration of diamonds inside Neptune alongside radiation converging on an inertial fusion capsule" width="1440" height="810">
+            <picture>
+              <source media="(prefers-reduced-motion: reduce)" srcset="{{ '/images/research/slam-neptune-fusion.webp' | relative_url }}">
+              <img src="{{ '/images/research/slam-neptune-fusion-motion.webp' | relative_url }}" alt="Schematic animation showing diamonds descending through Neptune’s mantle toward the core, followed by an inertial fusion capsule compressing inward" width="960" height="540" loading="lazy">
+            </picture>
           </a>
-          <figcaption>Concept illustration from my SLAC SLAM presentation. The diamond study asks how carbon behaves in hydrogen-rich fluid deep inside an ice giant. The same simulation methods can help interpret how carbon-rich materials respond to extreme conditions in <a href="#fusion-energy">inertial fusion energy research</a>.</figcaption>
+          <figcaption>Schematic animation adapted from my SLAC SLAM presentation. The diamond study asks how carbon behaves in hydrogen-rich fluid deep inside an ice giant. The same simulation methods can help interpret how carbon-rich materials respond to extreme conditions in <a href="#fusion-energy">inertial fusion energy research</a>.</figcaption>
         </figure>
         <figure class="portfolio-paper-figure">
           <a href="{{ '/images/portfolio/diamond-survival-snapshots.webp' | relative_url }}">
