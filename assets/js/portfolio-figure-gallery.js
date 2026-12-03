@@ -65,3 +65,16 @@ document.querySelectorAll('.portfolio-figure-gallery').forEach(gallery => {
   document.addEventListener('visibilitychange', scheduleRotation);
   galleryMotion.addEventListener('change', scheduleRotation);
 });
+
+const ironPhasePlot = document.querySelector('.iron-phase-plot[data-animation-src]');
+if (ironPhasePlot && !galleryMotion.matches && 'IntersectionObserver' in window) {
+  ironPhasePlot.src = ironPhasePlot.dataset.openingSrc;
+  const phaseObserver = new IntersectionObserver(([entry]) => {
+    if (entry.intersectionRatio < 0.5 || galleryMotion.matches) return;
+
+    ironPhasePlot.loading = 'eager';
+    ironPhasePlot.src = ironPhasePlot.dataset.animationSrc;
+    phaseObserver.disconnect();
+  }, { threshold: 0.5 });
+  phaseObserver.observe(ironPhasePlot);
+}
