@@ -53,15 +53,17 @@ I am a former postdoctoral scholar in the High Energy Density Sciences Division 
     <h3 id="home-chemistry-title">Novel Chemistry at Extreme Conditions</h3>
     <div class="home-chemistry-videos">
       <figure>
-        <video controls playsinline preload="metadata" width="720" height="720" aria-label="Belonoshko and coauthors’ simulation of diffusion in solid iron">
-          <source src="https://static-content.springer.com/esm/art%3A10.1038%2Fngeo2892/MediaObjects/41561_2017_BFngeo2892_MOESM158_ESM.mp4" type="video/mp4">
-        </video>
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="{{ '/images/portfolio/iron-cooperative-diffusion-poster.webp' | relative_url }}">
+          <img src="{{ '/videos/research/iron-cooperative-diffusion.gif' | relative_url }}" width="320" height="320" loading="lazy" alt="Belonoshko and coauthors’ simulation of diffusion in solid iron">
+        </picture>
         <figcaption><strong>Cooperative diffusion in iron.</strong> A molecular dynamics movie of body-centred cubic iron under Earth’s inner-core conditions. <a href="https://www.nature.com/articles/ngeo2892#Sec8">Belonoshko et al., <em>Nature Geoscience</em> (2017)</a>.</figcaption>
       </figure>
       <figure>
-        <video controls playsinline preload="none" width="1600" height="900" aria-label="Animation of the electronic density of states as alumina melts" poster="{{ '/images/portfolio/alumina-density-of-states-poster.webp' | relative_url }}">
-          <source src="{{ '/videos/research/alumina-density-of-states.mp4' | relative_url }}" type="video/mp4">
-        </video>
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="{{ '/images/portfolio/alumina-density-of-states-poster.webp' | relative_url }}">
+          <img src="{{ '/videos/research/alumina-density-of-states.gif' | relative_url }}" width="960" height="540" loading="lazy" alt="Animation of the electronic density of states as alumina melts">
+        </picture>
         <figcaption><strong>Insulator-to-metal transition upon solid-to-liquid phase transition.</strong> As alumina melts, its electronic band gap closes, helping it conduct electricity more readily. The animation uses data digitized from Figure 4. <a href="https://doi.org/10.1103/PhysRevB.110.174107">Ghosh et al., <em>Physical Review B</em> (2024)</a>.</figcaption>
       </figure>
     </div>
@@ -81,5 +83,5 @@ I am a former postdoctoral scholar in the High Energy Density Sciences Division 
 - **2025** · Best Postdoc Talk Award, High Energy Density Science Summer School.
 - **2025–2026** · Principal investigator on two NERSC DOE Mission Science allocations for studies of nickel and polymer foams.
 
-<link rel="stylesheet" href="{{ '/assets/css/research.css' | relative_url }}?v=aligned-home-panels">
+<link rel="stylesheet" href="{{ '/assets/css/research.css' | relative_url }}?v=looping-gifs">
 <script defer src="{{ '/assets/js/home-image-carousel.js' | relative_url }}?v=rotation-refresh"></script>

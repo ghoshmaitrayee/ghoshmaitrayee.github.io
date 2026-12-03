@@ -150,10 +150,11 @@ html[data-theme="dark"] .home-image-frame {
   margin-top: 0;
 }
 
-.home-chemistry-videos video {
+.home-chemistry-videos img {
   display: block;
   width: 100%;
   height: auto;
+  object-fit: contain;
   aspect-ratio: 16 / 9;
   margin-bottom: 0.5rem;
   border-radius: 0.5rem;

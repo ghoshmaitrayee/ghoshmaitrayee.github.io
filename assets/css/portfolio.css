@@ -213,7 +213,7 @@ html[data-theme="dark"] .research-portfolio {
   grid-column: 1 / -1;
 }
 
-.portfolio-plot-video video {
+.portfolio-plot-video img {
   display: block;
   width: 100%;
   max-width: 52rem;

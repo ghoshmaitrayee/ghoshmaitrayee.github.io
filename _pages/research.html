@@ -8,7 +8,7 @@ redirect_from:
   - /portfolio/
 ---
 
-<link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url }}?v=visible-cite">
+<link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url }}?v=looping-gifs">
 <link rel="stylesheet" href="{{ '/assets/css/publication-exports.css' | relative_url }}">
 
 <div class="research-portfolio">
@@ -71,10 +71,10 @@ redirect_from:
         </figure>
       </div>
       <figure class="portfolio-plot-video">
-        <video controls playsinline preload="none" width="1280" height="720" aria-label="Animated diamond fraction over time at 150 GPa and three temperatures" poster="{{ '/images/portfolio/diamond-fraction-150-gpa.webp' | relative_url }}">
-          <source src="{{ '/videos/research/diamond-fraction-150-gpa.mp4' | relative_url }}" type="video/mp4">
-          <a href="{{ '/videos/research/diamond-fraction-150-gpa.mp4' | relative_url }}">Open the diamond fraction animation</a>
-        </video>
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="{{ '/images/portfolio/diamond-fraction-150-gpa.webp' | relative_url }}">
+          <img src="{{ '/videos/research/diamond-fraction-150-gpa.gif' | relative_url }}" width="960" height="540" loading="lazy" alt="Animated diamond fraction over time at 150 GPa and three temperatures">
+        </picture>
         <figcaption><strong>Diamond fraction at 150 GPa.</strong> The digitized curves show how diamond persists at 3,000 K, partly dissolves and recovers at 4,000 K, and drops to near zero at 5,000 K.</figcaption>
       </figure>
     </article>
@@ -119,10 +119,10 @@ redirect_from:
         </figure>
       </div>
       <figure class="portfolio-plot-video">
-        <video controls playsinline preload="none" width="1280" height="720" aria-label="Animated mean-square displacement curves for iron at four temperatures" poster="{{ '/images/portfolio/iron-msd-animation-events.webp' | relative_url }}">
-          <source src="{{ '/videos/research/iron-msd-animation-events.mp4' | relative_url }}" type="video/mp4">
-          <a href="{{ '/videos/research/iron-msd-animation-events.mp4' | relative_url }}">Open the MSD animation</a>
-        </video>
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="{{ '/images/portfolio/iron-msd-animation-events.webp' | relative_url }}">
+          <img src="{{ '/videos/research/iron-msd-animation-events.gif' | relative_url }}" width="960" height="540" loading="lazy" alt="Animated mean-square displacement curves for iron at four temperatures">
+        </picture>
         <figcaption><strong>How the MSD curves evolve.</strong> The animation traces the four temperatures in Fig. 4(a), with markers in the zoomed view that flag cooperative diffusion events as MSD jumps at 7,000 and 8,000 K.</figcaption>
       </figure>
       <details class="portfolio-detail">
@@ -181,10 +181,10 @@ redirect_from:
         </figure>
       </div>
       <figure class="portfolio-plot-video">
-        <video controls playsinline preload="none" width="1600" height="900" aria-label="Animated electronic density of states for solid and molten alumina" poster="{{ '/images/portfolio/alumina-density-of-states-poster.webp' | relative_url }}">
-          <source src="{{ '/videos/research/alumina-density-of-states.mp4' | relative_url }}" type="video/mp4">
-          <a href="{{ '/videos/research/alumina-density-of-states.mp4' | relative_url }}">Open the alumina density-of-states animation</a>
-        </video>
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="{{ '/images/portfolio/alumina-density-of-states-poster.webp' | relative_url }}">
+          <img src="{{ '/videos/research/alumina-density-of-states.gif' | relative_url }}" width="960" height="540" loading="lazy" alt="Animated electronic density of states for solid and molten alumina">
+        </picture>
         <figcaption><strong>Why molten alumina conducts better.</strong> The band gap narrows as solid alumina heats up and closes upon melting. The liquid has electronic states at the Fermi level, consistent with the rise in electrical conductivity. Curves digitized from <a href="https://doi.org/10.1103/PhysRevB.110.174107">Figure 4</a>.</figcaption>
       </figure>
     </article>
