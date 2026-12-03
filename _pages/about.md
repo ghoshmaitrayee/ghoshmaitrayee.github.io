@@ -54,10 +54,10 @@ I am a former postdoctoral scholar in the High Energy Density Sciences Division 
     <div class="home-chemistry-videos">
       <figure>
         <picture class="home-media-frame">
-          <source media="(prefers-reduced-motion: reduce)" srcset="{{ '/images/portfolio/iron-bcc-111-poster.webp' | relative_url }}">
-          <img src="{{ '/videos/research/iron-bcc-111-diffusion.gif' | relative_url }}" width="832" height="468" loading="lazy" alt="Schematic of a chain of gold-colored atoms moving together along the [111] body diagonal in a body-centered cubic iron lattice">
+          <source media="(prefers-reduced-motion: reduce)" srcset="{{ '/images/portfolio/iron-diffusion-snapshot-poster.webp' | relative_url }}">
+          <img src="{{ '/videos/research/iron-diffusion-snapshots.gif' | relative_url }}" width="880" height="495" loading="lazy" alt="Iron simulation snapshots at 7,000 and 8,000 K with selected red atoms moving along their reported displacement directions">
         </picture>
-        <figcaption><strong>Cooperative diffusion in iron.</strong> Gold spheres illustrate a chain of atoms moving together along [111], one of the ⟨111⟩ directions in body-centered cubic iron. Inspired by <a href="https://www.nature.com/articles/ngeo2892#Sec8">Belonoshko et al., <em>Nature Geoscience</em> (2017)</a>. <a href="{{ '/research/' | relative_url }}#iron">Explore the iron diffusion study</a>.</figcaption>
+        <figcaption><strong>Cooperative diffusion in iron.</strong> Selected atoms move along the displacements shown in the 7,000 K and 8,000 K snapshots. Intermediate motion is interpolated. Adapted from <a href="https://doi.org/10.21203/rs.3.rs-1558928/v1">Ghosh et al., Fig. 1</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption>
       </figure>
       <figure>
         <picture class="home-media-frame">
