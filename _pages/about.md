@@ -54,10 +54,10 @@ I am a former postdoctoral scholar in the High Energy Density Sciences Division 
     <div class="home-chemistry-videos">
       <figure>
         <picture class="home-media-frame">
-          <source media="(prefers-reduced-motion: reduce)" srcset="{{ '/images/portfolio/iron-diffusion-7000k-poster.webp' | relative_url }}">
-          <img src="{{ '/videos/research/iron-diffusion-7000k.gif' | relative_url }}" width="832" height="468" loading="lazy" alt="Digitized 7,000 K iron snapshot showing selected red atoms moving together while the rest vibrate in place">
+          <source media="(prefers-reduced-motion: reduce)" srcset="{{ '/images/portfolio/iron-cooperative-diffusion-poster.webp' | relative_url }}">
+          <img src="{{ '/videos/research/iron-cooperative-diffusion.gif' | relative_url }}" width="320" height="320" loading="lazy" alt="Belonoshko and coauthors’ simulation of diffusion in solid iron">
         </picture>
-        <figcaption><strong>Cooperative diffusion in iron.</strong> This animation uses the digitized 7,000 K snapshot. Selected atoms follow the plotted displacements, while the surrounding atoms vibrate slightly in place. The intermediate motion and vibrations are illustrative. Adapted from <a href="https://doi.org/10.21203/rs.3.rs-1558928/v1">Ghosh et al., Fig. 1</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption>
+        <figcaption><strong>Cooperative diffusion in iron.</strong> A molecular dynamics movie of body-centred cubic iron under Earth’s inner-core conditions. <a href="https://www.nature.com/articles/ngeo2892#Sec8">Belonoshko et al., <em>Nature Geoscience</em> (2017)</a>.</figcaption>
       </figure>
       <figure>
         <picture class="home-media-frame">
