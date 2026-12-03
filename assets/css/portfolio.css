@@ -204,6 +204,10 @@ html[data-theme="dark"] .research-portfolio {
   margin: 0;
 }
 
+.portfolio-figure-buttons button[hidden] {
+  display: none;
+}
+
 .portfolio-figure-buttons .btn[aria-pressed="true"] {
   outline: 2px solid var(--portfolio-link);
   outline-offset: 1px;
