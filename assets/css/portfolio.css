@@ -133,7 +133,7 @@ html[data-theme="dark"] .research-portfolio {
   flex: none;
   width: 0.65rem;
   height: 0.65rem;
-  border: 1px solid var(--portfolio-muted);
+  border: 1px solid var(--portfolio-secondary);
   border-radius: 50%;
 }
 
