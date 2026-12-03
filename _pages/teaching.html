@@ -198,6 +198,29 @@ wide_content: true
     font-size: 0.875rem;
     color: var(--muted);
   }
+  .teaching-book-list {
+    display: grid;
+    gap: 0.75rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .teaching-book-list li {
+    display: grid;
+    grid-template-columns: 3rem minmax(0, 1fr);
+    align-items: center;
+    gap: 0.75rem;
+    color: var(--muted);
+  }
+
+  .teaching-book-list img {
+    display: block;
+    width: 100%;
+    height: 4.5rem;
+    object-fit: contain;
+  }
+
 </style>
 
 <div class="teaching-page">
@@ -324,20 +347,35 @@ wide_content: true
       <h2 id="recommended-readings">Recommended Readings</h2>
 
       <h3>Statistical Mechanics</h3>
-      <ul class="teaching-compact-list">
-        <li><a href="https://academic.oup.com/book/51892"><cite>Statistical Mechanics: Theory and Molecular Simulation</cite></a> — Mark E. Tuckerman</li>
-        <li><a href="https://discover.library.unt.edu/catalog/b1393847"><cite>Introduction to Modern Statistical Mechanics</cite></a> — David Chandler</li>
+      <ul class="teaching-book-list">
+        <li>
+          <img src="{{ '/images/teaching/tuckerman.webp' | relative_url }}" width="128" height="185" alt="" loading="lazy">
+          <span><a href="https://academic.oup.com/book/51892"><cite>Statistical Mechanics: Theory and Molecular Simulation</cite></a> — Mark E. Tuckerman</span>
+        </li>
+        <li>
+          <img src="{{ '/images/teaching/chandler.webp' | relative_url }}" width="128" height="192" alt="" loading="lazy">
+          <span><a href="https://discover.library.unt.edu/catalog/b1393847"><cite>Introduction to Modern Statistical Mechanics</cite></a> — David Chandler</span>
+        </li>
       </ul>
 
       <h3>Quantum Mechanics</h3>
-      <ul class="teaching-compact-list">
-        <li><a href="https://www.pearson.com/en-us/subject-catalog/p/quantum-chemistry/P200000007022/9780321803450"><cite>Quantum Chemistry</cite></a> — Ira N. Levine</li>
+      <ul class="teaching-book-list">
+        <li>
+          <img src="{{ '/images/teaching/levine.webp' | relative_url }}" width="180" height="234" alt="" loading="lazy">
+          <span><a href="https://www.pearson.com/en-us/subject-catalog/p/quantum-chemistry/P200000007022/9780321803450"><cite>Quantum Chemistry</cite></a> — Ira N. Levine</span>
+        </li>
       </ul>
 
       <h3>High Energy Density Science</h3>
-      <ul class="teaching-compact-list">
-        <li><a href="https://link.springer.com/book/10.1007/978-3-319-67711-8"><cite>High-Energy-Density Physics: Foundation of Inertial Fusion and Experimental Astrophysics</cite></a> — R. Paul Drake</li>
-        <li><a href="https://academic.oup.com/book/63088"><cite>Computational Methods for Quantum High-Energy-Density Physics</cite></a> — Suxing Hu</li>
+      <ul class="teaching-book-list">
+        <li>
+          <img src="{{ '/images/teaching/drake.webp' | relative_url }}" width="173" height="260" alt="" loading="lazy">
+          <span><a href="https://link.springer.com/book/10.1007/978-3-319-67711-8"><cite>High-Energy-Density Physics: Foundation of Inertial Fusion and Experimental Astrophysics</cite></a> — R. Paul Drake</span>
+        </li>
+        <li>
+          <img src="{{ '/images/teaching/hu.webp' | relative_url }}" width="180" height="260" alt="" loading="lazy">
+          <span><a href="https://academic.oup.com/book/63088"><cite>Computational Methods for Quantum High-Energy-Density Physics</cite></a> — Suxing Hu</span>
+        </li>
       </ul>
     </section>
 
