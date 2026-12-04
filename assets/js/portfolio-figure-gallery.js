@@ -1,7 +1,8 @@
 const galleryMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-const galleryInterval = 8000;
+const galleryInterval = 8000 / 1.5;
 
 document.querySelectorAll('.portfolio-figure-gallery').forEach(gallery => {
+  const interval = Number(gallery.dataset.rotationMs) || galleryInterval;
   const controls = gallery.querySelector('.portfolio-figure-buttons');
   const figures = [...gallery.querySelectorAll('figure')];
   const buttons = [...controls.querySelectorAll('button')];
@@ -29,7 +30,7 @@ document.querySelectorAll('.portfolio-figure-gallery').forEach(gallery => {
     timer = window.setTimeout(() => {
       showFigure((current + 1) % figures.length);
       scheduleRotation();
-    }, Number(figures[current].dataset.rotationMs) || galleryInterval);
+    }, Number(figures[current].dataset.rotationMs) || interval);
   }
 
   function stopRotation() {
