@@ -1,5 +1,5 @@
 {
-  "checked_on": "2026-12-01",
+  "checked_on": "2026-12-05",
   "papers": {
     "pmma": {
       "title": "Toward Scalable Atomistic Modeling of Low-Density PMMA Foams for Inertial Fusion Energy",
@@ -53,8 +53,8 @@
     },
     "iron-correspondence": {
       "title": "BCC Iron Cannot Be Refuted at Earth and Super-Earth’s Inner-Core Conditions",
-      "scholar_id": null,
-      "count": null
+      "scholar_id": "W7OEmFMy1HYC",
+      "count": 0
     }
   }
 }
